@@ -1,0 +1,64 @@
+{
+  "nombre": "Expedition",
+  "descripcion": "Libreta de campo: fichas de papel cálido, tinta café y ocre, curvas de nivel, perfil en estratos y sendero punteado.",
+  "autor": "frai",
+  "version": 1,
+  "lienzo": {
+    "ancho": 3840,
+    "alto": 2160
+  },
+  "colores_zonas": [
+    "#8c8579",
+    "#3f7fa6",
+    "#4f8a3c",
+    "#c98d12",
+    "#d0601c",
+    "#a3201a"
+  ],
+  "etiquetas": {
+    "fc": "PULSO"
+  },
+  "disposicion": {
+    "tiempo": {
+      "x": 0.03,
+      "y": 0.04
+    },
+    "hora": {
+      "x": 0.86,
+      "y": 0.04
+    },
+    "ruta": {
+      "x": 0.8,
+      "y": 0.17
+    },
+    "velocidad": {
+      "x": 0.03,
+      "y": 0.83
+    },
+    "ritmo": {
+      "x": 0.03,
+      "y": 0.83
+    },
+    "fc": {
+      "x": 0.21,
+      "y": 0.83
+    },
+    "cadencia": {
+      "x": 0.21,
+      "y": 0.68
+    },
+    "distancia": {
+      "x": 0.39,
+      "y": 0.83
+    },
+    "pendiente": {
+      "x": 0.39,
+      "y": 0.68
+    },
+    "altitud": {
+      "x": 0.7,
+      "y": 0.76
+    }
+  },
+  "en_pausa": "ocultar"
+}

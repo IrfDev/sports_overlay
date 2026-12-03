@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="596" height="232" viewBox="0 0 596 232">
+<defs></defs>
+<g transform="translate(48.0 0) skewX(-12)">
+<g ><rect x="0" y="0" width="270" height="50" fill="#e4ff1a"/>
+<text x="18" y="36" font-family="Montserrat" font-weight="900" font-size="28" letter-spacing="3" fill="#0b0c10" data-tm="texto:etiqueta">PENDIENTE</text></g>
+<rect x="0" y="56" width="540" height="170" fill="#0b0c10" fill-opacity="0.9" />
+<rect x="0" y="56" width="12" height="170" fill="#e4ff1a" />
+<text x="250" y="204" font-family="Anton" font-size="150" fill="#ffffff" text-anchor="end" data-tm="texto:valor">+6</text>
+<text x="262" y="202" font-family="Montserrat" font-weight="900" font-size="40" fill="#e4ff1a" data-tm="texto:unidad">%</text>
+</g>
+<path d="M487.0,70.0 A142,142 0 0 1 487.0,212.0" fill="none" stroke="#30333c" stroke-width="4"/>
+<path d="M364,141 H488" stroke="#30333c" stroke-width="8"/>
+<g data-tm="girar:valor" data-cx="364" data-cy="141" data-min="-15" data-max="15" data-a0="30" data-a1="-30">
+  <path d="M364,141 H488" stroke="#e4ff1a" stroke-width="12"/>
+  <circle cx="506" cy="141" r="9" fill="#ffffff"/>
+</g>
+<rect x="353" y="130" width="22" height="22" fill="#ffffff"/>
+</svg>

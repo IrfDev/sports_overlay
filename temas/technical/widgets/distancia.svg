@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="260" viewBox="0 0 640 260">
+
+<rect x="3" y="3" width="634" height="254" rx="6" fill="#03111b" fill-opacity="0.72" stroke="#3ad7ff" stroke-opacity="0.35" stroke-width="2" />
+<path d="M3,31 V3 H31 M609,3 H637 V31 M637,229 V257 H609 M31,257 H3 V229" fill="none" stroke="#3ad7ff" stroke-width="4" />
+<text x="26" y="46" font-family="Inconsolata" font-size="28" letter-spacing="6" fill="#3ad7ff" text-anchor="start" data-tm="texto:etiqueta" >DISTANCIA</text>
+<text x="614" y="46" font-family="Inconsolata" font-size="28" letter-spacing="3" fill="#3ad7ff" fill-opacity="0.85" text-anchor="end">DE <tspan fill="#effcff" data-tm="texto:total">37.13</tspan> km</text>
+<text x="318" y="180" font-family="'IBM 3270'" font-size="130" fill="#effcff" text-anchor="end" data-tm="texto:entero">12</text>
+<text x="314" y="180" font-family="'IBM 3270'" font-size="76" fill="#effcff" data-tm="texto:decimal">.34</text>
+<text x="444" y="180" font-family="Inconsolata" font-size="40" fill="#3ad7ff" data-tm="texto:unidad">km</text>
+<rect x="26" y="208" width="588" height="12" fill="#3ad7ff" fill-opacity="0.18"/>
+<rect x="26" y="208" width="588" height="12" fill="#3ad7ff" data-tm="barra:valor" data-largo="588"/>
+<path d="M26.0,226 v14 M84.8,226 v8 M143.6,226 v8 M202.4,226 v8 M261.2,226 v8 M320.0,226 v14 M378.8,226 v8 M437.6,226 v8 M496.4,226 v8 M555.2,226 v8 M614.0,226 v14" stroke="#3ad7ff" stroke-opacity="0.6" stroke-width="2"/>
+</svg>

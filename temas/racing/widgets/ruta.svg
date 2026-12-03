@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="640" viewBox="0 0 600 640">
+<defs></defs>
+<g transform="translate(10.6 0) skewX(-12)">
+<g ><rect x="0" y="0" width="160" height="50" fill="#e4ff1a"/>
+<text x="18" y="36" font-family="Montserrat" font-weight="900" font-size="28" letter-spacing="3" fill="#0b0c10" data-tm="texto:etiqueta">RUTA</text></g>
+<rect x="166" y="0" width="130" height="50" fill="#0b0c10" fill-opacity="0.9"/>
+<text x="280" y="38" font-family="Anton" font-size="36" fill="#ffffff" text-anchor="end" data-tm="texto:valor">42%</text>
+</g>
+<path d="M0,56 H530 L600,126 V640 H0 Z" fill="#0b0c10" fill-opacity="0.88"/>
+<rect x="0" y="56" width="12" height="584" fill="#e4ff1a"/>
+<path d="" fill="none" stroke="#ffffff" stroke-width="18" stroke-linejoin="round" stroke-linecap="round" data-tm="ruta:completa" data-x="50" data-y="106" data-w="500" data-h="484"/>
+<path d="" fill="none" stroke="#30333c" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" data-tm="ruta:completa" data-x="50" data-y="106" data-w="500" data-h="484"/>
+<path d="" fill="none" stroke="#e4ff1a" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" data-tm="ruta:hecha" data-x="50" data-y="106" data-w="500" data-h="484"/>
+<g data-tm="ruta:punto" data-x="50" data-y="106" data-w="500" data-h="484">
+  <circle cx="0" cy="0" r="18" fill="#e4ff1a" stroke="#0b0c10" stroke-width="5"/>
+  <circle cx="0" cy="0" r="6" fill="#0b0c10"/>
+</g>
+<rect x="12" y="626" width="588" height="14" fill="#30333c"/>
+<rect x="12" y="626" width="588" height="14" fill="#e4ff1a" data-tm="barra:valor" data-largo="588"/>
+</svg>

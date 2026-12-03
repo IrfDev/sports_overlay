@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430">
+
+<defs><clipPath id="caja"><rect x="26" y="188" width="948" height="214"/></clipPath></defs>
+<rect x="3" y="3" width="994" height="424" rx="6" fill="#03111b" fill-opacity="0.72" stroke="#3ad7ff" stroke-opacity="0.35" stroke-width="2" />
+<path d="M3,31 V3 H31 M969,3 H997 V31 M997,399 V427 H969 M31,427 H3 V399" fill="none" stroke="#3ad7ff" stroke-width="4" />
+<text x="26" y="46" font-family="Inconsolata" font-size="28" letter-spacing="6" fill="#3ad7ff" text-anchor="start" data-tm="texto:etiqueta" >ALTITUD</text>
+<text x="330" y="150" font-family="'IBM 3270'" font-size="110" fill="#effcff" text-anchor="end" data-tm="texto:valor">2,295</text>
+<text x="340" y="150" font-family="Inconsolata" font-size="40" fill="#3ad7ff" data-tm="texto:unidad">m</text>
+<text x="974" y="64" font-family="Inconsolata" font-size="28" letter-spacing="3" fill="#ffb21e" text-anchor="end">MÁX <tspan fill="#effcff" data-tm="texto:max">2,402</tspan></text>
+<text x="974" y="104" font-family="Inconsolata" font-size="28" letter-spacing="3" fill="#3ad7ff" text-anchor="end">MÍN <tspan fill="#effcff" data-tm="texto:min">2,110</tspan></text>
+<path d="M26,188.0 H974 M26,241.5 H974 M26,295.0 H974 M26,348.5 H974 M26,402.0 H974" stroke="#3ad7ff" stroke-opacity="0.18" stroke-width="2" stroke-dasharray="4 8"/>
+<path d="M26.0,402 v12 M73.4,402 v6 M120.8,402 v6 M168.2,402 v6 M215.6,402 v6 M263.0,402 v12 M310.4,402 v6 M357.8,402 v6 M405.2,402 v6 M452.6,402 v6 M500.0,402 v12 M547.4,402 v6 M594.8,402 v6 M642.2,402 v6 M689.6,402 v6 M737.0,402 v12 M784.4,402 v6 M831.8,402 v6 M879.2,402 v6 M926.6,402 v6 M974.0,402 v12" stroke="#3ad7ff" stroke-opacity="0.6" stroke-width="2"/>
+<path d="" fill="#3ad7ff" fill-opacity="0.07" data-tm="perfil:completo" data-relleno="1" data-x="26" data-y="188" data-w="948" data-h="214"/>
+<path d="" fill="none" stroke="#3ad7ff" stroke-opacity="0.45" stroke-width="2.5" stroke-linejoin="round" data-tm="perfil:completo" data-x="26" data-y="188" data-w="948" data-h="214"/>
+<path d="" fill="#3ad7ff" fill-opacity="0.24" data-tm="perfil:hecho" data-relleno="1" data-x="26" data-y="188" data-w="948" data-h="214"/>
+<path d="" fill="none" stroke="#3ad7ff" stroke-width="4" stroke-linejoin="round" data-tm="perfil:hecho" data-x="26" data-y="188" data-w="948" data-h="214"/>
+<g clip-path="url(#caja)"><g data-tm="perfil:punto" data-x="26" data-y="188" data-w="948" data-h="214"><line x1="0" y1="0" x2="0" y2="234" stroke="#ffb21e" stroke-width="2" stroke-dasharray="5 5"/></g></g>
+<g data-tm="perfil:punto" data-x="26" data-y="188" data-w="948" data-h="214">
+  <circle cx="0" cy="0" r="19" fill="none" stroke="#ffb21e" stroke-width="3"/>
+  <circle cx="0" cy="0" r="8" fill="#ffb21e"/>
+</g>
+</svg>

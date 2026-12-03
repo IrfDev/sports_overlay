@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="568" height="258" viewBox="0 0 568 258">
+<defs>
+<filter id="contorno" filterUnits="userSpaceOnUse" x="0" y="0" width="568" height="258" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComponentTransfer in="b" result="linea"><feFuncA type="table" tableValues="0 0.92 0.92 0.92 0.92 0.92"/></feComponentTransfer><feOffset in="b" dx="0" dy="5" result="bajo"/><feComponentTransfer in="bajo" result="caida"><feFuncA type="table" tableValues="0 0.62 0.62 0.62"/></feComponentTransfer><feMerge><feMergeNode in="caida"/><feMergeNode in="linea"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+[]
+</defs>
+<g filter="url(#contorno)">
+<text x="20.0" y="56.0" font-family="Ubuntu Sans" font-size="34" font-weight="700" font-stretch="condensed" fill="#c8f1f0" letter-spacing="4" data-tm="texto:etiqueta">PULSO</text>
+<text x="547.0" y="56.0" font-family="Ubuntu Sans" font-size="34" font-stretch="condensed" text-anchor="end"><tspan font-weight="700" fill="#c8f1f0" letter-spacing="2">MÁX</tspan><tspan dx="10" font-weight="800" fill="#ffffff" data-tm="texto:max">172</tspan></text>
+<g transform="translate(20.0 89.0) scale(1.2800)" fill="none" stroke="#e0652c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-tm="zona:stroke"><path d="M50,88 C30,74 6,56 6,34 C6,19 17,9 30,9 C39,9 46,14 50,22 C54,14 61,9 70,9 C83,9 94,19 94,34 C94,56 70,74 50,88 Z"/></g>
+<text x="434.0" y="224.0" font-family="Ubuntu Sans" font-size="200" font-weight="800" font-stretch="condensed" fill="#ffffff" text-anchor="end" data-tm="texto:valor">148</text>
+<rect x="452.0" y="86.0" width="66.2" height="50" rx="25" fill="#e0652c" data-tm="zona:fill"/>
+<text x="485.1" y="123.1" font-family="Ubuntu Sans" font-size="34" font-weight="800" font-stretch="condensed" fill="#03111a" text-anchor="middle" data-tm="texto:zona">Z3</text>
+<text x="452.0" y="224.0" font-family="Ubuntu Sans" font-size="54" font-weight="700" font-stretch="condensed" fill="#c8f1f0" letter-spacing="2" data-tm="texto:unidad">LPM</text>
+</g>
+</svg>

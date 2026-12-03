@@ -1,0 +1,94 @@
+{
+  "nombre": "Lavanda",
+  "descripcion": "Overlays modernos sin paneles en lavanda suave y blanco: etiquetas chicas espaciadas sobre cifras grandes y ligeras, ruta lavanda con punto blanco, pendiente con una barra fina, perfil en trazo fino y la hora y la temperatura apiladas abajo a la izquierda.",
+  "autor": "frai",
+  "version": 1,
+  "lienzo": {
+    "ancho": 3840,
+    "alto": 2160
+  },
+  "colores_zonas": [
+    "#d8d2e8",
+    "#a9c8ff",
+    "#9be3c4",
+    "#ffe3a3",
+    "#ffb38a",
+    "#ff8fb1"
+  ],
+  "etiquetas": {
+    "velocidad": "VELOCIDAD",
+    "ritmo": "RITMO",
+    "fc": "FRECUENCIA CARDIACA",
+    "cadencia": "CADENCIA",
+    "potencia": "POTENCIA",
+    "pendiente": "PENDIENTE",
+    "altitud": "ALTITUD",
+    "distancia": "DISTANCIA",
+    "ruta": "RUTA",
+    "tiempo": "TIEMPO",
+    "hora": "HORA",
+    "temperatura": "TEMPERATURA"
+  },
+  "unidades": {
+    "velocidad": "km/h",
+    "ritmo": "min/km",
+    "fc": "lpm",
+    "cadencia": "rpm",
+    "potencia": "W",
+    "pendiente": "%",
+    "altitud": "m",
+    "distancia": "km",
+    "temperatura": "°C"
+  },
+  "disposicion": {
+    "ruta": {
+      "x": 0.0198,
+      "y": 0.0241
+    },
+    "pendiente": {
+      "x": 0.0219,
+      "y": 0.3019
+    },
+    "altitud": {
+      "x": 0.6979,
+      "y": 0.0259
+    },
+    "fc": {
+      "x": 0.7745,
+      "y": 0.8514
+    },
+    "velocidad": {
+      "x": 0.7833,
+      "y": 0.7231
+    },
+    "cadencia": {
+      "x": 0.7833,
+      "y": 0.5949
+    },
+    "potencia": {
+      "x": 0.7833,
+      "y": 0.4667
+    },
+    "ritmo": {
+      "x": 0.7833,
+      "y": 0.7231
+    },
+    "hora": {
+      "x": 0.0219,
+      "y": 0.912
+    },
+    "temperatura": {
+      "x": 0.0219,
+      "y": 0.8463
+    },
+    "tiempo": {
+      "x": 0.0208,
+      "y": 0.7162
+    },
+    "distancia": {
+      "x": 0.0208,
+      "y": 0.588
+    }
+  },
+  "en_pausa": "ocultar"
+}

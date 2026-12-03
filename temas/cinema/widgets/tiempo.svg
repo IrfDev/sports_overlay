@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="200" viewBox="0 0 640 200">
+  <defs><filter id="sombra" x="-10%" y="-10%" width="120%" height="130%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="3" result="o"/><feComponentTransfer in="o" result="s"><feFuncA type="linear" slope="0.6"/></feComponentTransfer><feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <g filter="url(#sombra)" font-family="Montserrat" fill="#ffffff">
+    <text x="20" y="54" font-size="30" font-weight="500" letter-spacing="9" opacity="0.85" data-tm="texto:etiqueta">TIEMPO</text>
+    <rect x="20" y="74" width="110" height="3" opacity="0.75"/>
+    <text x="20" y="176" font-size="96" font-weight="300" letter-spacing="2" data-tm="texto:valor">1:23:45</text>
+    <g data-tm="estado:pausa">
+      <rect x="250" y="24" width="170" height="40" rx="20" fill="#ffffff" opacity="0.9"/>
+      <text x="335" y="53" font-size="24" font-weight="700" letter-spacing="6" text-anchor="middle" fill="#111111">PAUSA</text>
+    </g>
+  </g>
+</svg>

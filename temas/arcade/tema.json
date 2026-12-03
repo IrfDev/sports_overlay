@@ -1,0 +1,83 @@
+{
+  "nombre": "Arcade",
+  "descripcion": "HUD de videojuego de 16 bits: marcos de píxeles con sombra dura, pestañas de colores, corazón del color de la zona, barras de energía por segmentos, marcador con ceros, mapa de bolitas con el jugador 1P y pantalla de PAUSA.",
+  "autor": "frai",
+  "version": 1,
+  "lienzo": {
+    "ancho": 3840,
+    "alto": 2160
+  },
+  "colores_zonas": [
+    "#9aa6c8",
+    "#3d8bff",
+    "#33e05a",
+    "#ffd23c",
+    "#ff9a2e",
+    "#ff3a4c"
+  ],
+  "etiquetas": {
+    "fc": "PULSO"
+  },
+  "unidades": {
+    "velocidad": "KM/H",
+    "ritmo": "MIN/KM",
+    "fc": "LPM",
+    "cadencia": "RPM",
+    "potencia": "W",
+    "pendiente": "%",
+    "altitud": "M",
+    "distancia": "KM",
+    "temperatura": "°C"
+  },
+  "disposicion": {
+    "tiempo": {
+      "x": 0.025,
+      "y": 0.0444
+    },
+    "distancia": {
+      "x": 0.7583,
+      "y": 0.0444
+    },
+    "hora": {
+      "x": 0.2625,
+      "y": 0.0444
+    },
+    "temperatura": {
+      "x": 0.4771,
+      "y": 0.0444
+    },
+    "ruta": {
+      "x": 0.8167,
+      "y": 0.2083
+    },
+    "altitud": {
+      "x": 0.7063,
+      "y": 0.7287
+    },
+    "fc": {
+      "x": 0.025,
+      "y": 0.7907
+    },
+    "velocidad": {
+      "x": 0.2352,
+      "y": 0.8037
+    },
+    "ritmo": {
+      "x": 0.2352,
+      "y": 0.8102
+    },
+    "cadencia": {
+      "x": 0.4685,
+      "y": 0.8037
+    },
+    "potencia": {
+      "x": 0.025,
+      "y": 0.6491
+    },
+    "pendiente": {
+      "x": 0.7958,
+      "y": 0.5546
+    }
+  },
+  "en_pausa": "ocultar"
+}

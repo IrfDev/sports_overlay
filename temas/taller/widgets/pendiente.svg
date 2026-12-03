@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="622" height="360" viewBox="0 0 622 360">
+<defs>
+<filter id="contorno" filterUnits="userSpaceOnUse" x="0" y="0" width="622" height="360" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComponentTransfer in="b" result="linea"><feFuncA type="table" tableValues="0 0.92 0.92 0.92 0.92 0.92"/></feComponentTransfer><feOffset in="b" dx="0" dy="5" result="bajo"/><feComponentTransfer in="bajo" result="caida"><feFuncA type="table" tableValues="0 0.62 0.62 0.62"/></feComponentTransfer><feMerge><feMergeNode in="caida"/><feMergeNode in="linea"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+[]
+</defs>
+<g filter="url(#contorno)">
+<g transform="translate(20.0 22.7) scale(0.4250)" fill="none" stroke="#e0652c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M6,86 H94 V22 Z"/><path d="M30,86 A24,24 0 0 0 28,72"/></g><text x="72.5" y="56.0" font-family="Ubuntu Sans" font-size="34" font-weight="700" font-stretch="condensed" fill="#c8f1f0" letter-spacing="4" data-tm="texto:etiqueta">PENDIENTE</text>
+<path d="M32,209.0 L222.5,99.0 A220,220 0 0 1 222.5,319.0 Z" fill="#0d2633" fill-opacity="0.78"/>
+<path d="" fill="none" stroke="#e0652c" stroke-width="220" data-tm="arco:valor" data-cx="32" data-cy="209.0" data-r="110.0" data-a0="90" data-a1="60" data-min="0" data-max="15"/>
+<path d="" fill="none" stroke="#c8f1f0" stroke-width="220" data-tm="arco:valor" data-cx="32" data-cy="209.0" data-r="110.0" data-a0="90" data-a1="120" data-min="0" data-max="-15"/>
+<path d="M229.5,95.0 L239.8,89.0 M246.2,131.0 L257.5,126.9 M256.5,169.4 L268.4,167.3 M260.0,209.0 L272.0,209.0 M256.5,248.6 L268.4,250.7 M246.2,287.0 L257.5,291.1 M229.5,323.0 L239.8,329.0" stroke="#ffffff" stroke-opacity="0.7" stroke-width="3"/>
+<path d="M229.5,95.0 L248.5,84.0 M260.0,209.0 L282.0,209.0 M229.5,323.0 L248.5,334.0" stroke="#ffffff" stroke-width="5"/>
+<path d="M32,209.0 H252" stroke="#ffffff" stroke-opacity="0.55" stroke-width="3" stroke-dasharray="10 8"/>
+<g data-tm="girar:valor" data-cx="32" data-cy="209.0" data-min="-15" data-max="15" data-a0="120" data-a1="60"><path d="M32,209.0 V-25.0" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/></g>
+<circle cx="32" cy="209.0" r="11" fill="#03111a" stroke="#e0652c" stroke-width="6"/>
+<text x="547.4" y="276.4" font-family="Ubuntu Sans" font-size="190" font-weight="800" font-stretch="condensed" fill="#ffffff" text-anchor="end" data-tm="texto:valor">+6</text>
+<text x="557.4" y="276.4" font-family="Ubuntu Sans" font-size="64" font-weight="700" font-stretch="condensed" fill="#c8f1f0" data-tm="texto:unidad">%</text>
+</g>
+</svg>

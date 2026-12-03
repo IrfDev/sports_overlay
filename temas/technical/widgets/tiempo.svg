@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="220" viewBox="0 0 640 220">
+
+<rect x="3" y="3" width="634" height="214" rx="6" fill="#03111b" fill-opacity="0.72" stroke="#3ad7ff" stroke-opacity="0.35" stroke-width="2" data-tm="estado:activo,sindatos,fin"/>
+<path d="M3,31 V3 H31 M609,3 H637 V31 M637,189 V217 H609 M31,217 H3 V189" fill="none" stroke="#3ad7ff" stroke-width="4" data-tm="estado:activo,sindatos,fin"/>
+<g data-tm="estado:pausa">
+  <rect x="3" y="3" width="634" height="214" rx="6" fill="#03111b" fill-opacity="0.72" stroke="#ffb21e" stroke-opacity="0.6" stroke-width="2"/>
+  <path d="M3,31 V3 H31 M609,3 H637 V31 M637,189 V217 H609 M31,217 H3 V189" fill="none" stroke="#ffb21e" stroke-width="4"/>
+  <rect x="452" y="20" width="164" height="40" rx="4" fill="#ffb21e"/>
+  <text x="534" y="50" font-family="Inconsolata" font-size="28" letter-spacing="6" fill="#03111b" text-anchor="middle">PAUSA</text>
+</g>
+<text x="26" y="50" font-family="Inconsolata" font-size="28" letter-spacing="6" fill="#3ad7ff" text-anchor="start" data-tm="texto:etiqueta" >TIEMPO</text>
+<text x="614" y="50" font-family="Inconsolata" font-size="28" letter-spacing="3" fill="#3ad7ff" fill-opacity="0.85" text-anchor="end" data-tm="estado:activo,sindatos,fin">TOTAL <tspan fill="#effcff" data-tm="texto:total">57:58</tspan></text>
+<text x="26" y="184" font-family="'IBM 3270'" font-size="120" fill="#effcff" data-tm="texto:valor">1:23:45</text>
+</svg>

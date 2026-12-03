@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="257" height="148" viewBox="0 0 257 148">
+<defs><filter id="sombra" filterUnits="userSpaceOnUse" x="0" y="0" width="257" height="148" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.8" result="d"/><feOffset in="d" dx="2" dy="3" result="o"/><feFlood flood-color="#0a0d04" flood-opacity="0.6"/><feComposite in2="o" operator="in" result="s"/><feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g filter="url(#sombra)">
+<text x="24" y="78" font-family="Ubuntu Sans Mono" font-size="76" font-weight="600" fill="#d4ff3a"><tspan data-tm="texto:valor">09:46</tspan></text>
+<g data-tm="estado:activo,sindatos,fin"><text x="24" y="116" font-family="Ubuntu Sans Mono" font-size="28" font-weight="500" fill="#e2e6dc" letter-spacing="3" data-tm="texto:etiqueta">ETIQUETA</text></g><g data-tm="estado:pausa"><text x="24" y="116" font-family="Ubuntu Sans Mono" font-size="28" font-weight="500" fill="#d4ff3a" letter-spacing="3">PAUSA</text></g>
+</g>
+</svg>

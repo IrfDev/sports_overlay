@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="306" viewBox="0 0 864 306">
+<defs>
+<clipPath id="nivel"><rect x="40" y="234" width="472" height="16" data-tm="barra:valor" /></clipPath>
+</defs>
+<path d="M24,48 H848 v8 h8 v8 h8 V290 h-8 v8 h-8 v8 H24 v-8 h-8 v-8 h-8 V64 h8 v-8 h8 v-8 Z M16,40 H840 v8 h8 v8 h8 V282 h-8 v8 h-8 v8 H16 v-8 h-8 v-8 h-8 V56 h8 v-8 h8 v-8 Z" fill="#000000" fill-opacity="0.55" fill-rule="evenodd" />
+<path d="M16,40 H840 v8 h8 v8 h8 V282 h-8 v8 h-8 v8 H16 v-8 h-8 v-8 h-8 V56 h8 v-8 h8 v-8 Z M16,48 H840 v8 h8 V282 h-8 v8 H16 v-8 h-8 V56 h8 v-8 Z" fill="#000000" fill-rule="evenodd" />
+<path d="M16,48 H840 v8 h8 V282 h-8 v8 H16 v-8 h-8 V56 h8 v-8 Z M24,56 H832 v8 h8 V274 h-8 v8 H24 v-8 h-8 V64 h8 v-8 Z" fill="#ffffff" fill-rule="evenodd" />
+<path d="M24,56 H832 v8 h8 V274 h-8 v8 H24 v-8 h-8 V64 h8 v-8 Z" fill="#170f3c" fill-opacity="0.8"  />
+<g data-tm="estado:activo,sindatos">
+<path d="M40,8 H360 v8 h8 V80 h-8 v8 H40 v-8 h-8 V16 h8 v-8 Z M32,0 H352 v8 h8 V72 h-8 v8 H32 v-8 h-8 V8 h8 v-8 Z" fill="#000000" fill-opacity="0.55" fill-rule="evenodd" />
+<path d="M32,0 H352 v8 h8 V72 h-8 v8 H32 v-8 h-8 V8 h8 v-8 Z M32,8 H352 V72 H32 V8 Z" fill="#000000" fill-rule="evenodd" />
+<path d="M32,8 H352 V72 H32 V8 Z" fill="#3fd8ff" fill-opacity="1.0"  />
+<rect x="32" y="8" width="320" height="8" fill="#ffffff" fill-opacity="0.45"/>
+<rect x="32" y="64" width="320" height="8" fill="#000000" fill-opacity="0.22"/>
+<path d="M48,22h35v5h-35zM53,27h5v5h-5zM73,27h5v5h-5zM58,32h5v5h-5zM68,32h5v5h-5zM63,37h5v5h-5zM58,42h15v5h-15zM53,47h25v5h-25zM48,52h35v5h-35z" fill="#12082a" />
+<text x="98" y="57" font-family="'Px TandyNew TV'" font-size="40" data-tm="texto:etiqueta" fill="#12082a">TIEMPO</text>
+</g>
+<g data-tm="estado:pausa">
+<path d="M40,8 H312 v8 h8 V80 h-8 v8 H40 v-8 h-8 V16 h8 v-8 Z M32,0 H304 v8 h8 V72 h-8 v8 H32 v-8 h-8 V8 h8 v-8 Z" fill="#000000" fill-opacity="0.55" fill-rule="evenodd" />
+<path d="M32,0 H304 v8 h8 V72 h-8 v8 H32 v-8 h-8 V8 h8 v-8 Z M32,8 H304 V72 H32 V8 Z" fill="#000000" fill-rule="evenodd" />
+<path d="M32,8 H304 V72 H32 V8 Z" fill="#ffd23c" fill-opacity="1.0"  />
+<rect x="32" y="8" width="272" height="8" fill="#ffffff" fill-opacity="0.45"/>
+<rect x="32" y="64" width="272" height="8" fill="#000000" fill-opacity="0.22"/>
+<path d="M48,22h10v5h-10zM63,22h10v5h-10zM48,27h10v5h-10zM63,27h10v5h-10zM48,32h10v5h-10zM63,32h10v5h-10zM48,37h10v5h-10zM63,37h10v5h-10zM48,42h10v5h-10zM63,42h10v5h-10zM48,47h10v5h-10zM63,47h10v5h-10zM48,52h10v5h-10zM63,52h10v5h-10z" fill="#12082a" />
+<text x="88" y="57" font-family="'Px TandyNew TV'" font-size="40" fill="#12082a">PAUSA</text>
+</g>
+<g data-tm="estado:fin">
+<path d="M40,8 H272 v8 h8 V80 h-8 v8 H40 v-8 h-8 V16 h8 v-8 Z M32,0 H264 v8 h8 V72 h-8 v8 H32 v-8 h-8 V8 h8 v-8 Z" fill="#000000" fill-opacity="0.55" fill-rule="evenodd" />
+<path d="M32,0 H264 v8 h8 V72 h-8 v8 H32 v-8 h-8 V8 h8 v-8 Z M32,8 H264 V72 H32 V8 Z" fill="#000000" fill-rule="evenodd" />
+<path d="M32,8 H264 V72 H32 V8 Z" fill="#46e65c" fill-opacity="1.0"  />
+<rect x="32" y="8" width="232" height="8" fill="#ffffff" fill-opacity="0.45"/>
+<rect x="32" y="64" width="232" height="8" fill="#000000" fill-opacity="0.22"/>
+<path d="M48,22h5v5h-5zM58,22h5v5h-5zM68,22h5v5h-5zM53,27h5v5h-5zM63,27h5v5h-5zM73,27h5v5h-5zM48,32h5v5h-5zM58,32h5v5h-5zM68,32h5v5h-5zM53,37h5v5h-5zM63,37h5v5h-5zM73,37h5v5h-5zM48,42h5v5h-5zM48,47h5v5h-5zM48,52h5v5h-5z" fill="#12082a" />
+<text x="93" y="57" font-family="'Px TandyNew TV'" font-size="40" fill="#12082a">META</text>
+</g>
+<text x="838" y="216" font-family="'Px TandyNew TV'" font-size="112" text-anchor="end" data-tm="texto:valor; estado:activo,sindatos,fin" fill="#000000">1:23:45</text>
+<text x="824" y="202" font-family="'Px TandyNew TV'" font-size="112" text-anchor="end" data-tm="texto:valor; estado:activo,sindatos,fin" fill="#ffffff">1:23:45</text>
+<text x="838" y="216" font-family="'Px TandyNew TV'" font-size="112" text-anchor="end" data-tm="texto:valor; estado:pausa" fill="#000000">1:23:45</text>
+<text x="824" y="202" font-family="'Px TandyNew TV'" font-size="112" text-anchor="end" data-tm="texto:valor; estado:pausa" fill="#9a94d6">1:23:45</text>
+<g data-tm="estado:activo,sindatos,fin">
+<rect x="32" y="226" width="488" height="32" fill="#06031a"/>
+<rect x="40" y="234" width="16" height="16" fill="#2e2766"/>
+<rect x="64" y="234" width="16" height="16" fill="#2e2766"/>
+<rect x="88" y="234" width="16" height="16" fill="#2e2766"/>
+<rect x="112" y="234" width="16" height="16" fill="#2e2766"/>
+<rect x="136" y="234" width="16" height="16" fill="#2e2766"/>
+<rect x="160" y="234" width="16" height="16" fill="#2e2766"/>
+<rect x="184" y="234" width="16" height="16" fill="#2e2766"/>
+<rect x="208" y="234" width="16" height="16" fill="#2e2766"/>
+<rect x="232" y="234" width="16" height="16" fill="#2e2766"/>
+<rect x="256" y="234" width="16" height="16" fill="#2e2766"/>
+<rect x="280" y="234" width="16" height="16" fill="#2e2766"/>
+<rect x="304" y="234" width="16" height="16" fill="#2e2766"/>
+<rect x="328" y="234" width="16" height="16" fill="#2e2766"/>
+<rect x="352" y="234" width="16" height="16" fill="#2e2766"/>
+<rect x="376" y="234" width="16" height="16" fill="#2e2766"/>
+<rect x="400" y="234" width="16" height="16" fill="#2e2766"/>
+<rect x="424" y="234" width="16" height="16" fill="#2e2766"/>
+<rect x="448" y="234" width="16" height="16" fill="#2e2766"/>
+<rect x="472" y="234" width="16" height="16" fill="#2e2766"/>
+<rect x="496" y="234" width="16" height="16" fill="#2e2766"/>
+<g clip-path="url(#nivel)"><rect x="40" y="234" width="16" height="16" fill="#3fd8ff"/><rect x="40" y="234" width="16" height="4" fill="#ffffff" fill-opacity="0.45"/><rect x="40" y="246" width="16" height="4" fill="#000000" fill-opacity="0.25"/><rect x="64" y="234" width="16" height="16" fill="#3fd8ff"/><rect x="64" y="234" width="16" height="4" fill="#ffffff" fill-opacity="0.45"/><rect x="64" y="246" width="16" height="4" fill="#000000" fill-opacity="0.25"/><rect x="88" y="234" width="16" height="16" fill="#3fd8ff"/><rect x="88" y="234" width="16" height="4" fill="#ffffff" fill-opacity="0.45"/><rect x="88" y="246" width="16" height="4" fill="#000000" fill-opacity="0.25"/><rect x="112" y="234" width="16" height="16" fill="#3fd8ff"/><rect x="112" y="234" width="16" height="4" fill="#ffffff" fill-opacity="0.45"/><rect x="112" y="246" width="16" height="4" fill="#000000" fill-opacity="0.25"/><rect x="136" y="234" width="16" height="16" fill="#3fd8ff"/><rect x="136" y="234" width="16" height="4" fill="#ffffff" fill-opacity="0.45"/><rect x="136" y="246" width="16" height="4" fill="#000000" fill-opacity="0.25"/><rect x="160" y="234" width="16" height="16" fill="#5b8cff"/><rect x="160" y="234" width="16" height="4" fill="#ffffff" fill-opacity="0.45"/><rect x="160" y="246" width="16" height="4" fill="#000000" fill-opacity="0.25"/><rect x="184" y="234" width="16" height="16" fill="#5b8cff"/><rect x="184" y="234" width="16" height="4" fill="#ffffff" fill-opacity="0.45"/><rect x="184" y="246" width="16" height="4" fill="#000000" fill-opacity="0.25"/><rect x="208" y="234" width="16" height="16" fill="#5b8cff"/><rect x="208" y="234" width="16" height="4" fill="#ffffff" fill-opacity="0.45"/><rect x="208" y="246" width="16" height="4" fill="#000000" fill-opacity="0.25"/><rect x="232" y="234" width="16" height="16" fill="#5b8cff"/><rect x="232" y="234" width="16" height="4" fill="#ffffff" fill-opacity="0.45"/><rect x="232" y="246" width="16" height="4" fill="#000000" fill-opacity="0.25"/><rect x="256" y="234" width="16" height="16" fill="#5b8cff"/><rect x="256" y="234" width="16" height="4" fill="#ffffff" fill-opacity="0.45"/><rect x="256" y="246" width="16" height="4" fill="#000000" fill-opacity="0.25"/><rect x="280" y="234" width="16" height="16" fill="#b57bff"/><rect x="280" y="234" width="16" height="4" fill="#ffffff" fill-opacity="0.45"/><rect x="280" y="246" width="16" height="4" fill="#000000" fill-opacity="0.25"/><rect x="304" y="234" width="16" height="16" fill="#b57bff"/><rect x="304" y="234" width="16" height="4" fill="#ffffff" fill-opacity="0.45"/><rect x="304" y="246" width="16" height="4" fill="#000000" fill-opacity="0.25"/><rect x="328" y="234" width="16" height="16" fill="#b57bff"/><rect x="328" y="234" width="16" height="4" fill="#ffffff" fill-opacity="0.45"/><rect x="328" y="246" width="16" height="4" fill="#000000" fill-opacity="0.25"/><rect x="352" y="234" width="16" height="16" fill="#b57bff"/><rect x="352" y="234" width="16" height="4" fill="#ffffff" fill-opacity="0.45"/><rect x="352" y="246" width="16" height="4" fill="#000000" fill-opacity="0.25"/><rect x="376" y="234" width="16" height="16" fill="#b57bff"/><rect x="376" y="234" width="16" height="4" fill="#ffffff" fill-opacity="0.45"/><rect x="376" y="246" width="16" height="4" fill="#000000" fill-opacity="0.25"/><rect x="400" y="234" width="16" height="16" fill="#ff66d6"/><rect x="400" y="234" width="16" height="4" fill="#ffffff" fill-opacity="0.45"/><rect x="400" y="246" width="16" height="4" fill="#000000" fill-opacity="0.25"/><rect x="424" y="234" width="16" height="16" fill="#ff66d6"/><rect x="424" y="234" width="16" height="4" fill="#ffffff" fill-opacity="0.45"/><rect x="424" y="246" width="16" height="4" fill="#000000" fill-opacity="0.25"/><rect x="448" y="234" width="16" height="16" fill="#ff66d6"/><rect x="448" y="234" width="16" height="4" fill="#ffffff" fill-opacity="0.45"/><rect x="448" y="246" width="16" height="4" fill="#000000" fill-opacity="0.25"/><rect x="472" y="234" width="16" height="16" fill="#ff66d6"/><rect x="472" y="234" width="16" height="4" fill="#ffffff" fill-opacity="0.45"/><rect x="472" y="246" width="16" height="4" fill="#000000" fill-opacity="0.25"/><rect x="496" y="234" width="16" height="16" fill="#ff66d6"/><rect x="496" y="234" width="16" height="4" fill="#ffffff" fill-opacity="0.45"/><rect x="496" y="246" width="16" height="4" fill="#000000" fill-opacity="0.25"/></g>
+<path d="M550,222h5v5h-5zM560,222h5v5h-5zM570,222h5v5h-5zM555,227h5v5h-5zM565,227h5v5h-5zM575,227h5v5h-5zM550,232h5v5h-5zM560,232h5v5h-5zM570,232h5v5h-5zM555,237h5v5h-5zM565,237h5v5h-5zM575,237h5v5h-5z" fill="#000000" />
+<path d="M555,222h5v5h-5zM565,222h5v5h-5zM575,222h5v5h-5zM550,227h5v5h-5zM560,227h5v5h-5zM570,227h5v5h-5zM555,232h5v5h-5zM565,232h5v5h-5zM575,232h5v5h-5zM550,237h5v5h-5zM560,237h5v5h-5zM570,237h5v5h-5z" fill="#ffffff" />
+<path d="M550,242h5v5h-5zM550,247h5v5h-5zM550,252h5v5h-5zM550,257h5v5h-5z" fill="#ffffff" />
+<text x="824" y="252" font-family="'Px TandyNew TV'" font-size="32" text-anchor="end" data-tm="texto:total" fill="#000000">57:58</text>
+<text x="820" y="248" font-family="'Px TandyNew TV'" font-size="32" text-anchor="end" data-tm="texto:total" fill="#ffffff">57:58</text>
+</g>
+<g data-tm="estado:pausa"><text x="45" y="257" font-family="'Px TandyNew TV'" font-size="40" fill="#000000">PULSA START</text>
+<text x="40" y="252" font-family="'Px TandyNew TV'" font-size="40" fill="#ffd23c">PULSA START</text></g>
+</svg>

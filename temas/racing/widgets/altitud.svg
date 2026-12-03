@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1067" height="382" viewBox="0 0 1067 382">
+<defs></defs>
+<g transform="translate(79.9 0) skewX(-12)">
+<g ><rect x="0" y="0" width="230" height="50" fill="#e4ff1a"/>
+<text x="18" y="36" font-family="Montserrat" font-weight="900" font-size="28" letter-spacing="3" fill="#0b0c10" data-tm="texto:etiqueta">ALTITUD</text></g>
+<rect x="236" y="0" width="420" height="50" fill="#0b0c10" fill-opacity="0.9"/>
+<text x="254" y="36" font-family="Montserrat" font-weight="900" font-size="26" letter-spacing="2" fill="#e4ff1a">MÍN <tspan fill="#ffffff" data-tm="texto:min">2,110</tspan>   MÁX <tspan fill="#ffffff" data-tm="texto:max">2,402</tspan></text>
+<rect x="0" y="56" width="980" height="320" fill="#0b0c10" fill-opacity="0.9" />
+<rect x="0" y="56" width="12" height="320" fill="#e4ff1a" />
+<text x="300" y="168" font-family="Anton" font-size="96" fill="#ffffff" text-anchor="end" data-tm="texto:valor">2,295</text>
+<text x="312" y="166" font-family="Montserrat" font-weight="900" font-size="34" fill="#e4ff1a" data-tm="texto:unidad">M</text>
+</g>
+<defs><clipPath id="caja"><rect x="89" y="166" width="891" height="190"/></clipPath></defs>
+<path d="" fill="#ffffff" fill-opacity="0.12" data-tm="perfil:completo" data-relleno="1" data-x="109" data-y="196" data-w="851" data-h="160"/>
+<path d="" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="3" stroke-linejoin="round" data-tm="perfil:completo" data-x="109" data-y="196" data-w="851" data-h="160"/>
+<path d="" fill="#e4ff1a" fill-opacity="0.34" data-tm="perfil:hecho" data-relleno="1" data-x="109" data-y="196" data-w="851" data-h="160"/>
+<path d="" fill="none" stroke="#e4ff1a" stroke-width="5" stroke-linejoin="round" data-tm="perfil:hecho" data-x="109" data-y="196" data-w="851" data-h="160"/>
+<g clip-path="url(#caja)"><g data-tm="perfil:punto" data-x="109" data-y="196" data-w="851" data-h="160"><path d="M0,0 V200" stroke="#ffffff" stroke-width="3"/></g></g>
+<g data-tm="perfil:punto" data-x="109" data-y="196" data-w="851" data-h="160">
+  <circle cx="0" cy="0" r="14" fill="#0b0c10" stroke="#e4ff1a" stroke-width="5"/>
+  <circle cx="0" cy="0" r="5" fill="#ffffff"/>
+</g>
+</svg>

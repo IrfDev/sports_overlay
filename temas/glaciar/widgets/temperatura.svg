@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="100" viewBox="0 0 210 100">
+<defs><filter id="brillo" filterUnits="userSpaceOnUse" x="0" y="0" width="210" height="100" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="6" result="b"/><feFlood flood-color="#3fd2ff" flood-opacity="0.4"/><feComposite in2="b" operator="in" result="halo"/><feMorphology in="SourceAlpha" operator="dilate" radius="1.8" result="d0"/><feGaussianBlur in="d0" stdDeviation="1.2" result="s0"/><feOffset in="s0" dx="0" dy="1.5" result="s1"/><feFlood flood-color="#021018" flood-opacity="0.7"/><feComposite in2="s1" operator="in" result="sombra"/><feMerge><feMergeNode in="halo"/><feMergeNode in="sombra"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g filter="url(#brillo)">
+<text x="112" y="72" font-family="Ubuntu Sans" font-size="58" font-weight="700" fill="#7fe7ff" text-anchor="end" data-tm="texto:valor">22</text>
+<text x="120" y="72" font-family="Ubuntu Sans" font-size="30" font-weight="700" fill="#eefbff" data-tm="texto:unidad">°C</text>
+</g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="410" viewBox="0 0 660 410">
+<defs>
+<linearGradient id="bz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a5244"/><stop offset="1" stop-color="#121510"/></linearGradient>
+<linearGradient id="lcd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cad6b7"/><stop offset="1" stop-color="#a7b594"/></linearGradient>
+<linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bcc9a7"/><stop offset="1" stop-color="#9dac8a"/></linearGradient>
+<linearGradient id="brillo" x1="0" y1="0" x2="0.6" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.20"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<filter id="sombra" x="-8%" y="-8%" width="116%" height="122%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="4" result="b"/><feComponentTransfer in="b" result="s"><feFuncA type="linear" slope="0.6"/></feComponentTransfer><feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="panel"><rect x="26" y="70" width="608" height="314" rx="22"/></clipPath>
+</defs>
+<g filter="url(#sombra)"><rect x="14" y="58" width="632" height="338" rx="36" fill="url(#bz)"/><circle cx="560" cy="100" r="86" fill="url(#bz)"/></g>
+<rect x="15.5" y="59.5" width="629" height="335" rx="35" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="2"/>
+<rect x="26" y="70" width="608" height="314" rx="22" fill="url(#lcd)"/>
+<rect x="26" y="70" width="608" height="10" fill="#1a2016" fill-opacity="0.10" clip-path="url(#panel)"/>
+<circle cx="560" cy="100" r="86" fill="url(#bz)"/>
+<circle cx="560" cy="100" r="72" fill="url(#win)" />
+<circle cx="560" cy="100" r="70" fill="none" stroke="#1a2016" stroke-opacity="0.22" stroke-width="4"/>
+<rect x="40" y="84" width="422" height="50" rx="6" fill="#1a2016" />
+<text x="56" y="120" font-family="'Px IBM VGA8'" font-size="32" letter-spacing="3" fill="#cad6b7" data-tm="texto:etiqueta">HORA</text>
+<text x="448" y="120" font-family="'Px IBM VGA8'" font-size="32" letter-spacing="1" fill="#cad6b7" text-anchor="end" >24H</text>
+<path d="M560.0,48.0 L560.0,36.0" stroke="#1a2016" stroke-width="6"/>
+<path d="M589.0,49.8 L592.0,44.6" stroke="#1a2016" stroke-width="4"/>
+<path d="M610.2,71.0 L615.4,68.0" stroke="#1a2016" stroke-width="4"/>
+<path d="M612.0,100.0 L624.0,100.0" stroke="#1a2016" stroke-width="6"/>
+<path d="M610.2,129.0 L615.4,132.0" stroke="#1a2016" stroke-width="4"/>
+<path d="M589.0,150.2 L592.0,155.4" stroke="#1a2016" stroke-width="4"/>
+<path d="M560.0,152.0 L560.0,164.0" stroke="#1a2016" stroke-width="6"/>
+<path d="M531.0,150.2 L528.0,155.4" stroke="#1a2016" stroke-width="4"/>
+<path d="M509.8,129.0 L504.6,132.0" stroke="#1a2016" stroke-width="4"/>
+<path d="M508.0,100.0 L496.0,100.0" stroke="#1a2016" stroke-width="6"/>
+<path d="M509.8,71.0 L504.6,68.0" stroke="#1a2016" stroke-width="4"/>
+<path d="M531.0,49.8 L528.0,44.6" stroke="#1a2016" stroke-width="4"/>
+<rect x="556" y="68" width="8" height="38" fill="#1a2016" data-tm="girar:valor" data-cx="560" data-cy="100" data-min="0" data-max="86400" data-a0="0" data-a1="720"/>
+<rect x="557" y="50" width="6" height="56" fill="#1a2016" data-tm="girar:valor" data-cx="560" data-cy="100" data-min="0" data-max="86400" data-a0="0" data-a1="8640"/>
+<rect x="553" y="93" width="14" height="14" fill="#1a2016"/>
+<text x="1100.0" y="364" transform="scale(0.56 1)" font-family="'Px ToshibaLCD 8x8'" font-size="192" text-anchor="end" fill="#1a2016" fill-opacity="0.09">88:88</text>
+<text x="1100.0" y="364" transform="scale(0.56 1)" font-family="'Px ToshibaLCD 8x8'" font-size="192" text-anchor="end" fill="#1a2016" data-tm="texto:valor">18:42</text>
+<rect x="26" y="70" width="608" height="314" rx="22" fill="url(#brillo)"/>
+</svg>

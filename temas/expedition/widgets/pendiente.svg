@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="310" viewBox="0 0 560 310">
+<defs><filter id="sombra" x="-6%" y="-8%" width="112%" height="124%"><feGaussianBlur in="SourceAlpha" stdDeviation="7"/><feOffset dy="5" result="b"/><feComponentTransfer in="b" result="s"><feFuncA type="linear" slope="0.5"/></feComponentTransfer><feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge></filter><clipPath id="papel"><rect x="22" y="20" width="516" height="260"/></clipPath></defs>
+<rect x="10" y="8" width="540" height="284" rx="4" fill="#f2ead7" fill-opacity="0.94" stroke="#2a2119" stroke-width="3" filter="url(#sombra)" />
+<rect x="20" y="18" width="520" height="264" fill="none" stroke="#2a2119" stroke-opacity="0.5" stroke-width="1.5" />
+<path d="M40,60 L50,40 L60,60 Z" fill="#c4861b"/>
+<text x="72" y="60" font-family="Montserrat" font-weight="800" font-size="28" letter-spacing="6" fill="#2a2119" data-tm="texto:etiqueta">PENDIENTE</text>
+<path d="M40,74 H520" stroke="#2a2119" stroke-opacity="0.35" stroke-width="1.5"/>
+
+<text x="244" y="234" font-family="Anton" font-size="140" fill="#2a2119" text-anchor="end" data-tm="texto:valor">+6</text>
+<text x="254" y="234" font-family="Montserrat" font-weight="800" font-size="44" fill="#a8461f" data-tm="texto:unidad">%</text>
+<circle cx="396" cy="172" r="76" fill="none" stroke="#2a2119" stroke-width="3"/>
+<path d="M451.4,140.0 L461.8,134.0 M456.1,150.1 L467.4,146.0 M459.0,160.9 L470.8,158.8 M460.0,172.0 L472.0,172.0 M459.0,183.1 L470.8,185.2 M456.1,193.9 L467.4,198.0 M451.4,204.0 L461.8,210.0" stroke="#2a2119" stroke-width="2.5"/>
+<path d="M340.6,204.0 L330.2,210.0 M335.9,193.9 L324.6,198.0 M333.0,183.1 L321.2,185.2 M332.0,172.0 L320.0,172.0 M333.0,160.9 L321.2,158.8 M335.9,150.1 L324.6,146.0 M340.6,140.0 L330.2,134.0" stroke="#2a2119" stroke-width="2.5"/>
+<path d="M334,172 H458" stroke="#2a2119" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 6"/>
+<g data-tm="girar:valor" data-cx="396" data-cy="172" data-min="-20" data-max="20" data-a0="30" data-a1="-30">
+  <path d="M326,172 H466" stroke="#a8461f" stroke-width="7" stroke-linecap="round"/>
+  <path d="M470,172 l-22,-11 v22 Z" fill="#a8461f"/>
+</g>
+<circle cx="396" cy="172" r="9" fill="#2a2119"/>
+<text x="475" y="131" font-family="Montserrat" font-weight="600" font-style="italic" font-size="20" fill="#2a2119" fill-opacity="0.8" text-anchor="start">+20</text>
+<text x="488" y="180" font-family="Montserrat" font-weight="600" font-style="italic" font-size="20" fill="#2a2119" fill-opacity="0.8" text-anchor="start">0</text>
+<text x="475" y="229" font-family="Montserrat" font-weight="600" font-style="italic" font-size="20" fill="#2a2119" fill-opacity="0.8" text-anchor="start">−20</text>
+
+</svg>

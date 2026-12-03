@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340">
+<rect x="0" y="0" width="720" height="340" fill="#f6f5f1"/>
+<rect x="0" y="0" width="720" height="20" fill="#111111"/>
+<circle cx="162" cy="180" r="130" fill="#c5cacf"/>
+<path d="" fill="none" stroke="#e30613" stroke-width="130" stroke-linecap="butt" data-tm="arco:valor" data-cx="162" data-cy="180" data-r="65.0" data-a0="0" data-a1="360"/>
+<rect x="159" y="50" width="6" height="130" fill="#111111"/>
+<text x="332" y="82" font-family="Nimbus Sans" font-size="36" font-weight="bold" fill="#111111" data-tm="texto:etiqueta">cadencia</text>
+<text x="688" y="82" font-family="Nimbus Sans" font-size="38" font-weight="bold" fill="#111111" text-anchor="end" data-tm="texto:unidad">rpm</text>
+<text x="688" y="302" font-family="Nimbus Sans" font-size="220" font-weight="bold" letter-spacing="-8" fill="#111111" text-anchor="end" data-tm="texto:valor">88</text>
+</svg>

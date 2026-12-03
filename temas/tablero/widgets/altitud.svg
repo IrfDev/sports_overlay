@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="420" viewBox="0 0 1040 420" >
+<defs>
+<linearGradient id="cromo" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#fbfcfd"/><stop offset="0.3" stop-color="#8c9298"/><stop offset="0.5" stop-color="#eef0f2"/>
+  <stop offset="0.75" stop-color="#4f545a"/><stop offset="1" stop-color="#c3c7cb"/></linearGradient>
+<linearGradient id="cromo2" x1="1" y1="1" x2="0" y2="0">
+  <stop offset="0" stop-color="#e9ecee"/><stop offset="0.5" stop-color="#5a5f65"/><stop offset="1" stop-color="#2a2d31"/></linearGradient>
+<radialGradient id="cara" cx="0.5" cy="0.42" r="0.6">
+  <stop offset="0" stop-color="#2a2f36"/><stop offset="0.7" stop-color="#121418"/><stop offset="1" stop-color="#07080a"/></radialGradient>
+<radialGradient id="tapa" cx="0.4" cy="0.35" r="0.7">
+  <stop offset="0" stop-color="#5b6067"/><stop offset="0.6" stop-color="#1b1d21"/><stop offset="1" stop-color="#050607"/></radialGradient>
+<linearGradient id="vidrio" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#ffffff" stop-opacity="0.13"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.02"/><stop offset="0.46" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<linearGradient id="rueda" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#000" stop-opacity="0.75"/><stop offset="0.22" stop-color="#000" stop-opacity="0"/>
+  <stop offset="0.78" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.75"/></linearGradient>
+<filter id="sombra" x="-10%" y="-10%" width="120%" height="125%"><feGaussianBlur in="SourceAlpha" stdDeviation="6"/><feOffset dy="5" result="b"/><feComponentTransfer in="b" result="s"><feFuncA type="linear" slope="0.65"/></feComponentTransfer><feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="brillo" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur in="SourceGraphic" stdDeviation="4" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="14" y="12" width="1012" height="390" rx="40" fill="url(#cromo)" filter="url(#sombra)"/>
+<rect x="23" y="21" width="994" height="372" rx="32" fill="url(#cara)"/>
+<rect x="26" y="24" width="988" height="366" rx="30" fill="none" stroke="#000" stroke-opacity="0.6" stroke-width="5"/>
+<circle cx="200" cy="232" r="160" fill="url(#cromo)"/>
+<circle cx="200" cy="232" r="148" fill="url(#cara)"/>
+<path d="M76.9,187.2 A131.0,131.0 0 0 1 91.4,158.7" fill="none" stroke="#e8342b" stroke-opacity="0.9" stroke-width="10"/>
+<path d="M94.8,193.7 L72.2,185.5 M135.8,140.3 L122.0,120.6 M200.0,120.0 L200.0,96.0 M264.2,140.3 L278.0,120.6 M305.2,193.7 L327.8,185.5" stroke="#f3f3ee" stroke-width="5" stroke-linecap="butt"/>
+<path d="M105.0,159.1 L92.1,149.2 M164.0,117.7 L159.1,102.3 M236.0,117.7 L240.9,102.3 M295.0,159.1 L307.9,149.2" stroke="#f3f3ee" stroke-opacity="0.85" stroke-width="2.5"/>
+<text x="117.3" y="217.7" font-family="Liberation Sans Narrow" font-weight="bold" font-size="26" fill="#f3f3ee" text-anchor="middle" data-tm="texto:escala_min">2,110</text>
+<text x="282.7" y="217.7" font-family="Liberation Sans Narrow" font-weight="bold" font-size="26" fill="#f3f3ee" text-anchor="middle" data-tm="texto:escala_max">2,402</text>
+<text x="200.0" y="151.4" font-family="Liberation Sans Narrow" font-weight="bold" font-size="26" fill="#f3f3ee" text-anchor="middle">½</text>
+<path d="M170,204 L190,176 L200,188 L210,172 L232,204 Z" fill="#9aa3ad"/>
+<path d="M186,182 L190,176 L194,182 M205,180 L210,172 L215,180" stroke="#0b0c0e" stroke-width="3" fill="none"/>
+<text x="200" y="324" font-family="Liberation Sans Narrow" font-weight="bold" font-size="22" letter-spacing="3" fill="#9aa3ad" text-anchor="middle" data-tm="texto:etiqueta">ALTITUD</text>
+<g data-tm="girar:valor" data-cx="200" data-cy="232" data-a0="-70" data-a1="70" >
+<path d="M194.0,258 L196.4,232 L197.5,100 L202.5,100 L203.6,232 L206.0,258 Z" fill="#ff5a1f" filter="url(#brillo)"/>
+<path d="M200,108 L200,212" stroke="#ffd2b8" stroke-width="2" stroke-opacity="0.8"/>
+</g>
+<circle cx="200" cy="232" r="22" fill="url(#cromo)"/>
+<circle cx="200" cy="232" r="18" fill="url(#tapa)"/>
+<rect x="392" y="48" width="600" height="318" rx="14" fill="#030507" stroke="#3b4047" stroke-width="2"/>
+<text x="968" y="140" font-family="Liberation Mono" font-weight="bold" font-size="76" fill="#ffc96b" text-anchor="end" data-tm="texto:valor">2,295</text>
+<text x="416" y="98" font-family="Liberation Sans Narrow" font-weight="bold" font-size="24" letter-spacing="2" fill="#9aa3ad">MÍN <tspan fill="#f3f3ee" data-tm="texto:min">2,110</tspan> m</text>
+<text x="416" y="134" font-family="Liberation Sans Narrow" font-weight="bold" font-size="24" letter-spacing="2" fill="#9aa3ad">MÁX <tspan fill="#f3f3ee" data-tm="texto:max">2,402</tspan> m</text>
+<text x="968" y="170" font-family="Liberation Sans Narrow" font-weight="bold" font-size="26" fill="#9aa3ad" text-anchor="end">msnm</text>
+<path d="M414,188.0 H970 M414,226.5 H970 M414,265.0 H970 M414,303.5 H970 M414,342.0 H970" stroke="#ffffff" stroke-opacity="0.07" stroke-width="2"/>
+<path d="" fill="#ffffff" fill-opacity="0.06" data-tm="perfil:completo" data-relleno="1" data-x="414" data-y="188" data-w="556" data-h="154"/>
+<path d="" fill="none" stroke="#7d8792" stroke-width="3" stroke-linejoin="round" data-tm="perfil:completo" data-x="414" data-y="188" data-w="556" data-h="154"/>
+<path d="" fill="#ffc96b" fill-opacity="0.22" data-tm="perfil:hecho" data-relleno="1" data-x="414" data-y="188" data-w="556" data-h="154"/>
+<path d="" fill="none" stroke="#ffc96b" stroke-width="4" stroke-linejoin="round" data-tm="perfil:hecho" data-x="414" data-y="188" data-w="556" data-h="154"/>
+<g data-tm="perfil:punto" data-x="414" data-y="188" data-w="556" data-h="154"><circle r="15" fill="#ff5a1f" fill-opacity="0.3"/><circle r="8" fill="#ff5a1f" stroke="#fff" stroke-width="3"/></g>
+</svg>

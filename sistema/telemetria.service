@@ -1,0 +1,16 @@
+[Unit]
+Description=telemetria: instrumentos de Garmin como PNG para los videos (catálogo y proyectos)
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/telemetria
+ExecStart=%h/telemetria/.venv/bin/python %h/telemetria/telemetria.py servicio
+Nice=10
+IOSchedulingClass=idle
+Restart=on-failure
+RestartSec=30
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=default.target

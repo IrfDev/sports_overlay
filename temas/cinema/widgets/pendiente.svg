@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="330" viewBox="0 0 460 330">
+  <defs><filter id="sombra" x="-10%" y="-10%" width="120%" height="130%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="3" result="o"/><feComponentTransfer in="o" result="s"><feFuncA type="linear" slope="0.6"/></feComponentTransfer><feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <g filter="url(#sombra)" font-family="Montserrat" fill="#ffffff">
+    <text x="20" y="58" font-size="30" font-weight="500" letter-spacing="9" opacity="0.85" data-tm="texto:etiqueta">PENDIENTE</text>
+    <rect x="20" y="78" width="110" height="3" opacity="0.75"/>
+    <text x="300" y="262" font-size="160" font-weight="200" text-anchor="end" data-tm="texto:valor">+6</text>
+    <text x="312" y="262" font-size="56" font-weight="300" opacity="0.85" data-tm="texto:unidad">%</text>
+    <g transform="translate(380 140)">
+      <line x1="-50" y1="0" x2="50" y2="0" stroke="#ffffff" stroke-width="3" opacity="0.3"/>
+      <line x1="-50" y1="0" x2="50" y2="0" stroke="#ffffff" stroke-width="6" stroke-linecap="round" data-tm="girar:valor" data-cx="0" data-cy="0" data-min="-20" data-max="20" data-a0="45" data-a1="-45"/>
+    </g>
+  </g>
+</svg>

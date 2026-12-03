@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+
+<rect x="3" y="3" width="594" height="594" rx="6" fill="#03111b" fill-opacity="0.72" stroke="#3ad7ff" stroke-opacity="0.35" stroke-width="2" />
+<path d="M3,31 V3 H31 M569,3 H597 V31 M597,569 V597 H569 M31,597 H3 V569" fill="none" stroke="#3ad7ff" stroke-width="4" />
+<path d="M26.0,84 V578 M94.5,84 V578 M163.0,84 V578 M231.5,84 V578 M300.0,84 V578 M368.5,84 V578 M437.0,84 V578 M505.5,84 V578 M574.0,84 V578 M26,84.0 H574 M26,145.8 H574 M26,207.5 H574 M26,269.2 H574 M26,331.0 H574 M26,392.8 H574 M26,454.5 H574 M26,516.2 H574 M26,578.0 H574" stroke="#3ad7ff" stroke-opacity="0.09" stroke-width="2"/>
+<text x="26" y="46" font-family="Inconsolata" font-size="28" letter-spacing="6" fill="#3ad7ff" text-anchor="start" data-tm="texto:etiqueta" >RUTA</text>
+<path d="M300,24 L290,46 L310,46 Z" fill="#ffb21e"/><text x="322" y="46" font-family="Inconsolata" font-size="28" fill="#ffb21e">N</text>
+<text x="574" y="46" font-family="'IBM 3270'" font-size="40" fill="#effcff" text-anchor="end" data-tm="texto:valor">42%</text>
+<rect x="26" y="62" width="548" height="6" fill="#3ad7ff" fill-opacity="0.18"/>
+<rect x="26" y="62" width="548" height="6" fill="#3ad7ff" data-tm="barra:valor" data-largo="548"/>
+<path d="" fill="none" stroke="#a6e6f7" stroke-opacity="0.5" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" data-tm="ruta:completa" data-x="46" data-y="96" data-w="508" data-h="470"/>
+<path d="" fill="none" stroke="#3ad7ff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" data-tm="ruta:hecha" data-x="46" data-y="96" data-w="508" data-h="470"/>
+<g data-tm="ruta:punto" data-x="46" data-y="96" data-w="508" data-h="470">
+  <circle cx="0" cy="0" r="22" fill="none" stroke="#ffb21e" stroke-width="3"/>
+  <rect x="-9" y="-9" width="18" height="18" fill="#ffb21e" transform="rotate(45)"/>
+</g>
+</svg>

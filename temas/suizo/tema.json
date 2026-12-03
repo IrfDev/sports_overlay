@@ -1,0 +1,83 @@
+{
+  "nombre": "Suizo",
+  "descripcion": "Cartel del estilo tipográfico internacional: bloques planos rojo señal, negro y blanco, retícula asimétrica, filetes gruesos, rótulos en minúscula a la izquierda y cifras grotescas enormes en Nimbus Sans Bold.",
+  "autor": "frai",
+  "version": 1,
+  "lienzo": {
+    "ancho": 3840,
+    "alto": 2160
+  },
+  "colores_zonas": [
+    "#c5cacf",
+    "#6fa8dc",
+    "#3fbf7f",
+    "#ffd400",
+    "#ff8a1f",
+    "#e30613"
+  ],
+  "etiquetas": {
+    "velocidad": "velocidad",
+    "ritmo": "ritmo",
+    "fc": "pulso",
+    "cadencia": "cadencia",
+    "potencia": "potencia",
+    "pendiente": "pendiente",
+    "altitud": "altitud",
+    "distancia": "distancia",
+    "ruta": "ruta",
+    "tiempo": "tiempo",
+    "hora": "hora",
+    "temperatura": "temperatura"
+  },
+  "disposicion": {
+    "tiempo": {
+      "x": 0.025,
+      "y": 0.0444
+    },
+    "hora": {
+      "x": 0.7615,
+      "y": 0.0444
+    },
+    "temperatura": {
+      "x": 0.625,
+      "y": 0.0444
+    },
+    "ruta": {
+      "x": 0.8083,
+      "y": 0.1944
+    },
+    "velocidad": {
+      "x": 0.025,
+      "y": 0.7565
+    },
+    "ritmo": {
+      "x": 0.025,
+      "y": 0.7565
+    },
+    "fc": {
+      "x": 0.2552,
+      "y": 0.7472
+    },
+    "distancia": {
+      "x": 0.4125,
+      "y": 0.7981
+    },
+    "altitud": {
+      "x": 0.699,
+      "y": 0.7333
+    },
+    "pendiente": {
+      "x": 0.7693,
+      "y": 0.5648
+    },
+    "cadencia": {
+      "x": 0.025,
+      "y": 0.5787
+    },
+    "potencia": {
+      "x": 0.2188,
+      "y": 0.5787
+    }
+  },
+  "en_pausa": "ocultar"
+}

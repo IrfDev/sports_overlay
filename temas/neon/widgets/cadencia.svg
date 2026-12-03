@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="420" viewBox="0 0 480 420">
+<defs>
+<linearGradient id="borde" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="480" y2="420">
+  <stop offset="0" stop-color="#ff2bd6"/><stop offset="0.55" stop-color="#9b5cff"/><stop offset="1" stop-color="#22e8ff"/>
+</linearGradient>
+<linearGradient id="placa" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#1e0640" stop-opacity="0.74"/><stop offset="1" stop-color="#06011a" stop-opacity="0.84"/>
+</linearGradient>
+<linearGradient id="raya" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="480" y2="0">
+  <stop offset="0" stop-color="#22e8ff"/><stop offset="0.5" stop-color="#9b5cff"/><stop offset="1" stop-color="#ff2bd6"/>
+</linearGradient>
+<filter id="tubo" filterUnits="userSpaceOnUse" x="0" y="0" width="480" height="420" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceGraphic" stdDeviation="3.5" result="a"/>
+  <feGaussianBlur in="SourceGraphic" stdDeviation="11" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="a"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="cifra" filterUnits="userSpaceOnUse" x="0" y="0" width="480" height="420" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="12" result="sb"/>
+  <feFlood flood-color="#0a0220" flood-opacity="0.7"/><feComposite in2="sb" operator="in" result="halo"/>
+  <feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b1"/>
+  <feFlood flood-color="#22e8ff" flood-opacity="0.95"/><feComposite in2="b1" operator="in" result="g1"/>
+  <feGaussianBlur in="SourceAlpha" stdDeviation="13" result="b2"/>
+  <feFlood flood-color="#22e8ff" flood-opacity="0.55"/><feComposite in2="b2" operator="in" result="g2"/>
+  <feMerge><feMergeNode in="halo"/><feMergeNode in="g2"/><feMergeNode in="g1"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="cifraM" filterUnits="userSpaceOnUse" x="0" y="0" width="480" height="420" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="12" result="sb"/>
+  <feFlood flood-color="#0a0220" flood-opacity="0.7"/><feComposite in2="sb" operator="in" result="halo"/>
+  <feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b1"/>
+  <feFlood flood-color="#ff2bd6" flood-opacity="0.95"/><feComposite in2="b1" operator="in" result="g1"/>
+  <feGaussianBlur in="SourceAlpha" stdDeviation="13" result="b2"/>
+  <feFlood flood-color="#ff2bd6" flood-opacity="0.6"/><feComposite in2="b2" operator="in" result="g2"/>
+  <feMerge><feMergeNode in="halo"/><feMergeNode in="g2"/><feMergeNode in="g1"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="rotulo" filterUnits="userSpaceOnUse" x="0" y="0" width="480" height="420" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceGraphic" stdDeviation="4" result="a"/>
+  <feMerge><feMergeNode in="a"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="difuso" filterUnits="userSpaceOnUse" x="0" y="0" width="480" height="420" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="a"/>
+  <feGaussianBlur in="SourceGraphic" stdDeviation="16" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="a"/></feMerge>
+</filter>
+<linearGradient id="aro" gradientUnits="userSpaceOnUse" x1="70" y1="0" x2="410" y2="0"><stop offset="0" stop-color="#22e8ff"/><stop offset="0.5" stop-color="#9b5cff"/><stop offset="1" stop-color="#ff2bd6"/></linearGradient>
+</defs>
+<rect x="24" y="24" width="432" height="372" rx="26" fill="url(#placa)"/>
+<rect x="24" y="24" width="432" height="372" rx="26" fill="none" stroke="url(#borde)" stroke-width="3" filter="url(#tubo)"/>
+<path d="M70.0,280.0 A170.0,170.0 0 0 1 410.0,280.0" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="18" stroke-linecap="round"/>
+<path d="M53.6,255.5 L45.7,254.4 M58.4,231.3 L50.7,229.3 M66.3,208.1 L58.9,205.0 M90.8,165.6 L84.5,160.7 M107.1,147.1 L101.4,141.4 M125.6,130.8 L120.7,124.5 M168.1,106.3 L165.0,98.9 M191.3,98.4 L189.3,90.7 M215.5,93.6 L214.4,85.7 M264.5,93.6 L265.6,85.7 M288.7,98.4 L290.7,90.7 M311.9,106.3 L315.0,98.9 M354.4,130.8 L359.3,124.5 M372.9,147.1 L378.6,141.4 M389.2,165.6 L395.5,160.7 M413.7,208.1 L421.1,205.0 M421.6,231.3 L429.3,229.3 M426.4,255.5 L434.3,254.4" stroke="#9b5cff" stroke-opacity="0.8" stroke-width="2.5"/>
+<path d="M56.0,280.0 L40.0,280.0 M80.7,188.0 L66.8,180.0 M148.0,120.7 L140.0,106.8 M240.0,96.0 L240.0,80.0 M332.0,120.7 L340.0,106.8 M399.3,188.0 L413.2,180.0 M424.0,280.0 L440.0,280.0" stroke="#ff8cf0" stroke-width="4" filter="url(#rotulo)"/>
+<path d="" fill="none" stroke="url(#aro)" stroke-width="18" stroke-linecap="round" filter="url(#tubo)" data-tm="arco:valor" data-cx="240" data-cy="280" data-r="170" data-a0="-90" data-a1="90"/>
+<g data-tm="girar:valor" data-cx="240" data-cy="280" data-a0="-90" data-a1="90"><circle cx="240" cy="110" r="7" fill="#ffffff" filter="url(#tubo)"/></g>
+<text x="240" y="266" font-family="Future Earth" font-size="130" fill="#f7fbff" text-anchor="middle" filter="url(#cifra)" data-tm="texto:valor">88</text>
+<text x="240" y="318" font-family="Future Earth" font-size="32" letter-spacing="2" fill="#8ff5ff" text-anchor="middle" filter="url(#rotulo)" data-tm="texto:unidad">RPM</text>
+<text x="70" y="322" font-family="Future Earth" font-size="26" fill="#8ff5ff" text-anchor="middle" data-tm="texto:escala_min">0</text>
+<text x="410" y="322" font-family="Future Earth" font-size="26" fill="#8ff5ff" text-anchor="middle" data-tm="texto:escala_max">120</text>
+<path d="M64,350 H416" stroke="url(#borde)" stroke-opacity="0.5" stroke-width="2"/>
+<text x="240" y="386" font-family="Future Earth" font-size="30" letter-spacing="6" fill="#ff8cf0" text-anchor="middle" filter="url(#rotulo)" data-tm="texto:etiqueta">CADENCIA</text>
+</svg>

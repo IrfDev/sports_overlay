@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="666" height="292" viewBox="0 0 666 292">
+<defs>
+<filter id="contorno" filterUnits="userSpaceOnUse" x="0" y="0" width="666" height="292" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComponentTransfer in="b" result="linea"><feFuncA type="table" tableValues="0 0.92 0.92 0.92 0.92 0.92"/></feComponentTransfer><feOffset in="b" dx="0" dy="5" result="bajo"/><feComponentTransfer in="bajo" result="caida"><feFuncA type="table" tableValues="0 0.62 0.62 0.62"/></feComponentTransfer><feMerge><feMergeNode in="caida"/><feMergeNode in="linea"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+[]
+</defs>
+<g filter="url(#contorno)">
+<g data-tm="estado:activo,sindatos,fin"><text x="20.0" y="56.0" font-family="Ubuntu Sans" font-size="34" font-weight="700" font-stretch="condensed" fill="#c8f1f0" letter-spacing="4" data-tm="texto:etiqueta">DISTANCIA</text></g><g data-tm="estado:pausa"><rect x="20.0" y="19.9" width="158.1" height="48" rx="24.0" fill="#e0652c"/><path d="M38.0,33.9 h7 v20 h-7 z M51.0,33.9 h7 v20 h-7 z" fill="#03111a"/><text x="70.0" y="54.6" font-family="Ubuntu Sans" font-size="30" font-weight="800" font-stretch="condensed" fill="#03111a" letter-spacing="3">PAUSA</text></g>
+<text x="645.5" y="56.0" font-family="Ubuntu Sans" font-size="34" font-stretch="condensed" text-anchor="end"><tspan font-weight="700" fill="#c8f1f0" letter-spacing="2">TOTAL</tspan><tspan dx="10" font-weight="800" fill="#ffffff" data-tm="texto:total">37.13</tspan></text>
+<g transform="translate(20.0 89.0) scale(1.2800)" fill="none" stroke="#e0652c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M24,94 V7"/><path d="M24,10 H82 L70,29 L82,48 H24"/></g>
+<text x="178.0" y="224.0" font-family="Ubuntu Sans" font-stretch="condensed"><tspan font-size="200" font-weight="800" fill="#ffffff" data-tm="texto:entero">12</tspan><tspan font-size="120" font-weight="800" fill="#ffffff" data-tm="texto:decimal">.34</tspan><tspan font-size="54" font-weight="700" fill="#c8f1f0" data-tm="texto:unidad" dx="14" letter-spacing="2">KM</tspan></text>
+<rect x="20" y="254.0" width="625.5" height="10" rx="5" fill="#0d2633" fill-opacity="0.78"/>
+<rect x="20" y="254.0" width="625.5" height="10" rx="5" fill="#ffffff" data-tm="barra:valor" data-largo="625.5"/>
+</g>
+</svg>

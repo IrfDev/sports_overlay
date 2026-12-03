@@ -1,0 +1,94 @@
+{
+  "nombre": "Glaciar",
+  "descripcion": "Hielo luminoso que flota sobre el video, sin paneles: cifras cian con halo corto y filete oscuro, rótulos chicos con íconos de línea en un bloque 2×2 abajo a la izquierda, perfil de altitud a todo lo ancho del borde inferior y la ruta como línea cian brillante.",
+  "autor": "frai",
+  "version": 1,
+  "lienzo": {
+    "ancho": 3840,
+    "alto": 2160
+  },
+  "colores_zonas": [
+    "#a9c3cc",
+    "#7fe7ff",
+    "#7dffc4",
+    "#fff07a",
+    "#ffb36b",
+    "#ff6f91"
+  ],
+  "etiquetas": {
+    "velocidad": "VELOCIDAD",
+    "ritmo": "RITMO",
+    "fc": "PULSO",
+    "cadencia": "CADENCIA",
+    "potencia": "POTENCIA",
+    "pendiente": "PENDIENTE",
+    "altitud": "ALTITUD",
+    "distancia": "DISTANCIA",
+    "ruta": "RUTA",
+    "tiempo": "TIEMPO",
+    "hora": "HORA",
+    "temperatura": "TEMPERATURA"
+  },
+  "unidades": {
+    "velocidad": "KM/H",
+    "ritmo": "MIN/KM",
+    "fc": "LPM",
+    "cadencia": "RPM",
+    "potencia": "W",
+    "pendiente": "%",
+    "altitud": "M",
+    "distancia": "KM",
+    "temperatura": "°C"
+  },
+  "disposicion": {
+    "altitud": {
+      "x": 0.0,
+      "y": 0.8889
+    },
+    "hora": {
+      "x": 0.0177,
+      "y": 0.8389
+    },
+    "temperatura": {
+      "x": 0.0747,
+      "y": 0.8389
+    },
+    "tiempo": {
+      "x": 0.1398,
+      "y": 0.8389
+    },
+    "fc": {
+      "x": 0.0177,
+      "y": 0.6241
+    },
+    "velocidad": {
+      "x": 0.1339,
+      "y": 0.6241
+    },
+    "ritmo": {
+      "x": 0.1339,
+      "y": 0.6241
+    },
+    "cadencia": {
+      "x": 0.0177,
+      "y": 0.7319
+    },
+    "potencia": {
+      "x": 0.1339,
+      "y": 0.7319
+    },
+    "distancia": {
+      "x": 0.8156,
+      "y": 0.8204
+    },
+    "pendiente": {
+      "x": 0.7464,
+      "y": 0.8204
+    },
+    "ruta": {
+      "x": 0.85,
+      "y": 0.4556
+    }
+  },
+  "en_pausa": "ocultar"
+}

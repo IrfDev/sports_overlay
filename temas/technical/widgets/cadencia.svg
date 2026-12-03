@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="330" viewBox="0 0 480 330">
+
+<rect x="3" y="3" width="474" height="324" rx="6" fill="#03111b" fill-opacity="0.72" stroke="#3ad7ff" stroke-opacity="0.35" stroke-width="2" />
+<path d="M3,31 V3 H31 M449,3 H477 V31 M477,299 V327 H449 M31,327 H3 V299" fill="none" stroke="#3ad7ff" stroke-width="4" />
+<path d="M60.0,262.0 L50.0,262.0 M61.5,238.5 L51.6,237.2 M66.1,215.4 L56.5,212.8 M73.7,193.1 L64.5,189.3 M84.1,172.0 L75.5,167.0 M97.2,152.4 L89.3,146.3 M112.7,134.7 L105.6,127.6 M130.4,119.2 L124.3,111.3 M150.0,106.1 L145.0,97.5 M171.1,95.7 L167.3,86.5 M193.4,88.1 L190.8,78.5 M216.5,83.5 L215.2,73.6 M240.0,82.0 L240.0,72.0 M263.5,83.5 L264.8,73.6 M286.6,88.1 L289.2,78.5 M308.9,95.7 L312.7,86.5 M330.0,106.1 L335.0,97.5 M349.6,119.2 L355.7,111.3 M367.3,134.7 L374.4,127.6 M382.8,152.4 L390.7,146.3 M395.9,172.0 L404.5,167.0 M406.3,193.1 L415.5,189.3 M413.9,215.4 L423.5,212.8 M418.5,238.5 L428.4,237.2 M420.0,262.0 L430.0,262.0" stroke="#3ad7ff" stroke-opacity="0.55" stroke-width="2"/>
+<path d="M60.0,262.0 L38.0,262.0 M84.1,172.0 L65.1,161.0 M150.0,106.1 L139.0,87.1 M240.0,82.0 L240.0,60.0 M330.0,106.1 L341.0,87.1 M395.9,172.0 L414.9,161.0 M420.0,262.0 L442.0,262.0" stroke="#effcff" stroke-width="3.5"/>
+<path d="M72.0,262.0 A168.0,168.0 0 0 1 408.0,262.0" fill="none" stroke="#3ad7ff" stroke-opacity="0.2" stroke-width="14"/>
+<path d="" fill="none" stroke="#3ad7ff" stroke-width="14" data-tm="arco:valor" data-cx="240" data-cy="262" data-r="168" data-a0="-90" data-a1="90"/>
+<g data-tm="girar:valor" data-cx="240" data-cy="262" data-a0="-90" data-a1="90">
+  <rect x="237" y="56" width="6" height="52" fill="#ffb21e"/>
+  <path d="M230,116 L250,116 L240,100 Z" fill="#ffb21e"/>
+</g>
+<text x="26" y="46" font-family="Inconsolata" font-size="28" letter-spacing="6" fill="#3ad7ff" text-anchor="start" data-tm="texto:etiqueta" >CADENCIA</text>
+<text x="240" y="248" font-family="'IBM 3270'" font-size="120" fill="#effcff" text-anchor="middle" data-tm="texto:valor">88</text>
+<text x="240" y="308" font-family="Inconsolata" font-size="34" letter-spacing="3" fill="#3ad7ff" text-anchor="middle" data-tm="texto:unidad">rpm</text>
+</svg>

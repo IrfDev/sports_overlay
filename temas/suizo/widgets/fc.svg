@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="450" viewBox="0 0 580 450">
+<rect x="0" y="0" width="580" height="450" fill="#e30613" data-tm="zona:fill"/>
+<rect x="456" y="0" width="124" height="104" fill="#111111"/>
+<text x="518" y="70" font-family="Nimbus Sans" font-size="50" font-weight="bold" fill="#f6f5f1" text-anchor="middle" data-tm="texto:zona">Z3</text>
+<text x="32" y="82" font-family="Nimbus Sans" font-size="36" font-weight="bold" fill="#111111" data-tm="texto:etiqueta">pulso</text>
+<text x="548" y="346" font-family="Nimbus Sans" font-size="300" font-weight="bold" letter-spacing="-11" fill="#111111" text-anchor="end" data-tm="texto:valor">148</text>
+<text x="32" y="416" font-family="Nimbus Sans" font-size="38" font-weight="bold" fill="#111111" data-tm="texto:unidad">lpm</text>
+<text x="548" y="416" font-family="Nimbus Sans" font-size="30" fill="#111111" text-anchor="end">máx<tspan dx="10" font-weight="bold" data-tm="texto:max">172</tspan></text>
+</svg>

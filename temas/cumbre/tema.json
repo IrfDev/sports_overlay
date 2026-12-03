@@ -1,0 +1,94 @@
+{
+  "nombre": "Cumbre",
+  "descripcion": "Overlays modernos sin paneles, en blanco puro sobre el video: iconos de línea, cifras grandes condensadas con la unidad chica, ruta con brillo suave, perfil de altitud a todo lo ancho del pie y la pendiente sobre una cuña. Un acento naranja marca la posición.",
+  "autor": "frai",
+  "version": 1,
+  "lienzo": {
+    "ancho": 3840,
+    "alto": 2160
+  },
+  "colores_zonas": [
+    "#dfe3e8",
+    "#8fd0ff",
+    "#6fe0a0",
+    "#ffe066",
+    "#ffa64d",
+    "#ff5a2c"
+  ],
+  "etiquetas": {
+    "velocidad": "VELOCIDAD",
+    "ritmo": "RITMO",
+    "fc": "PULSO",
+    "cadencia": "CADENCIA",
+    "potencia": "POTENCIA",
+    "pendiente": "PENDIENTE",
+    "altitud": "ALTITUD",
+    "distancia": "DISTANCIA",
+    "ruta": "RUTA",
+    "tiempo": "TIEMPO",
+    "hora": "HORA",
+    "temperatura": "TEMPERATURA"
+  },
+  "unidades": {
+    "velocidad": "KM/H",
+    "ritmo": "/KM",
+    "fc": "LPM",
+    "cadencia": "RPM",
+    "potencia": "W",
+    "pendiente": "%",
+    "altitud": "M",
+    "distancia": "KM",
+    "temperatura": "°C"
+  },
+  "disposicion": {
+    "hora": {
+      "x": 0.0219,
+      "y": 0.0278
+    },
+    "temperatura": {
+      "x": 0.1036,
+      "y": 0.0278
+    },
+    "ruta": {
+      "x": 0.0198,
+      "y": 0.1019
+    },
+    "tiempo": {
+      "x": 0.7914,
+      "y": 0.0259
+    },
+    "distancia": {
+      "x": 0.7914,
+      "y": 0.1102
+    },
+    "altitud": {
+      "x": 0.0,
+      "y": 0.8426
+    },
+    "pendiente": {
+      "x": 0.0208,
+      "y": 0.663
+    },
+    "potencia": {
+      "x": 0.7865,
+      "y": 0.2889
+    },
+    "fc": {
+      "x": 0.7865,
+      "y": 0.4042
+    },
+    "velocidad": {
+      "x": 0.7865,
+      "y": 0.5194
+    },
+    "cadencia": {
+      "x": 0.7865,
+      "y": 0.6347
+    },
+    "ritmo": {
+      "x": 0.7865,
+      "y": 0.5194
+    }
+  },
+  "en_pausa": "ocultar"
+}

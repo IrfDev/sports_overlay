@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="548" height="509" viewBox="0 0 548 509">
+<defs>
+<filter id="contorno" filterUnits="userSpaceOnUse" x="0" y="0" width="548" height="509" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComponentTransfer in="b" result="linea"><feFuncA type="table" tableValues="0 0.92 0.92 0.92 0.92 0.92"/></feComponentTransfer><feOffset in="b" dx="0" dy="5" result="bajo"/><feComponentTransfer in="bajo" result="caida"><feFuncA type="table" tableValues="0 0.62 0.62 0.62"/></feComponentTransfer><feMerge><feMergeNode in="caida"/><feMergeNode in="linea"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+[]
+</defs>
+<g filter="url(#contorno)">
+<path d="M135.4,412.6 A196.0,196.0 0 1 1 412.6,412.6" fill="none" stroke="#0d2633" stroke-opacity="0.78" stroke-width="40" stroke-linecap="round"/>
+<path d="M86.9,399.0 L76.9,405.7 M66.1,360.1 L55.0,364.7 M53.3,317.9 L41.6,320.2 M49.0,274.0 L37.0,274.0 M53.3,230.1 L41.6,227.8 M86.9,149.0 L76.9,142.3 M114.9,114.9 L106.4,106.4 M149.0,86.9 L142.3,76.9 M187.9,66.1 L183.3,55.0 M230.1,53.3 L227.8,41.6 M317.9,53.3 L320.2,41.6 M360.1,66.1 L364.7,55.0 M399.0,86.9 L405.7,76.9 M433.1,114.9 L441.6,106.4 M461.1,149.0 L471.1,142.3 M494.7,230.1 L506.4,227.8 M499.0,274.0 L511.0,274.0 M494.7,317.9 L506.4,320.2 M481.9,360.1 L493.0,364.7 M461.1,399.0 L471.1,405.7" stroke="#ffffff" stroke-opacity="0.7" stroke-width="3"/>
+<path d="M114.9,433.1 L99.3,448.7 M66.1,187.9 L45.8,179.5 M274.0,49.0 L274.0,27.0 M481.9,187.9 L502.2,179.5 M433.1,433.1 L448.7,448.7" stroke="#ffffff" stroke-width="5"/>
+<path d="" fill="none" stroke="#ffffff" stroke-width="40" stroke-linecap="round" data-tm="arco:valor" data-cx="274" data-cy="274" data-r="196" data-a0="-135" data-a1="135"/>
+<g data-tm="girar:valor" data-cx="274" data-cy="274" data-a0="-135" data-a1="135"><rect x="269.5" y="49.0" width="9" height="58" rx="3" fill="#e0652c"/></g>
+<text x="274.0" y="166.0" font-family="Ubuntu Sans" font-size="30" font-weight="700" font-stretch="condensed" fill="#c8f1f0" text-anchor="middle" letter-spacing="4" data-tm="texto:etiqueta">VELOCIDAD</text>
+<text x="347.9" y="336.5" font-family="Ubuntu Sans" font-size="176" font-weight="800" font-stretch="condensed" fill="#e0652c" text-anchor="end" data-tm="texto:valor">28</text>
+<text x="274.0" y="388.5" font-family="Ubuntu Sans" font-size="40" font-weight="700" font-stretch="condensed" fill="#c8f1f0" text-anchor="middle" letter-spacing="3" data-tm="texto:unidad">KM/H</text>
+<text x="135.4" y="476.6" font-family="Ubuntu Sans" font-size="30" font-weight="700" font-stretch="condensed" fill="#c8f1f0" text-anchor="middle" data-tm="texto:escala_min">0</text>
+<text x="412.6" y="476.6" font-family="Ubuntu Sans" font-size="30" font-weight="700" font-stretch="condensed" fill="#c8f1f0" text-anchor="middle" data-tm="texto:escala_max">60</text>
+<text x="274.0" y="442.6" font-family="Ubuntu Sans" font-size="30" font-stretch="condensed" text-anchor="middle"><tspan font-weight="700" fill="#c8f1f0" letter-spacing="2">MÁX</tspan><tspan dx="10" font-weight="800" fill="#ffffff" data-tm="texto:max">54</tspan></text>
+</g>
+</svg>

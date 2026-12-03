@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="270" viewBox="0 0 720 270" >
+<defs>
+<linearGradient id="cromo" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#fbfcfd"/><stop offset="0.3" stop-color="#8c9298"/><stop offset="0.5" stop-color="#eef0f2"/>
+  <stop offset="0.75" stop-color="#4f545a"/><stop offset="1" stop-color="#c3c7cb"/></linearGradient>
+<linearGradient id="cromo2" x1="1" y1="1" x2="0" y2="0">
+  <stop offset="0" stop-color="#e9ecee"/><stop offset="0.5" stop-color="#5a5f65"/><stop offset="1" stop-color="#2a2d31"/></linearGradient>
+<radialGradient id="cara" cx="0.5" cy="0.42" r="0.6">
+  <stop offset="0" stop-color="#2a2f36"/><stop offset="0.7" stop-color="#121418"/><stop offset="1" stop-color="#07080a"/></radialGradient>
+<radialGradient id="tapa" cx="0.4" cy="0.35" r="0.7">
+  <stop offset="0" stop-color="#5b6067"/><stop offset="0.6" stop-color="#1b1d21"/><stop offset="1" stop-color="#050607"/></radialGradient>
+<linearGradient id="vidrio" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#ffffff" stop-opacity="0.13"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.02"/><stop offset="0.46" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<linearGradient id="rueda" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#000" stop-opacity="0.75"/><stop offset="0.22" stop-color="#000" stop-opacity="0"/>
+  <stop offset="0.78" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.75"/></linearGradient>
+<filter id="sombra" x="-10%" y="-10%" width="120%" height="125%"><feGaussianBlur in="SourceAlpha" stdDeviation="6"/><feOffset dy="5" result="b"/><feComponentTransfer in="b" result="s"><feFuncA type="linear" slope="0.65"/></feComponentTransfer><feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="brillo" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur in="SourceGraphic" stdDeviation="4" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="14" y="12" width="692" height="240" rx="30" fill="url(#cromo)" filter="url(#sombra)"/>
+<rect x="23" y="21" width="674" height="222" rx="22" fill="url(#cara)"/>
+<rect x="26" y="24" width="668" height="216" rx="20" fill="none" stroke="#000" stroke-opacity="0.6" stroke-width="5"/>
+<circle cx="140" cy="128" r="92" fill="url(#cromo)"/>
+<circle cx="140" cy="128" r="84" fill="#060708"/>
+<path d="M140.0,64.0 L140.0,50.0 M172.0,72.6 L179.0,60.5 M195.4,96.0 L207.5,89.0 M204.0,128.0 L218.0,128.0 M195.4,160.0 L207.5,167.0 M172.0,183.4 L179.0,195.5 M140.0,192.0 L140.0,206.0 M108.0,183.4 L101.0,195.5 M84.6,160.0 L72.5,167.0 M76.0,128.0 L62.0,128.0 M84.6,96.0 L72.5,89.0 M108.0,72.6 L101.0,60.5 M140.0,64.0 L140.0,50.0" stroke="#f3f3ee" stroke-width="4" stroke-linecap="butt"/>
+<path d="M147.5,56.4 L148.2,50.4 M155.0,57.6 L156.2,51.7 M162.2,59.5 L164.1,53.8 M169.3,62.2 L171.7,56.7 M182.3,69.8 L185.8,64.9 M188.2,74.5 L192.2,70.0 M193.5,79.8 L198.0,75.8 M198.2,85.7 L203.1,82.2 M205.8,98.7 L211.3,96.3 M208.5,105.8 L214.2,103.9 M210.4,113.0 L216.3,111.8 M211.6,120.5 L217.6,119.8 M211.6,135.5 L217.6,136.2 M210.4,143.0 L216.3,144.2 M208.5,150.2 L214.2,152.1 M205.8,157.3 L211.3,159.7 M198.2,170.3 L203.1,173.8 M193.5,176.2 L198.0,180.2 M188.2,181.5 L192.2,186.0 M182.3,186.2 L185.8,191.1 M169.3,193.8 L171.7,199.3 M162.2,196.5 L164.1,202.2 M155.0,198.4 L156.2,204.3 M147.5,199.6 L148.2,205.6 M132.5,199.6 L131.8,205.6 M125.0,198.4 L123.8,204.3 M117.8,196.5 L115.9,202.2 M110.7,193.8 L108.3,199.3 M97.7,186.2 L94.2,191.1 M91.8,181.5 L87.8,186.0 M86.5,176.2 L82.0,180.2 M81.8,170.3 L76.9,173.8 M74.2,157.3 L68.7,159.7 M71.5,150.2 L65.8,152.1 M69.6,143.0 L63.7,144.2 M68.4,135.5 L62.4,136.2 M68.4,120.5 L62.4,119.8 M69.6,113.0 L63.7,111.8 M71.5,105.8 L65.8,103.9 M74.2,98.7 L68.7,96.3 M81.8,85.7 L76.9,82.2 M86.5,79.8 L82.0,75.8 M91.8,74.5 L87.8,70.0 M97.7,69.8 L94.2,64.9 M110.7,62.2 L108.3,56.7 M117.8,59.5 L115.9,53.8 M125.0,57.6 L123.8,51.7 M132.5,56.4 L131.8,50.4" stroke="#f3f3ee" stroke-opacity="0.85" stroke-width="2"/>
+<path d="" fill="none" stroke="#ff5a1f" stroke-opacity="0.35" stroke-width="10" data-tm="arco:valor" data-cx="140" data-cy="128" data-r="46" data-a0="0" data-a1="359.5"/>
+<text x="140" y="168" font-family="Liberation Sans Narrow" font-weight="bold" font-size="18" letter-spacing="2" fill="#9aa3ad" text-anchor="middle">TRIP</text>
+<g data-tm="girar:valor" data-cx="140" data-cy="128" data-a0="0" data-a1="360"><path d="M136,144 L138,54 L142,54 L144,144 Z" fill="#ff5a1f" filter="url(#brillo)"/></g>
+<circle cx="140" cy="128" r="14" fill="url(#cromo)"/>
+<circle cx="140" cy="128" r="10" fill="url(#tapa)"/>
+<text x="262" y="62" font-family="Liberation Sans Narrow" font-weight="bold" font-size="24" letter-spacing="3" fill="#9aa3ad" data-tm="texto:etiqueta">TIEMPO</text>
+<text x="674" y="62" font-family="Liberation Sans Narrow" font-weight="bold" font-size="24" letter-spacing="2" fill="#9aa3ad" text-anchor="end">TOTAL <tspan fill="#f3f3ee" data-tm="texto:total">57:58</tspan></text>
+<rect x="262.0" y="82" width="412" height="110" rx="8" fill="#030405" stroke="#3b4047" stroke-width="2"/>
+<rect x="266.0" y="86" width="404" height="46.2" rx="5" fill="#ffffff" fill-opacity="0.035"/>
+<text x="660.0" y="168.7" font-family="Liberation Mono" font-weight="bold" font-size="88" fill="#ffc96b" text-anchor="end" data-tm="texto:valor">1:23:45</text>
+<g data-tm="estado:activo,sindatos,fin"><rect x="262" y="202" width="150" height="34" rx="6" fill="#1a1408" stroke="#3a2f16" stroke-width="2"/><text x="337.0" y="227" font-family="Liberation Sans Narrow" font-weight="bold" font-size="22" letter-spacing="4" fill="#4a3c1c" text-anchor="middle">PAUSA</text></g>
+<g data-tm="estado:pausa"><rect x="258" y="198" width="158" height="42" rx="9" fill="#ffc96b" fill-opacity="0.35" filter="url(#brillo)"/><rect x="262" y="202" width="150" height="34" rx="6" fill="#ffc96b"/><rect x="280" y="211" width="6" height="16" fill="#1a1206"/><rect x="290" y="211" width="6" height="16" fill="#1a1206"/><text x="351.0" y="227" font-family="Liberation Sans Narrow" font-weight="bold" font-size="22" letter-spacing="4" fill="#1a1206" text-anchor="middle">PAUSA</text></g>
+</svg>

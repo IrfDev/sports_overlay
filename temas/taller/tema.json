@@ -1,0 +1,83 @@
+{
+  "nombre": "Taller",
+  "descripcion": "Medidores flotantes sin paneles en azul noche, naranja quemado y menta: anillo de velocidad, barra de potencia por segmentos, cuarto de arco de cadencia, cuña de pendiente, perfil y ruta con punto naranja; cifras condensadas con contorno oscuro.",
+  "autor": "frai",
+  "version": 1,
+  "lienzo": {
+    "ancho": 3840,
+    "alto": 2160
+  },
+  "colores_zonas": [
+    "#8a9ca4",
+    "#5fb6d6",
+    "#5fd3a2",
+    "#f0c04a",
+    "#e8742f",
+    "#e2403a"
+  ],
+  "etiquetas": {
+    "fc": "PULSO"
+  },
+  "unidades": {
+    "velocidad": "KM/H",
+    "ritmo": "MIN/KM",
+    "fc": "LPM",
+    "cadencia": "RPM",
+    "potencia": "W",
+    "pendiente": "%",
+    "altitud": "M",
+    "distancia": "KM",
+    "temperatura": "°C"
+  },
+  "disposicion": {
+    "tiempo": {
+      "x": 0.025,
+      "y": 0.0444
+    },
+    "distancia": {
+      "x": 0.025,
+      "y": 0.1824
+    },
+    "temperatura": {
+      "x": 0.8737,
+      "y": 0.0444
+    },
+    "hora": {
+      "x": 0.7427,
+      "y": 0.0444
+    },
+    "ruta": {
+      "x": 0.8083,
+      "y": 0.1662
+    },
+    "velocidad": {
+      "x": 0.025,
+      "y": 0.7199
+    },
+    "ritmo": {
+      "x": 0.025,
+      "y": 0.7199
+    },
+    "cadencia": {
+      "x": 0.1781,
+      "y": 0.7454
+    },
+    "fc": {
+      "x": 0.025,
+      "y": 0.5819
+    },
+    "altitud": {
+      "x": 0.6656,
+      "y": 0.7611
+    },
+    "potencia": {
+      "x": 0.7615,
+      "y": 0.6014
+    },
+    "pendiente": {
+      "x": 0.5891,
+      "y": 0.5759
+    }
+  },
+  "en_pausa": "ocultar"
+}

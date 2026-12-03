@@ -1,0 +1,72 @@
+{
+  "nombre": "Racing",
+  "descripcion": "Gráfico de transmisión: paneles negros inclinados, pestañas amarillo ácido, cifras Anton en cursiva y barras de LED.",
+  "autor": "frai",
+  "version": 1,
+  "lienzo": {
+    "ancho": 3840,
+    "alto": 2160
+  },
+  "colores_zonas": [
+    "#7d8590",
+    "#2ec4ff",
+    "#2dff8a",
+    "#ffe21a",
+    "#ff8a1a",
+    "#ff2d55"
+  ],
+  "etiquetas": {
+    "fc": "PULSO"
+  },
+  "unidades": {
+    "velocidad": "KM/H",
+    "ritmo": "MIN/KM",
+    "fc": "LPM",
+    "cadencia": "RPM",
+    "distancia": "KM",
+    "altitud": "M"
+  },
+  "disposicion": {
+    "tiempo": {
+      "x": 0.03,
+      "y": 0.04
+    },
+    "hora": {
+      "x": 0.875,
+      "y": 0.04
+    },
+    "ruta": {
+      "x": 0.81,
+      "y": 0.16
+    },
+    "velocidad": {
+      "x": 0.03,
+      "y": 0.84
+    },
+    "ritmo": {
+      "x": 0.03,
+      "y": 0.84
+    },
+    "fc": {
+      "x": 0.21,
+      "y": 0.84
+    },
+    "cadencia": {
+      "x": 0.03,
+      "y": 0.7
+    },
+    "distancia": {
+      "x": 0.4,
+      "y": 0.84
+    },
+    "pendiente": {
+      "x": 0.21,
+      "y": 0.7
+    },
+    "altitud": {
+      "x": 0.7,
+      "y": 0.78
+    }
+  },
+  "en_pausa": "ocultar"
+}

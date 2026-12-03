@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="330" viewBox="0 0 580 330">
+
+<rect x="3" y="3" width="574" height="324" rx="6" fill="#03111b" fill-opacity="0.72" stroke="#3ad7ff" stroke-opacity="0.35" stroke-width="2" />
+<path d="M3,31 V3 H31 M549,3 H577 V31 M577,299 V327 H549 M31,327 H3 V299" fill="none" stroke="#3ad7ff" stroke-width="4" />
+<text x="26" y="46" font-family="Inconsolata" font-size="28" letter-spacing="6" fill="#3ad7ff" text-anchor="start" data-tm="texto:etiqueta" >PENDIENTE</text>
+<path d="M459.5,71.7 L467.2,65.3 M475.1,94.0 L483.8,89.0 M486.6,118.6 L496.0,115.2 M493.6,144.9 L503.5,143.2 M496.0,172.0 L506.0,172.0 M493.6,199.1 L503.5,200.8 M486.6,225.4 L496.0,228.8 M475.1,250.0 L483.8,255.0 M459.5,272.3 L467.2,278.7" stroke="#3ad7ff" stroke-opacity="0.6" stroke-width="2"/>
+<path d="M459.5,71.7 L473.3,60.2 M486.6,118.6 L503.5,112.5 M496.0,172.0 L514.0,172.0 M486.6,225.4 L503.5,231.5 M459.5,272.3 L473.3,283.8" stroke="#effcff" stroke-width="3.5"/>
+<path d="M454.9,75.6 A150.0,150.0 0 0 1 454.9,268.4" fill="none" stroke="#3ad7ff" stroke-opacity="0.35" stroke-width="2"/>
+<text x="484" y="62" font-family="Inconsolata" font-size="28" fill="#3ad7ff">+20</text>
+<text x="517" y="118" font-family="Inconsolata" font-size="28" fill="#3ad7ff">+10</text>
+<text x="528" y="182" font-family="Inconsolata" font-size="28" fill="#3ad7ff">0</text>
+<text x="517" y="246" font-family="Inconsolata" font-size="28" fill="#3ad7ff">−10</text>
+<text x="484" y="302" font-family="Inconsolata" font-size="28" fill="#3ad7ff">−20</text>
+<line x1="270" y1="172" x2="480" y2="172" stroke="#3ad7ff" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="6 8"/>
+<g data-tm="girar:valor" data-cx="340" data-cy="172" data-min="-20" data-max="20" data-a0="40" data-a1="-40">
+  <line x1="294" y1="172" x2="486" y2="172" stroke="#ffb21e" stroke-width="6" stroke-linecap="round"/>
+  <path d="M490,172 L468,162 L468,182 Z" fill="#ffb21e"/>
+</g>
+<circle cx="340" cy="172" r="10" fill="#03111b" stroke="#ffb21e" stroke-width="4"/>
+<text x="232" y="250" font-family="'IBM 3270'" font-size="120" fill="#effcff" text-anchor="end" data-tm="texto:valor">+6</text>
+<text x="240" y="250" font-family="Inconsolata" font-size="44" fill="#3ad7ff" data-tm="texto:unidad">%</text>
+</svg>

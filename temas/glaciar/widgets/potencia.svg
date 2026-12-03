@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="468" height="223" viewBox="0 0 468 223">
+<defs><filter id="brillo" filterUnits="userSpaceOnUse" x="0" y="0" width="468" height="223" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="6" result="b"/><feFlood flood-color="#3fd2ff" flood-opacity="0.5"/><feComposite in2="b" operator="in" result="halo"/><feMorphology in="SourceAlpha" operator="dilate" radius="1.8" result="d0"/><feGaussianBlur in="d0" stdDeviation="1.2" result="s0"/><feOffset in="s0" dx="0" dy="1.5" result="s1"/><feFlood flood-color="#021018" flood-opacity="0.7"/><feComposite in2="s1" operator="in" result="sombra"/><feMerge><feMergeNode in="halo"/><feMergeNode in="sombra"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g filter="url(#brillo)">
+<g transform="translate(28 110) scale(1.083)" fill="none" stroke="#eefbff" color="#eefbff" stroke-width="3.69" stroke-linecap="round" stroke-linejoin="round"><path d="M27,3 L11,27 H23 L20,45 L37,20 H25 Z"/></g>
+<text x="104" y="57" font-family="Ubuntu Sans" font-size="40" font-weight="700" fill="#eefbff" letter-spacing="4" data-tm="texto:unidad">W</text>
+
+<text x="104" y="189" font-family="Ubuntu Sans" font-size="150" font-weight="700" fill="#7fe7ff" data-tm="texto:valor">245</text>
+</g>
+</svg>

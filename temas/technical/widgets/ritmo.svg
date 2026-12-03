@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="560" viewBox="0 0 560 560">
+
+<circle cx="280" cy="280" r="272" fill="#03111b" fill-opacity="0.72" stroke="#3ad7ff" stroke-opacity="0.35" stroke-width="2"/>
+<path d="M110.3,449.7 L101.8,458.2 M95.1,433.0 L85.8,440.6 M81.5,414.9 L71.6,421.6 M69.7,395.6 L59.2,401.4 M59.7,375.3 L48.7,380.1 M51.7,354.2 L40.3,357.9 M45.8,332.4 L34.1,335.0 M41.9,310.1 L30.0,311.6 M40.1,287.5 L28.1,287.9 M40.5,264.9 L28.5,264.2 M43.0,242.5 L31.1,240.6 M47.5,220.3 L35.9,217.3 M54.2,198.7 L42.9,194.6 M62.8,177.8 L52.0,172.7 M73.4,157.8 L63.1,151.7 M85.8,138.9 L76.1,131.9 M100.0,121.3 L91.0,113.3 M115.7,105.0 L107.5,96.3 M132.9,90.4 L125.5,80.9 M151.4,77.4 L145.0,67.2 M171.0,66.2 L165.6,55.5 M191.7,56.9 L187.2,45.7 M213.0,49.5 L209.7,38.0 M235.0,44.3 L232.8,32.5 M257.4,41.1 L256.3,29.1 M280.0,40.0 L280.0,28.0 M302.6,41.1 L303.7,29.1 M325.0,44.3 L327.2,32.5 M347.0,49.5 L350.3,38.0 M368.3,56.9 L372.8,45.7 M389.0,66.2 L394.4,55.5 M408.6,77.4 L415.0,67.2 M427.1,90.4 L434.5,80.9 M444.3,105.0 L452.5,96.3 M460.0,121.3 L469.0,113.3 M474.2,138.9 L483.9,131.9 M486.6,157.8 L496.9,151.7 M497.2,177.8 L508.0,172.7 M505.8,198.7 L517.1,194.6 M512.5,220.3 L524.1,217.3 M517.0,242.5 L528.9,240.6 M519.5,264.9 L531.5,264.2 M519.9,287.5 L531.9,287.9 M518.1,310.1 L530.0,311.6 M514.2,332.4 L525.9,335.0 M508.3,354.2 L519.7,357.9 M500.3,375.3 L511.3,380.1 M490.3,395.6 L500.8,401.4 M478.5,414.9 L488.4,421.6 M464.9,433.0 L474.2,440.6 M449.7,449.7 L458.2,458.2" stroke="#3ad7ff" stroke-opacity="0.55" stroke-width="2"/>
+<path d="M110.3,449.7 L93.3,466.7 M51.7,354.2 L28.9,361.6 M43.0,242.5 L19.3,238.7 M85.8,138.9 L66.4,124.8 M171.0,66.2 L160.1,44.8 M280.0,40.0 L280.0,16.0 M389.0,66.2 L399.9,44.8 M474.2,138.9 L493.6,124.8 M517.0,242.5 L540.7,238.7 M508.3,354.2 L531.1,361.6 M449.7,449.7 L466.7,466.7" stroke="#effcff" stroke-width="3.5"/>
+<path d="M118.8,441.2 A228.0,228.0 0 1 1 441.2,441.2" fill="none" stroke="#3ad7ff" stroke-opacity="0.2" stroke-width="16"/>
+<path id="arco" d="" fill="none" stroke="#3ad7ff" stroke-width="16" data-tm="arco:valor" data-cx="280" data-cy="280" data-r="228" data-a0="-135" data-a1="135" data-min="480" data-max="180"/>
+<g id="indice" data-tm="girar:valor" data-cx="280" data-cy="280" data-a0="-135" data-a1="135" data-min="480" data-max="180">
+  <rect x="276.5" y="10" width="7" height="62" fill="#ffb21e"/>
+  <path d="M269,94 L291,94 L280,76 Z" fill="#ffb21e"/>
+</g>
+<text x="280" y="160" font-family="Inconsolata" font-size="28" letter-spacing="6" fill="#3ad7ff" text-anchor="middle" data-tm="texto:etiqueta" >RITMO</text>
+<text x="280" y="320" font-family="'IBM 3270'" font-size="150" fill="#effcff" text-anchor="middle" data-tm="texto:valor">5:12</text>
+<text x="280" y="376" font-family="Inconsolata" font-size="36" letter-spacing="3" fill="#3ad7ff" text-anchor="middle" data-tm="texto:unidad">min/km</text>
+<text x="236" y="492" font-family="Inconsolata" font-size="30" fill="#3ad7ff" text-anchor="end">8:00</text>
+<path d="M248,482 H306 M298,475 L310,482 L298,489" fill="none" stroke="#ffb21e" stroke-width="3"/>
+<text x="324" y="492" font-family="Inconsolata" font-size="30" fill="#3ad7ff">3:00</text>
+</svg>

@@ -1,0 +1,94 @@
+{
+  "nombre": "Lima",
+  "descripcion": "Técnico y plano en verde lima, sin paneles ni brillo: cifras monoespaciadas alineadas a la derecha en una columna al borde, datos secundarios chicos abajo a la izquierda, cinta de altitud a todo lo ancho del borde inferior y ruta lima arriba a la derecha.",
+  "autor": "frai",
+  "version": 1,
+  "lienzo": {
+    "ancho": 3840,
+    "alto": 2160
+  },
+  "colores_zonas": [
+    "#9aa39a",
+    "#7fd6ff",
+    "#8dff6a",
+    "#d4ff3a",
+    "#ffb02e",
+    "#ff4d5e"
+  ],
+  "etiquetas": {
+    "velocidad": "VELOCIDAD",
+    "ritmo": "RITMO",
+    "fc": "PULSO",
+    "cadencia": "CADENCIA",
+    "potencia": "POTENCIA",
+    "pendiente": "PENDIENTE",
+    "altitud": "ALTITUD",
+    "distancia": "DISTANCIA",
+    "ruta": "RUTA",
+    "tiempo": "TIEMPO",
+    "hora": "HORA",
+    "temperatura": "TEMPERATURA"
+  },
+  "unidades": {
+    "velocidad": "KM/H",
+    "ritmo": "MIN/KM",
+    "fc": "LPM",
+    "cadencia": "RPM",
+    "potencia": "W",
+    "pendiente": "%",
+    "altitud": "M",
+    "distancia": "KM",
+    "temperatura": "°C"
+  },
+  "disposicion": {
+    "altitud": {
+      "x": 0.0,
+      "y": 0.9009
+    },
+    "distancia": {
+      "x": 0.0187,
+      "y": 0.8296
+    },
+    "tiempo": {
+      "x": 0.1177,
+      "y": 0.8296
+    },
+    "cadencia": {
+      "x": 0.2266,
+      "y": 0.8296
+    },
+    "pendiente": {
+      "x": 0.2977,
+      "y": 0.8296
+    },
+    "temperatura": {
+      "x": 0.362,
+      "y": 0.8296
+    },
+    "hora": {
+      "x": 0.4357,
+      "y": 0.8296
+    },
+    "velocidad": {
+      "x": 0.8063,
+      "y": 0.8171
+    },
+    "ritmo": {
+      "x": 0.8063,
+      "y": 0.8171
+    },
+    "fc": {
+      "x": 0.8063,
+      "y": 0.7014
+    },
+    "potencia": {
+      "x": 0.8063,
+      "y": 0.5856
+    },
+    "ruta": {
+      "x": 0.8276,
+      "y": 0.0287
+    }
+  },
+  "en_pausa": "ocultar"
+}

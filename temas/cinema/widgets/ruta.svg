@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="560" viewBox="0 0 560 560">
+  <defs><filter id="sombra" x="-10%" y="-10%" width="120%" height="130%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="3" result="o"/><feComponentTransfer in="o" result="s"><feFuncA type="linear" slope="0.6"/></feComponentTransfer><feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <g filter="url(#sombra)">
+    <path id="ruta" d="" fill="none" stroke="#ffffff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" opacity="0.35" data-tm="ruta:completa" data-x="30" data-y="30" data-w="500" data-h="500"/>
+    <path id="ruta-hecha" d="" fill="none" stroke="#ffffff" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" data-tm="ruta:hecha" data-x="30" data-y="30" data-w="500" data-h="500"/>
+    <circle cx="0" cy="0" r="26" fill="none" stroke="#ffffff" stroke-width="4" opacity="0.7" data-tm="ruta:punto" data-x="30" data-y="30" data-w="500" data-h="500"/>
+    <circle cx="0" cy="0" r="13" fill="#ffffff" data-tm="ruta:punto" data-x="30" data-y="30" data-w="500" data-h="500"/>
+  </g>
+</svg>

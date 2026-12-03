@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="790" height="340" viewBox="0 0 790 340">
+<defs><clipPath id="cuadro"><rect x="470" y="20" width="320" height="320"/></clipPath></defs>
+<rect x="0" y="0" width="790" height="340" fill="#f6f5f1"/>
+<rect x="0" y="0" width="790" height="20" fill="#111111"/>
+<rect x="470" y="20" width="320" height="320" fill="#e30613"/>
+<g clip-path="url(#cuadro)"><g data-tm="girar:valor" data-cx="630.0" data-cy="180.0" data-min="-20" data-max="20" data-a0="40" data-a1="-40"><rect x="310.0" y="180.0" width="640" height="320" fill="#111111"/></g></g>
+<path d="M470,180.0 H496 M764,180.0 H790" stroke="#f6f5f1" stroke-width="6"/>
+<circle cx="630.0" cy="180.0" r="11" fill="#f6f5f1"/>
+<text x="32" y="82" font-family="Nimbus Sans" font-size="36" font-weight="bold" fill="#111111" data-tm="texto:etiqueta">pendiente</text>
+<text x="378" y="300" font-family="Nimbus Sans" font-size="200" font-weight="bold" letter-spacing="-7" fill="#111111" text-anchor="end" data-tm="texto:valor">+6</text>
+<text x="388" y="300" font-family="Nimbus Sans" font-size="64" font-weight="bold" fill="#111111" data-tm="texto:unidad">%</text>
+</svg>

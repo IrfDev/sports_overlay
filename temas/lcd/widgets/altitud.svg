@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="600" viewBox="0 0 880 600">
+<defs>
+<linearGradient id="bz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a5244"/><stop offset="1" stop-color="#121510"/></linearGradient>
+<linearGradient id="lcd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cad6b7"/><stop offset="1" stop-color="#a7b594"/></linearGradient>
+<linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bcc9a7"/><stop offset="1" stop-color="#9dac8a"/></linearGradient>
+<linearGradient id="brillo" x1="0" y1="0" x2="0.6" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.20"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<filter id="sombra" x="-8%" y="-8%" width="116%" height="122%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="4" result="b"/><feComponentTransfer in="b" result="s"><feFuncA type="linear" slope="0.6"/></feComponentTransfer><feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="panel"><rect x="26" y="70" width="828" height="504" rx="22"/></clipPath>
+</defs>
+<g filter="url(#sombra)"><rect x="14" y="58" width="852" height="528" rx="36" fill="url(#bz)"/><circle cx="780" cy="100" r="86" fill="url(#bz)"/></g>
+<rect x="15.5" y="59.5" width="849" height="525" rx="35" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="2"/>
+<rect x="26" y="70" width="828" height="504" rx="22" fill="url(#lcd)"/>
+<rect x="26" y="70" width="828" height="10" fill="#1a2016" fill-opacity="0.10" clip-path="url(#panel)"/>
+<circle cx="780" cy="100" r="86" fill="url(#bz)"/>
+<circle cx="780" cy="100" r="72" fill="url(#win)" />
+<circle cx="780" cy="100" r="70" fill="none" stroke="#1a2016" stroke-opacity="0.22" stroke-width="4"/>
+<rect x="40" y="84" width="642" height="50" rx="6" fill="#1a2016" />
+<text x="56" y="120" font-family="'Px IBM VGA8'" font-size="32" letter-spacing="3" fill="#cad6b7" data-tm="texto:etiqueta">ALTITUD</text>
+<text x="668" y="120" font-family="'Px IBM VGA8'" font-size="32" letter-spacing="1" fill="#cad6b7" text-anchor="end" data-tm="texto:unidad">m</text>
+<text x="40" y="176" font-family="'Px IBM VGA8'" font-size="32" letter-spacing="1" fill="#1a2016">MIN <tspan data-tm="texto:min">2,110</tspan>  MAX <tspan data-tm="texto:max">2,402</tspan></text>
+<path d="M740.4,139.6 A56.0,56.0 0 1 1 819.6,139.6" fill="none" stroke="#1a2016" stroke-opacity="0.13" stroke-width="12" stroke-dasharray="9.76 3.43"/>
+<path d="" fill="none" stroke="#1a2016" stroke-width="12" stroke-dasharray="9.76 3.43" data-tm="arco:valor" data-cx="780" data-cy="100" data-r="56" data-a0="-135" data-a1="135" />
+<path d="M774.0,84.0h6.0v6.0h-6.0z M768.0,90.0h18.0v6.0h-18.0z M762.0,96.0h30.0v6.0h-30.0z M798.0,96.0h6.0v6.0h-6.0z M756.0,102.0h42.0v6.0h-42.0z M804.0,102.0h6.0v6.0h-6.0z M750.0,108.0h66.0v6.0h-66.0z M744.0,114.0h72.0v6.0h-72.0z" fill="#1a2016" />
+<text x="1348.4" y="376" transform="scale(0.62 1)" font-family="'Px ToshibaLCD 8x8'" font-size="192" text-anchor="end" fill="#1a2016" fill-opacity="0.09">8,888</text>
+<text x="1348.4" y="376" transform="scale(0.62 1)" font-family="'Px ToshibaLCD 8x8'" font-size="192" text-anchor="end" fill="#1a2016" data-tm="texto:valor">2,295</text>
+<path d="M44,552 H836" stroke="#1a2016" stroke-width="3"/>
+<path d="M44.0,552 v10 M123.2,552 v6 M202.4,552 v6 M281.6,552 v6 M360.8,552 v6 M440.0,552 v10 M519.2,552 v6 M598.4,552 v6 M677.6,552 v6 M756.8,552 v6 M836.0,552 v10" stroke="#1a2016" stroke-width="3"/>
+<path d="" fill="#1a2016" fill-opacity="0.09" data-tm="perfil:completo" data-relleno="1" data-x="44" data-y="406" data-w="792" data-h="146"/>
+<path d="" fill="none" stroke="#1a2016" stroke-opacity="0.55" stroke-width="5" stroke-linecap="round" stroke-dasharray="0.1 11" data-tm="perfil:completo" data-x="44" data-y="406" data-w="792" data-h="146"/>
+<path d="" fill="#1a2016" fill-opacity="0.82" data-tm="perfil:hecho" data-relleno="1" data-x="44" data-y="406" data-w="792" data-h="146"/>
+<g data-tm="perfil:punto" data-x="44" data-y="406" data-w="792" data-h="146"><rect x="-3" y="-156" width="6" height="312" fill="#1a2016" fill-opacity="0" /><rect x="-13" y="-13" width="26" height="26" fill="#cad6b7" stroke="#1a2016" stroke-width="6"/><rect x="-5" y="-5" width="10" height="10" fill="#1a2016"/></g>
+<rect x="26" y="70" width="828" height="504" rx="22" fill="url(#brillo)"/>
+</svg>

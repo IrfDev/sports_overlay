@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="420" viewBox="0 0 1120 420">
+<defs>
+<filter id="sombra" filterUnits="userSpaceOnUse" x="0" y="0" width="1120" height="420" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="1.6" result="b1"/>
+  <feOffset in="b1" dy="1.5" result="o1"/>
+  <feFlood flood-color="#0d0b08" flood-opacity="0.75"/><feComposite in2="o1" operator="in" result="s1"/>
+  <feGaussianBlur in="SourceAlpha" stdDeviation="9" result="b2"/>
+  <feOffset in="b2" dy="4" result="o2"/>
+  <feFlood flood-color="#0d0b08" flood-opacity="0.6"/><feComposite in2="o2" operator="in" result="s2"/>
+  <feGaussianBlur in="SourceAlpha" stdDeviation="22" result="b3"/>
+  <feFlood flood-color="#0d0b08" flood-opacity="0.42"/><feComposite in2="b3" operator="in" result="s3"/>
+  <feMerge><feMergeNode in="s3"/><feMergeNode in="s2"/><feMergeNode in="s1"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+
+</defs>
+<path d="" fill="#fbf7f0" fill-opacity="0.06" data-tm="perfil:completo" data-relleno="1" data-x="600" data-y="150" data-w="476" data-h="206"/>
+<path d="" fill="#fbf7f0" fill-opacity="0.14" data-tm="perfil:hecho" data-relleno="1" data-x="600" data-y="150" data-w="476" data-h="206"/>
+<g filter="url(#sombra)">
+<text x="44" y="92" font-family="Noto Serif" font-size="42" font-variant="small-caps" letter-spacing="5" fill="#f1e9da" data-tm="texto:etiqueta">altitud</text>
+<rect x="44" y="115" width="1032" height="2" fill="#fbf7f0" fill-opacity="0.8"/>
+<rect x="44" y="113" width="56" height="6" fill="#e6c88e"/>
+<text x="1076" y="92" font-family="Noto Serif" font-size="36" font-style="italic" fill="#f1e9da" text-anchor="end">máx. <tspan font-style="normal" fill="#fbf7f0" data-tm="texto:max">2,402</tspan><tspan dx="26">mín.</tspan><tspan dx="12" font-style="normal" fill="#fbf7f0" data-tm="texto:min">2,110</tspan></text>
+<text x="480" y="300" font-family="Noto Serif Display" font-size="170" fill="#fbf7f0" text-anchor="end" data-tm="texto:valor">2,295</text>
+<text x="494" y="300" font-family="Noto Serif Display" font-size="62" font-style="italic" fill="#f1e9da" data-tm="texto:unidad">m</text>
+<path d="" fill="none" stroke="#fbf7f0" stroke-opacity="0.5" stroke-width="2" stroke-linejoin="round" data-tm="perfil:completo" data-x="600" data-y="150" data-w="476" data-h="206"/>
+<path d="" fill="none" stroke="#fbf7f0" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" data-tm="perfil:hecho" data-x="600" data-y="150" data-w="476" data-h="206"/>
+<rect x="600" y="356" width="476" height="2" fill="#fbf7f0" fill-opacity="0.6"/>
+<g data-tm="perfil:punto" data-x="600" data-y="150" data-w="476" data-h="206"><circle cx="0" cy="0" r="18" fill="none" stroke="#fbf7f0" stroke-width="2"/><circle cx="0" cy="0" r="8" fill="#e6c88e"/></g>
+</g>
+</svg>

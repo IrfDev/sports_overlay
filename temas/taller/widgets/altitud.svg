@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1188" height="420" viewBox="0 0 1188 420">
+<defs>
+<filter id="contorno" filterUnits="userSpaceOnUse" x="0" y="0" width="1188" height="420" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComponentTransfer in="b" result="linea"><feFuncA type="table" tableValues="0 0.92 0.92 0.92 0.92 0.92"/></feComponentTransfer><feOffset in="b" dx="0" dy="5" result="bajo"/><feComponentTransfer in="bajo" result="caida"><feFuncA type="table" tableValues="0 0.62 0.62 0.62"/></feComponentTransfer><feMerge><feMergeNode in="caida"/><feMergeNode in="linea"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+[]
+</defs>
+<g filter="url(#contorno)">
+<g data-tm="perfil:punto" data-x="104" data-y="74" data-w="1000" data-h="0"><path d="M0,14 V256" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3"/></g>
+<path d="" fill="#2a3942" fill-opacity="0.82" data-tm="perfil:completo" data-relleno="1" data-x="104" data-y="100" data-w="1000" data-h="230"/>
+<path d="" fill="#b6bdc1" data-tm="perfil:hecho" data-relleno="1" data-x="104" data-y="100" data-w="1000" data-h="230"/>
+<path d="" fill="none" stroke="#b6bdc1" stroke-opacity="0.9" stroke-width="4" stroke-linejoin="round" data-tm="perfil:completo" data-x="104" data-y="100" data-w="1000" data-h="230"/>
+<path d="" fill="none" stroke="#ffffff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" data-tm="perfil:hecho" data-x="104" data-y="100" data-w="1000" data-h="230"/>
+<path d="M104,330 H1104" stroke="#ffffff" stroke-opacity="0.8" stroke-width="3"/>
+<g data-tm="perfil:punto" data-x="104" data-y="100" data-w="1000" data-h="230"><circle cx="0" cy="0" r="19" fill="#03111a" stroke="#e0652c" stroke-width="7"/><circle cx="0" cy="0" r="7" fill="#ffffff"/></g>
+<g data-tm="perfil:punto" data-x="104" data-y="74" data-w="1000" data-h="0"><text x="22.0" y="0.0" font-family="Ubuntu Sans" font-size="54" font-weight="800" font-stretch="condensed" fill="#ffffff" text-anchor="end" data-tm="texto:valor">2,295</text><text x="29.0" y="0.0" font-family="Ubuntu Sans" font-size="38" font-weight="700" font-stretch="condensed" fill="#c8f1f0" data-tm="texto:unidad">M</text></g>
+<g data-tm="estado:activo,sindatos,fin"><g transform="translate(104.0 354.7) scale(0.4250)" fill="none" stroke="#e0652c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M4,88 L37,28 L54,58 L66,42 L96,88 Z"/><path d="M27,46 L34,53 L41,46"/></g><text x="156.5" y="388.0" font-family="Ubuntu Sans" font-size="34" font-weight="700" font-stretch="condensed" fill="#c8f1f0" letter-spacing="4" data-tm="texto:etiqueta">ALTITUD</text></g><g data-tm="estado:pausa"><rect x="104.0" y="351.9" width="158.1" height="48" rx="24.0" fill="#e0652c"/><path d="M122.0,365.9 h7 v20 h-7 z M135.0,365.9 h7 v20 h-7 z" fill="#03111a"/><text x="154.0" y="386.6" font-family="Ubuntu Sans" font-size="30" font-weight="800" font-stretch="condensed" fill="#03111a" letter-spacing="3">PAUSA</text></g>
+<text x="1104.0" y="388.0" font-family="Ubuntu Sans" font-size="34" font-stretch="condensed" text-anchor="end"><tspan font-weight="700" fill="#c8f1f0" letter-spacing="2">MÁX</tspan><tspan dx="10" font-weight="800" fill="#ffffff" data-tm="texto:max">2,402</tspan><tspan font-weight="700" fill="#c8f1f0" letter-spacing="2" dx="30">MÍN</tspan><tspan dx="10" font-weight="800" fill="#ffffff" data-tm="texto:min">2,110</tspan></text>
+</g>
+</svg>

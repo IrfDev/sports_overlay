@@ -1,0 +1,64 @@
+{
+  "nombre": "Technical",
+  "descripcion": "Instrumentación tipo HUD: placas oscuras translúcidas, cifras IBM 3270, anillos con marcas, cian fino y ámbar.",
+  "autor": "frai",
+  "version": 1,
+  "lienzo": {
+    "ancho": 3840,
+    "alto": 2160
+  },
+  "colores_zonas": [
+    "#6f8794",
+    "#3ad7ff",
+    "#2ff0a8",
+    "#e6f53c",
+    "#ffa21e",
+    "#ff3f4f"
+  ],
+  "etiquetas": {
+    "fc": "PULSO"
+  },
+  "disposicion": {
+    "tiempo": {
+      "x": 0.03,
+      "y": 0.04
+    },
+    "hora": {
+      "x": 0.86,
+      "y": 0.04
+    },
+    "ruta": {
+      "x": 0.814,
+      "y": 0.16
+    },
+    "velocidad": {
+      "x": 0.03,
+      "y": 0.7
+    },
+    "ritmo": {
+      "x": 0.03,
+      "y": 0.7
+    },
+    "fc": {
+      "x": 0.185,
+      "y": 0.7
+    },
+    "cadencia": {
+      "x": 0.345,
+      "y": 0.678
+    },
+    "distancia": {
+      "x": 0.345,
+      "y": 0.84
+    },
+    "pendiente": {
+      "x": 0.52,
+      "y": 0.807
+    },
+    "altitud": {
+      "x": 0.71,
+      "y": 0.761
+    }
+  },
+  "en_pausa": "ocultar"
+}

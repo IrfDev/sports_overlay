@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300">
+<rect x="0" y="0" width="880" height="300" fill="#111111" data-tm="estado:activo,sindatos,fin"/>
+<rect x="0" y="0" width="880" height="300" fill="#e30613" data-tm="estado:pausa"/>
+<text x="32" y="82" font-family="Nimbus Sans" font-size="36" font-weight="bold" fill="#f6f5f1" data-tm="texto:etiqueta">tiempo</text>
+<text x="848" y="82" font-family="Nimbus Sans" font-size="30" fill="#c5cacf" text-anchor="end" data-tm="estado:activo,sindatos,fin">total<tspan dx="10" font-weight="bold" data-tm="texto:total">57:58</tspan></text>
+<g data-tm="estado:pausa"><rect x="698" y="46" width="12" height="38" fill="#f6f5f1"/><rect x="720" y="46" width="12" height="38" fill="#f6f5f1"/><text x="848" y="82" font-family="Nimbus Sans" font-size="36" font-weight="bold" fill="#f6f5f1" text-anchor="end">pausa</text></g>
+<text x="848" y="256" font-family="Nimbus Sans" font-size="210" font-weight="bold" letter-spacing="-7" fill="#f6f5f1" text-anchor="end" data-tm="texto:valor">1:23:45</text>
+</svg>

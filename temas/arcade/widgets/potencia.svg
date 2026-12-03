@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="672" height="258" viewBox="0 0 672 258">
+<defs>
+<clipPath id="energia"><rect x="48" y="110" width="48" height="92" data-tm="barra:valor" data-eje="y" /></clipPath>
+</defs>
+<path d="M24,48 H656 v8 h8 v8 h8 V242 h-8 v8 h-8 v8 H24 v-8 h-8 v-8 h-8 V64 h8 v-8 h8 v-8 Z M16,40 H648 v8 h8 v8 h8 V234 h-8 v8 h-8 v8 H16 v-8 h-8 v-8 h-8 V56 h8 v-8 h8 v-8 Z" fill="#000000" fill-opacity="0.55" fill-rule="evenodd" />
+<path d="M16,40 H648 v8 h8 v8 h8 V234 h-8 v8 h-8 v8 H16 v-8 h-8 v-8 h-8 V56 h8 v-8 h8 v-8 Z M16,48 H648 v8 h8 V234 h-8 v8 H16 v-8 h-8 V56 h8 v-8 Z" fill="#000000" fill-rule="evenodd" />
+<path d="M16,48 H648 v8 h8 V234 h-8 v8 H16 v-8 h-8 V56 h8 v-8 Z M24,56 H640 v8 h8 V226 h-8 v8 H24 v-8 h-8 V64 h8 v-8 Z" fill="#ffffff" fill-rule="evenodd" />
+<path d="M24,56 H640 v8 h8 V226 h-8 v8 H24 v-8 h-8 V64 h8 v-8 Z" fill="#170f3c" fill-opacity="0.8"  />
+<path d="M40,8 H432 v8 h8 V80 h-8 v8 H40 v-8 h-8 V16 h8 v-8 Z M32,0 H424 v8 h8 V72 h-8 v8 H32 v-8 h-8 V8 h8 v-8 Z" fill="#000000" fill-opacity="0.55" fill-rule="evenodd" />
+<path d="M32,0 H424 v8 h8 V72 h-8 v8 H32 v-8 h-8 V8 h8 v-8 Z M32,8 H424 V72 H32 V8 Z" fill="#000000" fill-rule="evenodd" />
+<path d="M32,8 H424 V72 H32 V8 Z" fill="#ffd23c" fill-opacity="1.0"  />
+<rect x="32" y="8" width="392" height="8" fill="#ffffff" fill-opacity="0.45"/>
+<rect x="32" y="64" width="392" height="8" fill="#000000" fill-opacity="0.22"/>
+<path d="M63,22h15v5h-15zM58,27h15v5h-15zM53,32h15v5h-15zM48,37h30v5h-30zM58,42h15v5h-15zM53,47h15v5h-15zM48,52h15v5h-15z" fill="#12082a" />
+<text x="93" y="57" font-family="'Px TandyNew TV'" font-size="40" data-tm="texto:etiqueta" fill="#12082a">POTENCIA</text>
+<rect x="40" y="102" width="64" height="108" fill="#06031a"/>
+<rect x="48" y="194" width="48" height="8" fill="#2e2766"/>
+<rect x="48" y="182" width="48" height="8" fill="#2e2766"/>
+<rect x="48" y="170" width="48" height="8" fill="#2e2766"/>
+<rect x="48" y="158" width="48" height="8" fill="#2e2766"/>
+<rect x="48" y="146" width="48" height="8" fill="#2e2766"/>
+<rect x="48" y="134" width="48" height="8" fill="#2e2766"/>
+<rect x="48" y="122" width="48" height="8" fill="#2e2766"/>
+<rect x="48" y="110" width="48" height="8" fill="#2e2766"/>
+<g clip-path="url(#energia)"><rect x="48" y="194" width="48" height="8" fill="#ffd23c"/><rect x="48" y="194" width="48" height="4" fill="#ffffff" fill-opacity="0.45"/><rect x="48" y="198" width="48" height="4" fill="#000000" fill-opacity="0.25"/><rect x="48" y="182" width="48" height="8" fill="#ffd23c"/><rect x="48" y="182" width="48" height="4" fill="#ffffff" fill-opacity="0.45"/><rect x="48" y="186" width="48" height="4" fill="#000000" fill-opacity="0.25"/><rect x="48" y="170" width="48" height="8" fill="#ffd23c"/><rect x="48" y="170" width="48" height="4" fill="#ffffff" fill-opacity="0.45"/><rect x="48" y="174" width="48" height="4" fill="#000000" fill-opacity="0.25"/><rect x="48" y="158" width="48" height="8" fill="#ffd23c"/><rect x="48" y="158" width="48" height="4" fill="#ffffff" fill-opacity="0.45"/><rect x="48" y="162" width="48" height="4" fill="#000000" fill-opacity="0.25"/><rect x="48" y="146" width="48" height="8" fill="#ff9a2e"/><rect x="48" y="146" width="48" height="4" fill="#ffffff" fill-opacity="0.45"/><rect x="48" y="150" width="48" height="4" fill="#000000" fill-opacity="0.25"/><rect x="48" y="134" width="48" height="8" fill="#ff9a2e"/><rect x="48" y="134" width="48" height="4" fill="#ffffff" fill-opacity="0.45"/><rect x="48" y="138" width="48" height="4" fill="#000000" fill-opacity="0.25"/><rect x="48" y="122" width="48" height="8" fill="#ff4458"/><rect x="48" y="122" width="48" height="4" fill="#ffffff" fill-opacity="0.45"/><rect x="48" y="126" width="48" height="4" fill="#000000" fill-opacity="0.25"/><rect x="48" y="110" width="48" height="8" fill="#ff4458"/><rect x="48" y="110" width="48" height="4" fill="#ffffff" fill-opacity="0.45"/><rect x="48" y="114" width="48" height="4" fill="#000000" fill-opacity="0.25"/></g>
+<text x="590" y="216" font-family="'Px TandyNew TV'" font-size="112" text-anchor="end" data-tm="texto:valor" fill="#000000">236</text>
+<text x="576" y="202" font-family="'Px TandyNew TV'" font-size="112" text-anchor="end" data-tm="texto:valor" fill="#ffffff">236</text>
+<text x="589" y="207" font-family="'Px TandyNew TV'" font-size="40" data-tm="texto:unidad" fill="#000000">W</text>
+<text x="584" y="202" font-family="'Px TandyNew TV'" font-size="40" data-tm="texto:unidad" fill="#ffd23c">W</text>
+</svg>

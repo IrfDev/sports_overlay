@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="300" viewBox="0 0 500 300">
+<rect x="0" y="0" width="500" height="300" fill="#f6f5f1"/>
+<rect x="0" y="0" width="500" height="20" fill="#111111"/>
+<text x="32" y="82" font-family="Nimbus Sans" font-size="36" font-weight="bold" fill="#111111" data-tm="texto:etiqueta">temperatura</text>
+<text x="318" y="256" font-family="Nimbus Sans" font-size="190" font-weight="bold" letter-spacing="-7" fill="#111111" text-anchor="end" data-tm="texto:valor">22</text>
+<text x="330" y="160" font-family="Nimbus Sans" font-size="56" font-weight="bold" fill="#111111" data-tm="texto:unidad">°C</text>
+<rect x="428" y="20" width="72" height="280" fill="#c5cacf"/>
+<rect x="428" y="20" width="72" height="280" fill="#e30613" data-tm="barra:valor" data-eje="y" data-largo="280" data-min="-10" data-max="40"/>
+</svg>

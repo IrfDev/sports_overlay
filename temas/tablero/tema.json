@@ -1,0 +1,72 @@
+{
+  "nombre": "Tablero",
+  "descripcion": "Tablero de auto: esferas con bisel cromado, escalas numeradas, agujas naranjas, zona roja, odómetro de rodillos y pantalla de perfil.",
+  "autor": "frai",
+  "version": 1,
+  "lienzo": {
+    "ancho": 3840,
+    "alto": 2160
+  },
+  "colores_zonas": [
+    "#9aa3ad",
+    "#4fb3ff",
+    "#3ddc84",
+    "#ffd23f",
+    "#ff8c1a",
+    "#ff3b30"
+  ],
+  "etiquetas": {
+    "fc": "PULSO"
+  },
+  "disposicion": {
+    "tiempo": {
+      "x": 0.016,
+      "y": 0.023
+    },
+    "hora": {
+      "x": 0.88,
+      "y": 0.023
+    },
+    "ruta": {
+      "x": 0.828,
+      "y": 0.222
+    },
+    "velocidad": {
+      "x": 0.016,
+      "y": 0.685
+    },
+    "ritmo": {
+      "x": 0.021,
+      "y": 0.398
+    },
+    "fc": {
+      "x": 0.1875,
+      "y": 0.704
+    },
+    "potencia": {
+      "x": 0.193,
+      "y": 0.435
+    },
+    "cadencia": {
+      "x": 0.349,
+      "y": 0.722
+    },
+    "distancia": {
+      "x": 0.505,
+      "y": 0.662
+    },
+    "temperatura": {
+      "x": 0.503,
+      "y": 0.796
+    },
+    "pendiente": {
+      "x": 0.612,
+      "y": 0.796
+    },
+    "altitud": {
+      "x": 0.721,
+      "y": 0.787
+    }
+  },
+  "en_pausa": "ocultar"
+}

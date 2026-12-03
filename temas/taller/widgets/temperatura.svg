@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="389" height="223" viewBox="0 0 389 223">
+<defs>
+<filter id="contorno" filterUnits="userSpaceOnUse" x="0" y="0" width="389" height="223" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComponentTransfer in="b" result="linea"><feFuncA type="table" tableValues="0 0.92 0.92 0.92 0.92 0.92"/></feComponentTransfer><feOffset in="b" dx="0" dy="5" result="bajo"/><feComponentTransfer in="bajo" result="caida"><feFuncA type="table" tableValues="0 0.62 0.62 0.62"/></feComponentTransfer><feMerge><feMergeNode in="caida"/><feMergeNode in="linea"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+[]
+</defs>
+<g filter="url(#contorno)">
+<text x="20.0" y="56.0" font-family="Ubuntu Sans" font-size="34" font-weight="700" font-stretch="condensed" fill="#c8f1f0" letter-spacing="4" data-tm="texto:etiqueta">TEMPERATURA</text>
+<g transform="translate(20.0 83.2) scale(1.0400)"><rect x="46" y="20" width="8" height="54" rx="4" fill="#c8f1f0" stroke="none" data-tm="barra:valor" data-eje="y" data-largo="54" data-min="-5" data-max="40"/><circle cx="50" cy="78" r="11" fill="#c8f1f0" stroke="none"/><g fill="none" stroke="#e0652c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M40,62 V18 A10,10 0 0 1 60,18 V62 A20,20 0 1 1 40,62 Z"/></g></g>
+<text x="314.9" y="188.5" font-family="Ubuntu Sans" font-size="150" font-weight="800" font-stretch="condensed" fill="#ffffff" text-anchor="end" data-tm="texto:valor">23</text>
+<text x="324.9" y="188.5" font-family="Ubuntu Sans" font-size="54" font-weight="700" font-stretch="condensed" fill="#c8f1f0" letter-spacing="2" data-tm="texto:unidad">°C</text>
+</g>
+</svg>

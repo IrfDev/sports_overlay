@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="330" viewBox="0 0 700 330">
+  <defs><filter id="sombra" x="-10%" y="-10%" width="120%" height="130%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="3" result="o"/><feComponentTransfer in="o" result="s"><feFuncA type="linear" slope="0.6"/></feComponentTransfer><feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <g id="instrumento" filter="url(#sombra)" font-family="Montserrat" fill="#ffffff">
+    <text x="20" y="58" font-size="30" font-weight="500" letter-spacing="9" opacity="0.85" data-tm="texto:etiqueta">FRECUENCIA CARDIACA</text>
+    <rect x="20" y="78" width="110" height="3" opacity="0.75"/>
+    <path id="corazon" d="M44 196 c-26 -22 -40 -36 -40 -54 c0 -14 10 -24 23 -24 c8 0 14 4 17 10 c3 -6 9 -10 17 -10 c13 0 23 10 23 24 c0 18 -14 32 -40 54 z" transform="translate(16 40)" data-tm="zona:fill"/>
+    <text id="valor" x="420" y="262" font-size="200" font-weight="200" text-anchor="end" data-tm="texto:valor">148</text>
+    <text x="438" y="262" font-size="40" font-weight="400" letter-spacing="3" opacity="0.85" data-tm="texto:unidad">lpm</text>
+    <text id="zona" x="438" y="200" font-size="44" font-weight="600" letter-spacing="2" data-tm="texto:zona; zona:fill">Z3</text>
+    <rect x="20" y="296" width="640" height="4" opacity="0.22"/>
+    <rect id="barra" x="20" y="296" width="640" height="4" data-tm="barra:valor; zona:fill" data-largo="640"/>
+  </g>
+</svg>

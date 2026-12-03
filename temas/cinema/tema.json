@@ -1,0 +1,64 @@
+{
+  "nombre": "Cinema",
+  "descripcion": "Minimal y fino: tipografía Montserrat delgada en blanco con sombra suave, líneas finas y el color solo en la zona de FC.",
+  "autor": "frai",
+  "version": 1,
+  "lienzo": {
+    "ancho": 3840,
+    "alto": 2160
+  },
+  "colores_zonas": [
+    "#c9ced6",
+    "#7fd3ff",
+    "#5fe3a1",
+    "#ffe08a",
+    "#ffb86b",
+    "#ff6b8b"
+  ],
+  "etiquetas": {
+    "fc": "PULSO"
+  },
+  "disposicion": {
+    "tiempo": {
+      "x": 0.035,
+      "y": 0.05
+    },
+    "hora": {
+      "x": 0.86,
+      "y": 0.05
+    },
+    "ruta": {
+      "x": 0.845,
+      "y": 0.16
+    },
+    "velocidad": {
+      "x": 0.035,
+      "y": 0.76
+    },
+    "ritmo": {
+      "x": 0.035,
+      "y": 0.76
+    },
+    "fc": {
+      "x": 0.235,
+      "y": 0.76
+    },
+    "cadencia": {
+      "x": 0.235,
+      "y": 0.6
+    },
+    "distancia": {
+      "x": 0.43,
+      "y": 0.76
+    },
+    "pendiente": {
+      "x": 0.6,
+      "y": 0.76
+    },
+    "altitud": {
+      "x": 0.7,
+      "y": 0.73
+    }
+  },
+  "en_pausa": "ocultar"
+}

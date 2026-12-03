@@ -1,0 +1,72 @@
+{
+  "nombre": "LCD",
+  "descripcion": "Reloj de exteriores: pantallas LCD reflectivas gris verdoso con bisel oscuro, cifras de bloques, ventana redonda y franjas invertidas.",
+  "autor": "frai",
+  "version": 1,
+  "lienzo": {
+    "ancho": 3840,
+    "alto": 2160
+  },
+  "colores_zonas": [
+    "#c3cfb0",
+    "#9cc6da",
+    "#9fd49a",
+    "#ecd57a",
+    "#f2a868",
+    "#ee7d6c"
+  ],
+  "etiquetas": {
+    "fc": "PULSO"
+  },
+  "disposicion": {
+    "tiempo": {
+      "x": 0.025,
+      "y": 0.03
+    },
+    "hora": {
+      "x": 0.8,
+      "y": 0.03
+    },
+    "ruta": {
+      "x": 0.825,
+      "y": 0.24
+    },
+    "velocidad": {
+      "x": 0.025,
+      "y": 0.79
+    },
+    "ritmo": {
+      "x": 0.025,
+      "y": 0.59
+    },
+    "fc": {
+      "x": 0.205,
+      "y": 0.79
+    },
+    "cadencia": {
+      "x": 0.205,
+      "y": 0.59
+    },
+    "potencia": {
+      "x": 0.385,
+      "y": 0.59
+    },
+    "distancia": {
+      "x": 0.385,
+      "y": 0.79
+    },
+    "pendiente": {
+      "x": 0.565,
+      "y": 0.79
+    },
+    "temperatura": {
+      "x": 0.565,
+      "y": 0.59
+    },
+    "altitud": {
+      "x": 0.755,
+      "y": 0.71
+    }
+  },
+  "en_pausa": "ocultar"
+}

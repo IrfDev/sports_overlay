@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1032" height="490" viewBox="0 0 1032 490">
+<defs>
+<pattern id="bloque" patternUnits="userSpaceOnUse" x="40" y="242" width="16" height="16"><rect width="14" height="14" fill="#ffffff"/></pattern>
+<mask id="bloques" maskUnits="userSpaceOnUse" x="40" y="234" width="944" height="208"><rect x="40" y="234" width="944" height="208" fill="url(#bloque)"/></mask>
+<clipPath id="caja"><rect x="40" y="242" width="944" height="200"/></clipPath>
+</defs>
+<path d="M24,48 H1016 v8 h8 v8 h8 V474 h-8 v8 h-8 v8 H24 v-8 h-8 v-8 h-8 V64 h8 v-8 h8 v-8 Z M16,40 H1008 v8 h8 v8 h8 V466 h-8 v8 h-8 v8 H16 v-8 h-8 v-8 h-8 V56 h8 v-8 h8 v-8 Z" fill="#000000" fill-opacity="0.55" fill-rule="evenodd" />
+<path d="M16,40 H1008 v8 h8 v8 h8 V466 h-8 v8 h-8 v8 H16 v-8 h-8 v-8 h-8 V56 h8 v-8 h8 v-8 Z M16,48 H1008 v8 h8 V466 h-8 v8 H16 v-8 h-8 V56 h8 v-8 Z" fill="#000000" fill-rule="evenodd" />
+<path d="M16,48 H1008 v8 h8 V466 h-8 v8 H16 v-8 h-8 V56 h8 v-8 Z M24,56 H1000 v8 h8 V458 h-8 v8 H24 v-8 h-8 V64 h8 v-8 Z" fill="#ffffff" fill-rule="evenodd" />
+<path d="M24,56 H1000 v8 h8 V458 h-8 v8 H24 v-8 h-8 V64 h8 v-8 Z" fill="#170f3c" fill-opacity="0.8"  />
+<g data-tm="estado:activo,sindatos,fin">
+<path d="M40,8 H408 v8 h8 V80 h-8 v8 H40 v-8 h-8 V16 h8 v-8 Z M32,0 H400 v8 h8 V72 h-8 v8 H32 v-8 h-8 V8 h8 v-8 Z" fill="#000000" fill-opacity="0.55" fill-rule="evenodd" />
+<path d="M32,0 H400 v8 h8 V72 h-8 v8 H32 v-8 h-8 V8 h8 v-8 Z M32,8 H400 V72 H32 V8 Z" fill="#000000" fill-rule="evenodd" />
+<path d="M32,8 H400 V72 H32 V8 Z" fill="#a6f04a" fill-opacity="1.0"  />
+<rect x="32" y="8" width="368" height="8" fill="#ffffff" fill-opacity="0.45"/>
+<rect x="32" y="64" width="368" height="8" fill="#000000" fill-opacity="0.22"/>
+<path d="M63,27h5v5h-5zM58,32h15v5h-15zM58,37h20v5h-20zM83,37h5v5h-5zM53,42h35v5h-35zM48,47h40v5h-40zM48,52h40v5h-40z" fill="#12082a" />
+<text x="103" y="57" font-family="'Px TandyNew TV'" font-size="40" data-tm="texto:etiqueta" fill="#12082a">ALTITUD</text>
+</g>
+<g data-tm="estado:pausa">
+<path d="M40,8 H312 v8 h8 V80 h-8 v8 H40 v-8 h-8 V16 h8 v-8 Z M32,0 H304 v8 h8 V72 h-8 v8 H32 v-8 h-8 V8 h8 v-8 Z" fill="#000000" fill-opacity="0.55" fill-rule="evenodd" />
+<path d="M32,0 H304 v8 h8 V72 h-8 v8 H32 v-8 h-8 V8 h8 v-8 Z M32,8 H304 V72 H32 V8 Z" fill="#000000" fill-rule="evenodd" />
+<path d="M32,8 H304 V72 H32 V8 Z" fill="#ffd23c" fill-opacity="1.0"  />
+<rect x="32" y="8" width="272" height="8" fill="#ffffff" fill-opacity="0.45"/>
+<rect x="32" y="64" width="272" height="8" fill="#000000" fill-opacity="0.22"/>
+<path d="M48,22h10v5h-10zM63,22h10v5h-10zM48,27h10v5h-10zM63,27h10v5h-10zM48,32h10v5h-10zM63,32h10v5h-10zM48,37h10v5h-10zM63,37h10v5h-10zM48,42h10v5h-10zM63,42h10v5h-10zM48,47h10v5h-10zM63,47h10v5h-10zM48,52h10v5h-10zM63,52h10v5h-10z" fill="#12082a" />
+<text x="88" y="57" font-family="'Px TandyNew TV'" font-size="40" fill="#12082a">PAUSA</text>
+</g>
+<text x="614" y="216" font-family="'Px TandyNew TV'" font-size="112" text-anchor="end" data-tm="texto:valor" fill="#000000">2,295</text>
+<text x="600" y="202" font-family="'Px TandyNew TV'" font-size="112" text-anchor="end" data-tm="texto:valor" fill="#ffffff">2,295</text>
+<text x="613" y="207" font-family="'Px TandyNew TV'" font-size="40" data-tm="texto:unidad" fill="#000000">M</text>
+<text x="608" y="202" font-family="'Px TandyNew TV'" font-size="40" data-tm="texto:unidad" fill="#a6f04a">M</text>
+<text x="988" y="136" font-family="'Px TandyNew TV'" font-size="32" text-anchor="end" fill="#000000">MAX<tspan dx="32" data-tm="texto:max">2,402</tspan></text>
+<text x="984" y="132" font-family="'Px TandyNew TV'" font-size="32" text-anchor="end" fill="#9a94d6">MAX<tspan dx="32" fill="#ffffff" data-tm="texto:max">2,402</tspan></text>
+<text x="988" y="206" font-family="'Px TandyNew TV'" font-size="32" text-anchor="end" fill="#000000">MIN<tspan dx="32" data-tm="texto:min">2,110</tspan></text>
+<text x="984" y="202" font-family="'Px TandyNew TV'" font-size="32" text-anchor="end" fill="#9a94d6">MIN<tspan dx="32" fill="#ffffff" data-tm="texto:min">2,110</tspan></text>
+<rect x="32" y="234" width="960" height="216" fill="#06031a" fill-opacity="0.55"/>
+<g mask="url(#bloques)"><path d="" fill="#ffffff" fill-opacity="0.16" data-tm="perfil:completo" data-relleno="1" data-x="40" data-y="242" data-w="944" data-h="200"/><path d="" fill="#c8642c" data-tm="perfil:hecho" data-relleno="1" data-x="40" data-y="242" data-w="944" data-h="200"/></g>
+<path d="" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="6" stroke-dasharray="6 14" data-tm="perfil:completo" data-x="40" data-y="242" data-w="944" data-h="200"/>
+<path d="" fill="none" stroke="#46e65c" stroke-width="12" stroke-linecap="square" stroke-linejoin="bevel" data-tm="perfil:hecho" data-x="40" data-y="242" data-w="944" data-h="200"/>
+<g clip-path="url(#caja)"><g data-tm="perfil:punto" data-x="40" data-y="242" data-w="944" data-h="200"><rect x="-2" y="0" width="4" height="200" fill="#ffffff" fill-opacity="0.5"/></g></g>
+<g data-tm="perfil:punto" data-x="40" data-y="242" data-w="944" data-h="200"><path d="M-7.5,-17.5h15v5h-15zM-12.5,-12.5h5v5h-5zM7.5,-12.5h5v5h-5zM-17.5,-7.5h5v5h-5zM12.5,-7.5h5v5h-5zM-17.5,-2.5h5v5h-5zM12.5,-2.5h5v5h-5zM-17.5,2.5h5v5h-5zM12.5,2.5h5v5h-5zM-12.5,7.5h5v5h-5zM7.5,7.5h5v5h-5zM-7.5,12.5h15v5h-15z" fill="#000000" />
+<path d="M-7.5,-12.5h15v5h-15zM-12.5,-7.5h5v5h-5zM-2.5,-7.5h15v5h-15zM-12.5,-2.5h25v5h-25zM-12.5,2.5h20v5h-20zM-7.5,7.5h10v5h-10z" fill="#ffd23c" />
+<path d="M-7.5,-7.5h5v5h-5z" fill="#ffffff" />
+<path d="M7.5,2.5h5v5h-5zM2.5,7.5h5v5h-5z" fill="#ff9a2e" /><path d="M-27.5,-27.5h5v5h-5zM22.5,-27.5h5v5h-5zM-27.5,22.5h5v5h-5zM22.5,22.5h5v5h-5z" fill="#ffffff"/></g>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" data-min="-15" data-max="15">
+<defs>
+<linearGradient id="cromo" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#fbfcfd"/><stop offset="0.3" stop-color="#8c9298"/><stop offset="0.5" stop-color="#eef0f2"/>
+  <stop offset="0.75" stop-color="#4f545a"/><stop offset="1" stop-color="#c3c7cb"/></linearGradient>
+<linearGradient id="cromo2" x1="1" y1="1" x2="0" y2="0">
+  <stop offset="0" stop-color="#e9ecee"/><stop offset="0.5" stop-color="#5a5f65"/><stop offset="1" stop-color="#2a2d31"/></linearGradient>
+<radialGradient id="cara" cx="0.5" cy="0.42" r="0.6">
+  <stop offset="0" stop-color="#2a2f36"/><stop offset="0.7" stop-color="#121418"/><stop offset="1" stop-color="#07080a"/></radialGradient>
+<radialGradient id="tapa" cx="0.4" cy="0.35" r="0.7">
+  <stop offset="0" stop-color="#5b6067"/><stop offset="0.6" stop-color="#1b1d21"/><stop offset="1" stop-color="#050607"/></radialGradient>
+<linearGradient id="vidrio" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#ffffff" stop-opacity="0.13"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.02"/><stop offset="0.46" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<linearGradient id="rueda" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#000" stop-opacity="0.75"/><stop offset="0.22" stop-color="#000" stop-opacity="0"/>
+  <stop offset="0.78" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.75"/></linearGradient>
+<filter id="sombra" x="-10%" y="-10%" width="120%" height="125%"><feGaussianBlur in="SourceAlpha" stdDeviation="6"/><feOffset dy="5" result="b"/><feComponentTransfer in="b" result="s"><feFuncA type="linear" slope="0.65"/></feComponentTransfer><feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="brillo" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur in="SourceGraphic" stdDeviation="4" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<circle cx="200" cy="200" r="184" fill="url(#cromo)" filter="url(#sombra)"/>
+<circle cx="200" cy="200" r="177.7" fill="none" stroke="url(#cromo2)" stroke-width="4.9"/>
+<circle cx="200" cy="200" r="170" fill="url(#cara)"/>
+<circle cx="200" cy="200" r="167" fill="none" stroke="#000" stroke-opacity="0.6" stroke-width="6"/>
+<path d="M47.0,200.0 A153.0,153.0 0 0 1 67.5,123.5" fill="none" stroke="#e8342b" stroke-opacity="0.9" stroke-width="10"/>
+<path d="M332.5,123.5 A153.0,153.0 0 0 1 353.0,200.0" fill="none" stroke="#e8342b" stroke-opacity="0.9" stroke-width="10"/>
+<path d="M66.0,200.0 L42.0,200.0 M84.0,133.0 L63.2,121.0 M133.0,84.0 L121.0,63.2 M200.0,66.0 L200.0,42.0 M267.0,84.0 L279.0,63.2 M316.0,133.0 L336.8,121.0 M334.0,200.0 L358.0,200.0" stroke="#f3f3ee" stroke-width="5" stroke-linecap="butt"/>
+<path d="M54.8,184.7 L42.9,183.5 M57.2,169.6 L45.5,167.1 M61.1,154.9 L49.7,151.2 M66.6,140.6 L55.7,135.7 M81.9,114.2 L72.2,107.1 M91.5,102.3 L82.6,94.3 M102.3,91.5 L94.3,82.6 M114.2,81.9 L107.1,72.2 M140.6,66.6 L135.7,55.7 M154.9,61.1 L151.2,49.7 M169.6,57.2 L167.1,45.5 M184.7,54.8 L183.5,42.9 M215.3,54.8 L216.5,42.9 M230.4,57.2 L232.9,45.5 M245.1,61.1 L248.8,49.7 M259.4,66.6 L264.3,55.7 M285.8,81.9 L292.9,72.2 M297.7,91.5 L305.7,82.6 M308.5,102.3 L317.4,94.3 M318.1,114.2 L327.8,107.1 M333.4,140.6 L344.3,135.7 M338.9,154.9 L350.3,151.2 M342.8,169.6 L354.5,167.1 M345.2,184.7 L357.1,183.5" stroke="#f3f3ee" stroke-opacity="0.85" stroke-width="2.5"/>
+<text x="84.0" y="209.4" font-family="Liberation Sans Narrow" font-weight="bold" font-size="26" fill="#f3f3ee" text-anchor="middle" data-tm="texto:escala_min">-15</text>
+<text x="99.5" y="151.4" font-family="Liberation Sans Narrow" font-weight="bold" font-size="26" fill="#f3f3ee" text-anchor="middle">-10</text>
+<text x="142.0" y="108.9" font-family="Liberation Sans Narrow" font-weight="bold" font-size="26" fill="#f3f3ee" text-anchor="middle">-5</text>
+<text x="200.0" y="93.4" font-family="Liberation Sans Narrow" font-weight="bold" font-size="26" fill="#f3f3ee" text-anchor="middle">0</text>
+<text x="258.0" y="108.9" font-family="Liberation Sans Narrow" font-weight="bold" font-size="26" fill="#f3f3ee" text-anchor="middle">+5</text>
+<text x="300.5" y="151.4" font-family="Liberation Sans Narrow" font-weight="bold" font-size="26" fill="#f3f3ee" text-anchor="middle">+10</text>
+<text x="316.0" y="209.4" font-family="Liberation Sans Narrow" font-weight="bold" font-size="26" fill="#f3f3ee" text-anchor="middle" data-tm="texto:escala_max">+15</text>
+<path d="M174,160 L226,160 L226,134 Z" fill="#9aa3ad"/>
+<text x="190" y="146" font-family="Liberation Sans Narrow" font-weight="bold" font-size="20" fill="#9aa3ad" text-anchor="end">%</text>
+<text x="200" y="344" font-family="Liberation Sans Narrow" font-weight="bold" font-size="22" letter-spacing="3" fill="#9aa3ad" text-anchor="middle" data-tm="texto:etiqueta">PENDIENTE</text>
+<rect x="132.2" y="234" width="135.6" height="60" rx="8" fill="#030405" stroke="#3b4047" stroke-width="2"/>
+<rect x="136.2" y="238" width="127.6" height="25.2" rx="5" fill="#ffffff" fill-opacity="0.035"/>
+<text x="227.8" y="279.1" font-family="Liberation Mono" font-weight="bold" font-size="42" fill="#ffc96b" text-anchor="end" data-tm="texto:valor">+6</text>
+<text x="255.8" y="279.1" font-family="Liberation Sans Narrow" font-weight="bold" font-size="30" fill="#9aa3ad" text-anchor="end" data-tm="texto:unidad">%</text>
+<g data-tm="girar:valor" data-cx="200" data-cy="200" data-a0="-90" data-a1="90" data-min="-15" data-max="15">
+<path d="M194.0,230 L196.4,200 L197.5,46 L202.5,46 L203.6,200 L206.0,230 Z" fill="#ff5a1f" filter="url(#brillo)"/>
+<path d="M200,54 L200,180" stroke="#ffd2b8" stroke-width="2" stroke-opacity="0.8"/>
+</g>
+<circle cx="200" cy="200" r="22" fill="url(#cromo)"/>
+<circle cx="200" cy="200" r="18" fill="url(#tapa)"/>
+<ellipse cx="200" cy="128.6" rx="136.0" ry="85.0" fill="url(#vidrio)"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="454" viewBox="0 0 410 454">
+<defs>
+<filter id="contorno" filterUnits="userSpaceOnUse" x="0" y="0" width="410" height="454" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComponentTransfer in="b" result="linea"><feFuncA type="table" tableValues="0 0.92 0.92 0.92 0.92 0.92"/></feComponentTransfer><feOffset in="b" dx="0" dy="5" result="bajo"/><feComponentTransfer in="bajo" result="caida"><feFuncA type="table" tableValues="0 0.62 0.62 0.62"/></feComponentTransfer><feMerge><feMergeNode in="caida"/><feMergeNode in="linea"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+[]
+</defs>
+<g filter="url(#contorno)">
+<path d="M76.0,366.0 A290.0,290.0 0 0 1 366.0,76.0" fill="none" stroke="#0d2633" stroke-opacity="0.78" stroke-width="36" stroke-linecap="round"/>
+<path d="M50.5,334.9 L38.6,333.8 M55.1,304.2 L43.3,301.8 M62.6,274.0 L51.2,270.5 M86.4,216.6 L75.8,210.9 M102.4,189.9 L92.4,183.2 M121.0,164.9 L111.7,157.3 M164.9,121.0 L157.3,111.7 M189.9,102.4 L183.2,92.4 M216.6,86.4 L210.9,75.8 M274.0,62.6 L270.5,51.2 M304.2,55.1 L301.8,43.3 M334.9,50.5 L333.8,38.6" stroke="#ffffff" stroke-opacity="0.7" stroke-width="3"/>
+<path d="M49.0,366.0 L27.0,366.0 M73.1,244.7 L52.8,236.3 M141.8,141.8 L126.3,126.3 M244.7,73.1 L236.3,52.8 M366.0,49.0 L366.0,27.0" stroke="#ffffff" stroke-width="5"/>
+<path d="" fill="none" stroke="#ffffff" stroke-width="36" stroke-linecap="round" data-tm="arco:valor" data-cx="366.0" data-cy="366.0" data-r="290" data-a0="-90" data-a1="0"/>
+<g data-tm="girar:valor" data-cx="366.0" data-cy="366.0" data-a0="-90" data-a1="0"><rect x="361.5" y="49.0" width="9" height="54" rx="3" fill="#e0652c"/></g>
+<text x="384.0" y="350.0" font-family="Ubuntu Sans" font-size="160" font-weight="800" font-stretch="condensed" fill="#e0652c" text-anchor="end" data-tm="texto:valor">172</text>
+<text x="384.0" y="422.0" font-family="Ubuntu Sans" font-size="40" font-weight="700" font-stretch="condensed" fill="#c8f1f0" text-anchor="end" letter-spacing="3" data-tm="texto:unidad">RPM</text>
+<g transform="translate(58.0 388.7) scale(0.4250)" fill="none" stroke="#e0652c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M71.2,24.7 A33.0,33.0 0 1 1 28.8,24.7 M28.8,24.7 L25.3,41.3 M28.8,24.7 L11.8,25.3"/><circle cx="50" cy="50" r="4"/></g><text x="110.5" y="422.0" font-family="Ubuntu Sans" font-size="34" font-weight="700" font-stretch="condensed" fill="#c8f1f0" letter-spacing="4" data-tm="texto:etiqueta">CADENCIA</text>
+</g>
+</svg>

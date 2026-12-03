@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="480" viewBox="0 0 1060 480">
+<defs><clipPath id="tarjeta"><rect x="0" y="0" width="1060" height="480"/></clipPath></defs>
+<rect x="0" y="0" width="1060" height="480" fill="#f6f5f1"/>
+<rect x="0" y="0" width="1060" height="20" fill="#111111"/>
+<text x="32" y="82" font-family="Nimbus Sans" font-size="36" font-weight="bold" fill="#111111" data-tm="texto:etiqueta">altitud</text>
+<text x="1028" y="82" font-family="Nimbus Sans" font-size="30" fill="#111111" text-anchor="end" data-tm="estado:activo,sindatos,fin">mín<tspan dx="10" font-weight="bold" data-tm="texto:min">2,110</tspan><tspan dx="30">máx</tspan><tspan dx="10" font-weight="bold" data-tm="texto:max">2,402</tspan></text>
+<g data-tm="estado:pausa"><rect x="834" y="0" width="226" height="100" fill="#e30613"/><rect x="866" y="30" width="12" height="40" fill="#f6f5f1"/><rect x="888" y="30" width="12" height="40" fill="#f6f5f1"/><text x="918" y="63" font-family="Nimbus Sans" font-size="36" font-weight="bold" fill="#f6f5f1">pausa</text></g>
+<text x="964" y="266" font-family="Nimbus Sans" font-size="200" font-weight="bold" letter-spacing="-7" fill="#111111" text-anchor="end" data-tm="texto:valor">2,295</text>
+<text x="976" y="266" font-family="Nimbus Sans" font-size="64" font-weight="bold" fill="#111111" data-tm="texto:unidad">m</text>
+<path d="" fill="#c5cacf" data-tm="perfil:completo" data-relleno="1" data-x="0" data-y="300" data-w="1060" data-h="180"/>
+<path d="" fill="#111111" data-tm="perfil:hecho" data-relleno="1" data-x="0" data-y="300" data-w="1060" data-h="180"/>
+<g clip-path="url(#tarjeta)"><g data-tm="perfil:punto" data-x="0" data-y="300" data-w="1060" data-h="180"><rect x="-4" y="0" width="8" height="480" fill="#e30613"/><circle cx="0" cy="0" r="17" fill="#e30613"/></g></g>
+</svg>

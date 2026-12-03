@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="640" viewBox="0 0 600 640">
+<defs><filter id="sombra" filterUnits="userSpaceOnUse" x="0" y="530" width="600" height="110" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="1" result="d"/><feOffset in="d" dx="2" dy="3" result="o"/><feFlood flood-color="#0a0d04" flood-opacity="0.62"/><feComposite in2="o" operator="in" result="s"/><feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<path d="" fill="none" stroke="#0a0d04" stroke-linejoin="round" stroke-linecap="round" transform="translate(2 3)" stroke-opacity="0.4" stroke-width="5.5" data-tm="ruta:completa" data-x="34" data-y="34" data-w="532" data-h="502"/>
+<path d="" fill="none" stroke="#0a0d04" stroke-linejoin="round" stroke-linecap="round" transform="translate(2 3)" stroke-opacity="0.55" stroke-width="8" data-tm="ruta:hecha" data-x="34" data-y="34" data-w="532" data-h="502"/>
+<path d="" fill="none" stroke="#c9cec2" stroke-opacity="0.75" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" data-tm="ruta:completa" data-x="34" data-y="34" data-w="532" data-h="502"/>
+<path d="" fill="none" stroke="#d4ff3a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" data-tm="ruta:hecha" data-x="34" data-y="34" data-w="532" data-h="502"/>
+<g data-tm="ruta:punto" data-x="34" data-y="34" data-w="532" data-h="502"><circle cx="0" cy="0" r="11" fill="#ffffff" stroke="#0a0d04" stroke-opacity="0.55" stroke-width="2.5"/></g>
+<g filter="url(#sombra)">
+<g data-tm="estado:activo,sindatos,fin"><text x="432" y="606" font-family="Ubuntu Sans Mono" font-size="28" font-weight="500" fill="#e2e6dc" letter-spacing="3" text-anchor="end">RUTA</text></g><g data-tm="estado:pausa"><text x="432" y="606" font-family="Ubuntu Sans Mono" font-size="28" font-weight="500" fill="#d4ff3a" letter-spacing="3" text-anchor="end">PAUSA</text></g>
+<text x="566" y="606" font-family="Ubuntu Sans Mono" font-size="40" font-weight="600" fill="#d4ff3a" text-anchor="end" data-tm="texto:valor">42%</text>
+</g>
+</svg>

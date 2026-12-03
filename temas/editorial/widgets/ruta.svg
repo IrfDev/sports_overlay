@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="620" viewBox="0 0 620 620">
+<defs>
+<filter id="sombra" filterUnits="userSpaceOnUse" x="0" y="0" width="620" height="620" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="1.6" result="b1"/>
+  <feOffset in="b1" dy="1.5" result="o1"/>
+  <feFlood flood-color="#0d0b08" flood-opacity="0.75"/><feComposite in2="o1" operator="in" result="s1"/>
+  <feGaussianBlur in="SourceAlpha" stdDeviation="9" result="b2"/>
+  <feOffset in="b2" dy="4" result="o2"/>
+  <feFlood flood-color="#0d0b08" flood-opacity="0.6"/><feComposite in2="o2" operator="in" result="s2"/>
+  <feGaussianBlur in="SourceAlpha" stdDeviation="22" result="b3"/>
+  <feFlood flood-color="#0d0b08" flood-opacity="0.42"/><feComposite in2="b3" operator="in" result="s3"/>
+  <feMerge><feMergeNode in="s3"/><feMergeNode in="s2"/><feMergeNode in="s1"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+
+</defs>
+
+<g filter="url(#sombra)">
+<text x="44" y="92" font-family="Noto Serif" font-size="42" font-variant="small-caps" letter-spacing="5" fill="#f1e9da" data-tm="texto:etiqueta">ruta</text>
+<rect x="44" y="115" width="532" height="2" fill="#fbf7f0" fill-opacity="0.8"/>
+<rect x="44" y="113" width="56" height="6" fill="#e6c88e"/>
+<text x="576" y="92" font-family="Noto Serif Display" font-size="40" fill="#fbf7f0" text-anchor="end" data-tm="texto:valor">42%</text>
+<path d="M64,172 V142 H94 M526,142 H556 V172 M556,558 V588 H526 M94,588 H64 V558" fill="none" stroke="#fbf7f0" stroke-opacity="0.85" stroke-width="3"/>
+<text x="310" y="152" font-family="Noto Serif" font-size="32" font-variant="small-caps" letter-spacing="3" fill="#f1e9da" text-anchor="middle">n</text>
+<path d="" fill="none" stroke="#fbf7f0" stroke-opacity="0.5" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" data-tm="ruta:completa" data-x="96" data-y="166" data-w="428" data-h="396"/>
+<path d="" fill="none" stroke="#fbf7f0" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" data-tm="ruta:hecha" data-x="96" data-y="166" data-w="428" data-h="396"/>
+<g data-tm="ruta:punto" data-x="96" data-y="166" data-w="428" data-h="396"><circle cx="0" cy="0" r="20" fill="none" stroke="#fbf7f0" stroke-width="2"/><circle cx="0" cy="0" r="9" fill="#e6c88e"/></g>
+</g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="660" viewBox="0 0 620 660">
+<defs>
+<linearGradient id="bz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a5244"/><stop offset="1" stop-color="#121510"/></linearGradient>
+<linearGradient id="lcd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cad6b7"/><stop offset="1" stop-color="#a7b594"/></linearGradient>
+<linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bcc9a7"/><stop offset="1" stop-color="#9dac8a"/></linearGradient>
+<linearGradient id="brillo" x1="0" y1="0" x2="0.6" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.20"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<filter id="sombra" x="-8%" y="-8%" width="116%" height="122%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="4" result="b"/><feComponentTransfer in="b" result="s"><feFuncA type="linear" slope="0.6"/></feComponentTransfer><feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="panel"><rect x="26" y="70" width="568" height="564" rx="22"/></clipPath>
+<clipPath id="segs"><rect x="40.0" y="154" width="18.9" height="24"/><rect x="63.9" y="154" width="18.9" height="24"/><rect x="87.8" y="154" width="18.9" height="24"/><rect x="111.6" y="154" width="18.9" height="24"/><rect x="135.5" y="154" width="18.9" height="24"/><rect x="159.4" y="154" width="18.9" height="24"/><rect x="183.2" y="154" width="18.9" height="24"/><rect x="207.1" y="154" width="18.9" height="24"/><rect x="231.0" y="154" width="18.9" height="24"/><rect x="254.9" y="154" width="18.9" height="24"/><rect x="278.8" y="154" width="18.9" height="24"/><rect x="302.6" y="154" width="18.9" height="24"/><rect x="326.5" y="154" width="18.9" height="24"/><rect x="350.4" y="154" width="18.9" height="24"/><rect x="374.2" y="154" width="18.9" height="24"/><rect x="398.1" y="154" width="18.9" height="24"/></clipPath>
+</defs>
+<g filter="url(#sombra)"><rect x="14" y="58" width="592" height="588" rx="36" fill="url(#bz)"/><circle cx="520" cy="100" r="86" fill="url(#bz)"/></g>
+<rect x="15.5" y="59.5" width="589" height="585" rx="35" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="2"/>
+<rect x="26" y="70" width="568" height="564" rx="22" fill="url(#lcd)"/>
+<rect x="26" y="70" width="568" height="10" fill="#1a2016" fill-opacity="0.10" clip-path="url(#panel)"/>
+<circle cx="520" cy="100" r="86" fill="url(#bz)"/>
+<circle cx="520" cy="100" r="72" fill="url(#win)" />
+<circle cx="520" cy="100" r="70" fill="none" stroke="#1a2016" stroke-opacity="0.22" stroke-width="4"/>
+<rect x="40" y="84" width="382" height="50" rx="6" fill="#1a2016" />
+<text x="56" y="120" font-family="'Px IBM VGA8'" font-size="32" letter-spacing="3" fill="#cad6b7" data-tm="texto:etiqueta">RUTA</text>
+<text x="408" y="120" font-family="'Px IBM VGA8'" font-size="32" letter-spacing="1" fill="#cad6b7" text-anchor="end" data-tm="texto:valor">42%</text>
+<g clip-path="url(#segs)"><rect x="40" y="154" width="382" height="24" fill="#1a2016" fill-opacity="0.13"/><rect x="40" y="154" width="382" height="24" fill="#1a2016" data-tm="barra:valor" data-largo="382"/></g>
+<text x="520" y="120" font-family="'Px IBM VGA8'" font-size="48" fill="#1a2016" text-anchor="middle">N</text>
+<path d="M517.5,50.0h5.0v5.0h-5.0z M512.5,55.0h15.0v5.0h-15.0z M507.5,60.0h25.0v5.0h-25.0z M502.5,65.0h35.0v5.0h-35.0z" fill="#1a2016" />
+<path d="M520,132 v16 M486,100 h-18 M554,100 h18" stroke="#1a2016" stroke-width="5"/>
+<path d="M50.0,212.0h0.1 M50.0,261.5h0.1 M50.0,311.0h0.1 M50.0,360.5h0.1 M50.0,410.0h0.1 M50.0,459.5h0.1 M50.0,509.0h0.1 M50.0,558.5h0.1 M50.0,608.0h0.1 M115.8,212.0h0.1 M115.8,261.5h0.1 M115.8,311.0h0.1 M115.8,360.5h0.1 M115.8,410.0h0.1 M115.8,459.5h0.1 M115.8,509.0h0.1 M115.8,558.5h0.1 M115.8,608.0h0.1 M181.5,212.0h0.1 M181.5,261.5h0.1 M181.5,311.0h0.1 M181.5,360.5h0.1 M181.5,410.0h0.1 M181.5,459.5h0.1 M181.5,509.0h0.1 M181.5,558.5h0.1 M181.5,608.0h0.1 M247.2,212.0h0.1 M247.2,261.5h0.1 M247.2,311.0h0.1 M247.2,360.5h0.1 M247.2,410.0h0.1 M247.2,459.5h0.1 M247.2,509.0h0.1 M247.2,558.5h0.1 M247.2,608.0h0.1 M313.0,212.0h0.1 M313.0,261.5h0.1 M313.0,311.0h0.1 M313.0,360.5h0.1 M313.0,410.0h0.1 M313.0,459.5h0.1 M313.0,509.0h0.1 M313.0,558.5h0.1 M313.0,608.0h0.1 M378.8,212.0h0.1 M378.8,261.5h0.1 M378.8,311.0h0.1 M378.8,360.5h0.1 M378.8,410.0h0.1 M378.8,459.5h0.1 M378.8,509.0h0.1 M378.8,558.5h0.1 M378.8,608.0h0.1 M444.5,212.0h0.1 M444.5,261.5h0.1 M444.5,311.0h0.1 M444.5,360.5h0.1 M444.5,410.0h0.1 M444.5,459.5h0.1 M444.5,509.0h0.1 M444.5,558.5h0.1 M444.5,608.0h0.1 M510.2,212.0h0.1 M510.2,261.5h0.1 M510.2,311.0h0.1 M510.2,360.5h0.1 M510.2,410.0h0.1 M510.2,459.5h0.1 M510.2,509.0h0.1 M510.2,558.5h0.1 M510.2,608.0h0.1 M576.0,212.0h0.1 M576.0,261.5h0.1 M576.0,311.0h0.1 M576.0,360.5h0.1 M576.0,410.0h0.1 M576.0,459.5h0.1 M576.0,509.0h0.1 M576.0,558.5h0.1 M576.0,608.0h0.1" stroke="#1a2016" stroke-opacity="0.25" stroke-width="5" stroke-linecap="round"/>
+<path d="" fill="none" stroke="#1a2016" stroke-opacity="0.55" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 12" data-tm="ruta:completa" data-x="64" data-y="226" data-w="498" data-h="368"/>
+<path d="" fill="none" stroke="#1a2016" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter" data-tm="ruta:hecha" data-x="64" data-y="226" data-w="498" data-h="368"/>
+<g data-tm="ruta:punto" data-x="64" data-y="226" data-w="498" data-h="368"><rect x="-20" y="-20" width="40" height="40" fill="#cad6b7" stroke="#1a2016" stroke-width="7"/><rect x="-7" y="-7" width="14" height="14" fill="#1a2016"/></g>
+<rect x="26" y="70" width="568" height="564" rx="22" fill="url(#brillo)"/>
+</svg>

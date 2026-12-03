@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="340" viewBox="0 0 740 340">
+<rect x="0" y="0" width="740" height="340" fill="#f6f5f1"/>
+<rect x="0" y="0" width="740" height="340" fill="#e30613" data-tm="barra:valor" data-largo="740"/>
+<rect x="0" y="0" width="740" height="20" fill="#111111"/>
+<rect x="182" y="314" width="6" height="26" fill="#111111"/>
+<rect x="367" y="314" width="6" height="26" fill="#111111"/>
+<rect x="552" y="314" width="6" height="26" fill="#111111"/>
+<text x="32" y="82" font-family="Nimbus Sans" font-size="36" font-weight="bold" fill="#111111" data-tm="texto:etiqueta">potencia</text>
+<text x="708" y="82" font-family="Nimbus Sans" font-size="30" fill="#111111" text-anchor="end">tope<tspan dx="10" font-weight="bold" data-tm="texto:escala_max">300</tspan><tspan dx="8" font-weight="bold">W</tspan></text>
+<text x="622" y="292" font-family="Nimbus Sans" font-size="250" font-weight="bold" letter-spacing="-9" fill="#111111" text-anchor="end" data-tm="texto:valor">245</text>
+<text x="636" y="292" font-family="Nimbus Sans" font-size="84" font-weight="bold" fill="#111111" data-tm="texto:unidad">W</text>
+</svg>

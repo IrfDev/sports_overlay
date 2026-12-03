@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+  <defs><filter id="sombra" x="-10%" y="-10%" width="120%" height="130%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="3" result="o"/><feComponentTransfer in="o" result="s"><feFuncA type="linear" slope="0.6"/></feComponentTransfer><feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <g filter="url(#sombra)" font-family="Montserrat" fill="#ffffff">
+    <text x="20" y="58" font-size="30" font-weight="500" letter-spacing="9" opacity="0.85" data-tm="texto:etiqueta">ALTITUD</text>
+    <rect x="20" y="78" width="110" height="3" opacity="0.75"/>
+    <text x="600" y="190" font-size="130" font-weight="200" text-anchor="end" data-tm="texto:valor">2,295</text>
+    <text x="614" y="190" font-size="40" font-weight="400" letter-spacing="3" opacity="0.85" data-tm="texto:unidad">m</text>
+    <path id="perfil-relleno" d="" fill="#ffffff" opacity="0.10" data-tm="perfil:completo" data-relleno="1" data-x="20" data-y="230" data-w="960" data-h="170"/>
+    <path id="perfil" d="" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.35" data-tm="perfil:completo" data-x="20" data-y="230" data-w="960" data-h="170"/>
+    <path id="perfil-hecho" d="" fill="#ffffff" opacity="0.28" data-tm="perfil:hecho" data-relleno="1" data-x="20" data-y="230" data-w="960" data-h="170"/>
+    <circle id="punto" cx="0" cy="0" r="12" fill="#ffffff" data-tm="perfil:punto" data-x="20" data-y="230" data-w="960" data-h="170"/>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="648" height="280" viewBox="0 0 648 280">
+<defs>
+
+</defs>
+<path d="M24,48 H632 v8 h8 v8 h8 V264 h-8 v8 h-8 v8 H24 v-8 h-8 v-8 h-8 V64 h8 v-8 h8 v-8 Z M16,40 H624 v8 h8 v8 h8 V256 h-8 v8 h-8 v8 H16 v-8 h-8 v-8 h-8 V56 h8 v-8 h8 v-8 Z" fill="#000000" fill-opacity="0.55" fill-rule="evenodd" />
+<path d="M16,40 H624 v8 h8 v8 h8 V256 h-8 v8 h-8 v8 H16 v-8 h-8 v-8 h-8 V56 h8 v-8 h8 v-8 Z M16,48 H624 v8 h8 V256 h-8 v8 H16 v-8 h-8 V56 h8 v-8 Z" fill="#000000" fill-rule="evenodd" />
+<path d="M16,48 H624 v8 h8 V256 h-8 v8 H16 v-8 h-8 V56 h8 v-8 Z M24,56 H616 v8 h8 V248 h-8 v8 H24 v-8 h-8 V64 h8 v-8 Z" fill="#ffffff" fill-rule="evenodd" />
+<path d="M24,56 H616 v8 h8 V248 h-8 v8 H24 v-8 h-8 V64 h8 v-8 Z" fill="#170f3c" fill-opacity="0.8"  />
+<path d="M40,8 H552 v8 h8 V80 h-8 v8 H40 v-8 h-8 V16 h8 v-8 Z M32,0 H544 v8 h8 V72 h-8 v8 H32 v-8 h-8 V8 h8 v-8 Z" fill="#000000" fill-opacity="0.55" fill-rule="evenodd" />
+<path d="M32,0 H544 v8 h8 V72 h-8 v8 H32 v-8 h-8 V8 h8 v-8 Z M32,8 H544 V72 H32 V8 Z" fill="#000000" fill-rule="evenodd" />
+<path d="M32,8 H544 V72 H32 V8 Z" fill="#ff9a2e" fill-opacity="1.0"  />
+<rect x="32" y="8" width="512" height="8" fill="#ffffff" fill-opacity="0.45"/>
+<rect x="32" y="64" width="512" height="8" fill="#000000" fill-opacity="0.22"/>
+<path d="M58,22h5v5h-5zM53,27h5v5h-5zM63,27h5v5h-5zM53,32h5v5h-5zM63,32h5v5h-5zM53,37h5v5h-5zM63,37h5v5h-5zM53,42h15v5h-15zM48,47h25v5h-25zM53,52h15v5h-15z" fill="#12082a" />
+<text x="88" y="57" font-family="'Px TandyNew TV'" font-size="40" data-tm="texto:etiqueta" fill="#12082a">TEMPERATURA</text>
+<path d="M56,112h24v8h-24zM48,120h8v8h-8zM80,120h8v8h-8zM48,128h8v8h-8zM80,128h8v8h-8zM48,136h8v8h-8zM80,136h8v8h-8zM48,144h8v8h-8zM80,144h8v8h-8zM48,152h8v8h-8zM80,152h8v8h-8zM48,160h8v8h-8zM80,160h8v8h-8zM48,168h8v8h-8zM80,168h8v8h-8zM48,176h8v8h-8zM80,176h8v8h-8zM48,184h8v8h-8zM80,184h8v8h-8zM48,192h8v8h-8zM80,192h8v8h-8zM40,200h8v8h-8zM88,200h8v8h-8zM40,208h8v8h-8zM88,208h8v8h-8zM40,216h8v8h-8zM88,216h8v8h-8zM48,224h40v8h-40z" fill="#ffffff" />
+<path d="M56,120h24v8h-24zM56,128h24v8h-24zM56,136h24v8h-24zM56,144h24v8h-24zM56,152h24v8h-24zM56,160h24v8h-24zM56,168h24v8h-24zM56,176h24v8h-24zM56,184h24v8h-24z" fill="#2e2766" />
+<path d="M56,192h24v8h-24zM48,200h40v8h-40zM48,208h8v8h-8zM64,208h24v8h-24zM48,216h40v8h-40z" fill="#ff4458" />
+<path d="M56,208h8v8h-8z" fill="#ffffff" />
+<rect x="56" y="120" width="24" height="80" fill="#ff4458" data-tm="barra:valor" data-eje="y" data-min="0" data-max="40"/>
+<rect x="56" y="120" width="8" height="80" fill="#ffffff" fill-opacity="0.35"/>
+<path d="M96,120h16v4h-16zM96,136h8v4h-8zM96,152h16v4h-16zM96,168h8v4h-8zM96,184h16v4h-16z" fill="#ffffff" fill-opacity="0.7"/>
+<text x="528" y="232" font-family="'Px TandyNew TV'" font-size="128" text-anchor="end" data-tm="texto:valor" fill="#000000">23</text>
+<text x="512" y="216" font-family="'Px TandyNew TV'" font-size="128" text-anchor="end" data-tm="texto:valor" fill="#ffffff">23</text>
+<text x="525" y="221" font-family="'Px TandyNew TV'" font-size="40" data-tm="texto:unidad" fill="#000000">°C</text>
+<text x="520" y="216" font-family="'Px TandyNew TV'" font-size="40" data-tm="texto:unidad" fill="#ff9a2e">°C</text>
+</svg>

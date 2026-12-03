@@ -1,0 +1,82 @@
+{
+  "nombre": "Neón",
+  "descripcion": "Synthwave nocturno: neón magenta y cian con brillo, anillos de medidor, horizonte con sol rayado y cifras Future Earth sobre vidrio oscuro.",
+  "autor": "frai",
+  "version": 1,
+  "lienzo": {
+    "ancho": 3840,
+    "alto": 2160
+  },
+  "colores_zonas": [
+    "#9d92c9",
+    "#3aa8ff",
+    "#22f0c8",
+    "#ffe14d",
+    "#ff8f3a",
+    "#ff2b6e"
+  ],
+  "etiquetas": {
+    "fc": "PULSO"
+  },
+  "unidades": {
+    "velocidad": "KM/H",
+    "ritmo": "MIN/KM",
+    "fc": "LPM",
+    "cadencia": "RPM",
+    "potencia": "W",
+    "altitud": "M",
+    "distancia": "KM",
+    "temperatura": "C"
+  },
+  "disposicion": {
+    "tiempo": {
+      "x": 0.026,
+      "y": 0.0324
+    },
+    "temperatura": {
+      "x": 0.7344,
+      "y": 0.0324
+    },
+    "hora": {
+      "x": 0.849,
+      "y": 0.0324
+    },
+    "ruta": {
+      "x": 0.8073,
+      "y": 0.1389
+    },
+    "velocidad": {
+      "x": 0.026,
+      "y": 0.7083
+    },
+    "ritmo": {
+      "x": 0.026,
+      "y": 0.7083
+    },
+    "fc": {
+      "x": 0.1719,
+      "y": 0.7083
+    },
+    "cadencia": {
+      "x": 0.3177,
+      "y": 0.6435
+    },
+    "potencia": {
+      "x": 0.4427,
+      "y": 0.6713
+    },
+    "distancia": {
+      "x": 0.3177,
+      "y": 0.8333
+    },
+    "pendiente": {
+      "x": 0.5052,
+      "y": 0.8194
+    },
+    "altitud": {
+      "x": 0.7135,
+      "y": 0.7639
+    }
+  },
+  "en_pausa": "ocultar"
+}

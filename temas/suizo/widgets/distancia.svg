@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340">
+<rect x="0" y="0" width="800" height="340" fill="#111111"/>
+<text x="32" y="82" font-family="Nimbus Sans" font-size="36" font-weight="bold" fill="#f6f5f1" data-tm="texto:etiqueta">distancia</text>
+<text x="768" y="82" font-family="Nimbus Sans" font-size="30" fill="#c5cacf" text-anchor="end" data-tm="estado:activo,sindatos,fin">de<tspan dx="10" font-weight="bold" data-tm="texto:total">37.13</tspan><tspan dx="8" font-weight="bold">km</tspan></text>
+<g data-tm="estado:pausa"><rect x="574" y="0" width="226" height="100" fill="#e30613"/><rect x="606" y="30" width="12" height="40" fill="#f6f5f1"/><rect x="628" y="30" width="12" height="40" fill="#f6f5f1"/><text x="658" y="63" font-family="Nimbus Sans" font-size="36" font-weight="bold" fill="#f6f5f1">pausa</text></g>
+<text x="488" y="266" font-family="Nimbus Sans" font-size="230" font-weight="bold" letter-spacing="-8" fill="#f6f5f1" text-anchor="end" data-tm="texto:entero">12</text>
+<text x="492" y="266" font-family="Nimbus Sans" font-size="130" font-weight="bold" letter-spacing="-2" fill="#c5cacf" data-tm="texto:decimal">.34</text>
+<text x="678" y="266" font-family="Nimbus Sans" font-size="40" font-weight="bold" fill="#f6f5f1" data-tm="texto:unidad">km</text>
+<rect x="0" y="310" width="800" height="30" fill="#40464c"/>
+<rect x="0" y="310" width="800" height="30" fill="#e30613" data-tm="barra:valor" data-largo="800"/>
+</svg>

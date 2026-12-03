@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="776" height="258" viewBox="0 0 776 258">
+<defs>
+
+</defs>
+<path d="M24,48 H760 v8 h8 v8 h8 V242 h-8 v8 h-8 v8 H24 v-8 h-8 v-8 h-8 V64 h8 v-8 h8 v-8 Z M16,40 H752 v8 h8 v8 h8 V234 h-8 v8 h-8 v8 H16 v-8 h-8 v-8 h-8 V56 h8 v-8 h8 v-8 Z" fill="#000000" fill-opacity="0.55" fill-rule="evenodd" />
+<path d="M16,40 H752 v8 h8 v8 h8 V234 h-8 v8 h-8 v8 H16 v-8 h-8 v-8 h-8 V56 h8 v-8 h8 v-8 Z M16,48 H752 v8 h8 V234 h-8 v8 H16 v-8 h-8 V56 h8 v-8 Z" fill="#000000" fill-rule="evenodd" />
+<path d="M16,48 H752 v8 h8 V234 h-8 v8 H16 v-8 h-8 V56 h8 v-8 Z M24,56 H744 v8 h8 V226 h-8 v8 H24 v-8 h-8 V64 h8 v-8 Z" fill="#ffffff" fill-rule="evenodd" />
+<path d="M24,56 H744 v8 h8 V226 h-8 v8 H24 v-8 h-8 V64 h8 v-8 Z" fill="#170f3c" fill-opacity="0.8"  />
+<g data-tm="estado:activo,sindatos,fin">
+<path d="M40,8 H280 v8 h8 V80 h-8 v8 H40 v-8 h-8 V16 h8 v-8 Z M32,0 H272 v8 h8 V72 h-8 v8 H32 v-8 h-8 V8 h8 v-8 Z" fill="#000000" fill-opacity="0.55" fill-rule="evenodd" />
+<path d="M32,0 H272 v8 h8 V72 h-8 v8 H32 v-8 h-8 V8 h8 v-8 Z M32,8 H272 V72 H32 V8 Z" fill="#000000" fill-rule="evenodd" />
+<path d="M32,8 H272 V72 H32 V8 Z" fill="#b57bff" fill-opacity="1.0"  />
+<rect x="32" y="8" width="240" height="8" fill="#ffffff" fill-opacity="0.45"/>
+<rect x="32" y="64" width="240" height="8" fill="#000000" fill-opacity="0.22"/>
+<path d="M58,22h15v5h-15zM53,27h5v5h-5zM63,27h5v5h-5zM73,27h5v5h-5zM48,32h5v5h-5zM63,32h5v5h-5zM78,32h5v5h-5zM48,37h5v5h-5zM63,37h10v5h-10zM78,37h5v5h-5zM48,42h5v5h-5zM78,42h5v5h-5zM53,47h5v5h-5zM73,47h5v5h-5zM58,52h15v5h-15z" fill="#12082a" />
+<text x="98" y="57" font-family="'Px TandyNew TV'" font-size="40" data-tm="texto:etiqueta" fill="#12082a">HORA</text>
+</g>
+<g data-tm="estado:pausa">
+<path d="M40,8 H312 v8 h8 V80 h-8 v8 H40 v-8 h-8 V16 h8 v-8 Z M32,0 H304 v8 h8 V72 h-8 v8 H32 v-8 h-8 V8 h8 v-8 Z" fill="#000000" fill-opacity="0.55" fill-rule="evenodd" />
+<path d="M32,0 H304 v8 h8 V72 h-8 v8 H32 v-8 h-8 V8 h8 v-8 Z M32,8 H304 V72 H32 V8 Z" fill="#000000" fill-rule="evenodd" />
+<path d="M32,8 H304 V72 H32 V8 Z" fill="#ffd23c" fill-opacity="1.0"  />
+<rect x="32" y="8" width="272" height="8" fill="#ffffff" fill-opacity="0.45"/>
+<rect x="32" y="64" width="272" height="8" fill="#000000" fill-opacity="0.22"/>
+<path d="M48,22h10v5h-10zM63,22h10v5h-10zM48,27h10v5h-10zM63,27h10v5h-10zM48,32h10v5h-10zM63,32h10v5h-10zM48,37h10v5h-10zM63,37h10v5h-10zM48,42h10v5h-10zM63,42h10v5h-10zM48,47h10v5h-10zM63,47h10v5h-10zM48,52h10v5h-10zM63,52h10v5h-10z" fill="#12082a" />
+<text x="88" y="57" font-family="'Px TandyNew TV'" font-size="40" fill="#12082a">PAUSA</text>
+</g>
+<g data-tm="opacidad:valor" data-min="68400" data-max="66600"><g data-tm="opacidad:valor" data-min="23400" data-max="25200"><path d="M90,98h10v10h-10zM50,108h10v10h-10zM130,108h10v10h-10zM40,148h10v10h-10zM140,148h10v10h-10zM120,158h10v10h-10zM110,168h20v10h-20zM100,178h20v10h-20zM50,188h10v10h-10zM130,188h10v10h-10zM90,198h10v10h-10z" fill="#ff9a2e" />
+<path d="M70,118h50v10h-50zM60,128h20v10h-20zM90,128h40v10h-40zM60,138h10v10h-10zM80,138h50v10h-50zM60,148h10v10h-10zM80,148h50v10h-50zM60,158h60v10h-60zM60,168h50v10h-50zM70,178h30v10h-30z" fill="#ffd23c" />
+<path d="M80,128h10v10h-10zM70,138h10v10h-10zM70,148h10v10h-10z" fill="#ffffff" /></g></g>
+<g data-tm="opacidad:valor" data-min="66600" data-max="68400"><path d="M70,108h20v10h-20zM60,118h20v10h-20zM50,128h30v10h-30zM50,138h10v10h-10zM70,138h10v10h-10zM50,148h10v10h-10zM70,148h10v10h-10zM50,158h40v10h-40zM50,168h50v10h-50zM60,178h70v10h-70zM70,188h50v10h-50z" fill="#fff1b8" />
+<path d="M60,138h10v10h-10zM60,148h10v10h-10z" fill="#ffffff" /></g>
+<g data-tm="opacidad:valor" data-min="25200" data-max="23400"><path d="M70,108h20v10h-20zM60,118h20v10h-20zM50,128h30v10h-30zM50,138h10v10h-10zM70,138h10v10h-10zM50,148h10v10h-10zM70,148h10v10h-10zM50,158h40v10h-40zM50,168h50v10h-50zM60,178h70v10h-70zM70,188h50v10h-50z" fill="#fff1b8" />
+<path d="M60,138h10v10h-10zM60,148h10v10h-10z" fill="#ffffff" /></g>
+<text x="756" y="216" font-family="'Px TandyNew TV'" font-size="112" text-anchor="end" data-tm="texto:valor" fill="#000000">18:42</text>
+<text x="742" y="202" font-family="'Px TandyNew TV'" font-size="112" text-anchor="end" data-tm="texto:valor" fill="#ffffff">18:42</text>
+</svg>

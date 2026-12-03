@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="808" height="258" viewBox="0 0 808 258">
+<defs>
+<filter id="contorno" filterUnits="userSpaceOnUse" x="0" y="0" width="808" height="258" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComponentTransfer in="b" result="linea"><feFuncA type="table" tableValues="0 0.92 0.92 0.92 0.92 0.92"/></feComponentTransfer><feOffset in="b" dx="0" dy="5" result="bajo"/><feComponentTransfer in="bajo" result="caida"><feFuncA type="table" tableValues="0 0.62 0.62 0.62"/></feComponentTransfer><feMerge><feMergeNode in="caida"/><feMergeNode in="linea"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+[]
+</defs>
+<g filter="url(#contorno)">
+<g data-tm="estado:activo,sindatos"><text x="20.0" y="56.0" font-family="Ubuntu Sans" font-size="34" font-weight="700" font-stretch="condensed" fill="#c8f1f0" letter-spacing="4" data-tm="texto:etiqueta">TIEMPO</text></g><g data-tm="estado:pausa"><rect x="20.0" y="19.9" width="158.1" height="48" rx="24.0" fill="#e0652c"/><path d="M38.0,33.9 h7 v20 h-7 z M51.0,33.9 h7 v20 h-7 z" fill="#03111a"/><text x="70.0" y="54.6" font-family="Ubuntu Sans" font-size="30" font-weight="800" font-stretch="condensed" fill="#03111a" letter-spacing="3">PAUSA</text></g><g data-tm="estado:fin"><rect x="20.0" y="19.9" width="118.6" height="48" rx="24.0" fill="#c8f1f0"/><text x="38.0" y="54.6" font-family="Ubuntu Sans" font-size="30" font-weight="800" font-stretch="condensed" fill="#03111a" letter-spacing="3">FINAL</text></g>
+<g data-tm="estado:activo,sindatos"><text x="787.6" y="56.0" font-family="Ubuntu Sans" font-size="34" font-stretch="condensed" text-anchor="end"><tspan font-weight="700" fill="#c8f1f0" letter-spacing="2">TOTAL</tspan><tspan dx="10" font-weight="800" fill="#ffffff" data-tm="texto:total">57:58</tspan></text></g>
+<g transform="translate(20.0 89.0) scale(1.2800)" fill="none" stroke="#e0652c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><circle cx="50" cy="58" r="35"/><path d="M50,23 V11 M38,8 H62 M77,33 L84,26 M50,58 L50,37"/><circle cx="50" cy="58" r="3"/></g>
+<text x="182.0" y="224.0" font-family="Ubuntu Sans" font-size="200" font-weight="800" font-stretch="condensed" fill="#ffffff" data-tm="texto:valor; estado:activo,sindatos,fin">1:23:45</text>
+<text x="182.0" y="224.0" font-family="Ubuntu Sans" font-size="200" font-weight="800" font-stretch="condensed" fill="#e0652c" data-tm="texto:valor; estado:pausa">1:23:45</text>
+</g>
+</svg>

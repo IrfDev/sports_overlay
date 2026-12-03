@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="656" viewBox="0 0 640 656">
+<defs>
+<filter id="contorno" filterUnits="userSpaceOnUse" x="0" y="0" width="640" height="656" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComponentTransfer in="b" result="linea"><feFuncA type="table" tableValues="0 0.92 0.92 0.92 0.92 0.92"/></feComponentTransfer><feOffset in="b" dx="0" dy="5" result="bajo"/><feComponentTransfer in="bajo" result="caida"><feFuncA type="table" tableValues="0 0.62 0.62 0.62"/></feComponentTransfer><feMerge><feMergeNode in="caida"/><feMergeNode in="linea"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+[]
+</defs>
+<g filter="url(#contorno)">
+<g data-tm="estado:activo,sindatos,fin"><g transform="translate(20.0 22.7) scale(0.4250)" fill="none" stroke="#e0652c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M50,94 C36,76 18,58 18,38 A32,32 0 0 1 82,38 C82,58 64,76 50,94 Z"/><circle cx="50" cy="38" r="11"/></g><text x="72.5" y="56.0" font-family="Ubuntu Sans" font-size="34" font-weight="700" font-stretch="condensed" fill="#c8f1f0" letter-spacing="4" data-tm="texto:etiqueta">RUTA</text></g><g data-tm="estado:pausa"><rect x="20.0" y="19.9" width="158.1" height="48" rx="24.0" fill="#e0652c"/><path d="M38.0,33.9 h7 v20 h-7 z M51.0,33.9 h7 v20 h-7 z" fill="#03111a"/><text x="70.0" y="54.6" font-family="Ubuntu Sans" font-size="30" font-weight="800" font-stretch="condensed" fill="#03111a" letter-spacing="3">PAUSA</text></g>
+<text x="620.0" y="56.0" font-family="Ubuntu Sans" font-size="44" font-weight="800" font-stretch="condensed" fill="#ffffff" text-anchor="end" data-tm="texto:valor">42%</text>
+<path d="" fill="none" stroke="#8d9ca4" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" data-tm="ruta:completa" data-x="68" data-y="124" data-w="504" data-h="484"/>
+<path d="" fill="none" stroke="#ffffff" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" data-tm="ruta:hecha" data-x="68" data-y="124" data-w="504" data-h="484"/>
+<g data-tm="ruta:punto" data-x="68" data-y="124" data-w="504" data-h="484"><circle cx="0" cy="0" r="21" fill="#03111a" stroke="#e0652c" stroke-width="8"/><circle cx="0" cy="0" r="7" fill="#ffffff"/></g>
+</g>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" >
+<defs>
+<linearGradient id="cromo" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#fbfcfd"/><stop offset="0.3" stop-color="#8c9298"/><stop offset="0.5" stop-color="#eef0f2"/>
+  <stop offset="0.75" stop-color="#4f545a"/><stop offset="1" stop-color="#c3c7cb"/></linearGradient>
+<linearGradient id="cromo2" x1="1" y1="1" x2="0" y2="0">
+  <stop offset="0" stop-color="#e9ecee"/><stop offset="0.5" stop-color="#5a5f65"/><stop offset="1" stop-color="#2a2d31"/></linearGradient>
+<radialGradient id="cara" cx="0.5" cy="0.42" r="0.6">
+  <stop offset="0" stop-color="#2a2f36"/><stop offset="0.7" stop-color="#121418"/><stop offset="1" stop-color="#07080a"/></radialGradient>
+<radialGradient id="tapa" cx="0.4" cy="0.35" r="0.7">
+  <stop offset="0" stop-color="#5b6067"/><stop offset="0.6" stop-color="#1b1d21"/><stop offset="1" stop-color="#050607"/></radialGradient>
+<linearGradient id="vidrio" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#ffffff" stop-opacity="0.13"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.02"/><stop offset="0.46" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<linearGradient id="rueda" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#000" stop-opacity="0.75"/><stop offset="0.22" stop-color="#000" stop-opacity="0"/>
+  <stop offset="0.78" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.75"/></linearGradient>
+<filter id="sombra" x="-10%" y="-10%" width="120%" height="125%"><feGaussianBlur in="SourceAlpha" stdDeviation="6"/><feOffset dy="5" result="b"/><feComponentTransfer in="b" result="s"><feFuncA type="linear" slope="0.65"/></feComponentTransfer><feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="brillo" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur in="SourceGraphic" stdDeviation="4" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<circle cx="200.0" cy="200.0" r="184" fill="url(#cromo)" filter="url(#sombra)"/>
+<circle cx="200.0" cy="200.0" r="177.7" fill="none" stroke="url(#cromo2)" stroke-width="4.9"/>
+<circle cx="200.0" cy="200.0" r="170" fill="url(#cara)"/>
+<circle cx="200.0" cy="200.0" r="167" fill="none" stroke="#000" stroke-opacity="0.6" stroke-width="6"/>
+<path d="M200.0,64.0 L200.0,42.0 M268.0,82.2 L279.0,63.2 M317.8,132.0 L336.8,121.0 M336.0,200.0 L358.0,200.0 M317.8,268.0 L336.8,279.0 M268.0,317.8 L279.0,336.8 M200.0,336.0 L200.0,358.0 M132.0,317.8 L121.0,336.8 M82.2,268.0 L63.2,279.0 M64.0,200.0 L42.0,200.0 M82.2,132.0 L63.2,121.0 M132.0,82.2 L121.0,63.2 M200.0,64.0 L200.0,42.0" stroke="#f3f3ee" stroke-width="6" stroke-linecap="butt"/>
+<path d="M215.6,51.8 L216.5,42.9 M231.0,54.3 L232.9,45.5 M246.0,58.3 L248.8,49.7 M260.6,63.9 L264.3,55.7 M287.6,79.5 L292.9,72.2 M299.7,89.3 L305.7,82.6 M310.7,100.3 L317.4,94.3 M320.5,112.4 L327.8,107.1 M336.1,139.4 L344.3,135.7 M341.7,154.0 L350.3,151.2 M345.7,169.0 L354.5,167.1 M348.2,184.4 L357.1,183.5 M348.2,215.6 L357.1,216.5 M345.7,231.0 L354.5,232.9 M341.7,246.0 L350.3,248.8 M336.1,260.6 L344.3,264.3 M320.5,287.6 L327.8,292.9 M310.7,299.7 L317.4,305.7 M299.7,310.7 L305.7,317.4 M287.6,320.5 L292.9,327.8 M260.6,336.1 L264.3,344.3 M246.0,341.7 L248.8,350.3 M231.0,345.7 L232.9,354.5 M215.6,348.2 L216.5,357.1 M184.4,348.2 L183.5,357.1 M169.0,345.7 L167.1,354.5 M154.0,341.7 L151.2,350.3 M139.4,336.1 L135.7,344.3 M112.4,320.5 L107.1,327.8 M100.3,310.7 L94.3,317.4 M89.3,299.7 L82.6,305.7 M79.5,287.6 L72.2,292.9 M63.9,260.6 L55.7,264.3 M58.3,246.0 L49.7,248.8 M54.3,231.0 L45.5,232.9 M51.8,215.6 L42.9,216.5 M51.8,184.4 L42.9,183.5 M54.3,169.0 L45.5,167.1 M58.3,154.0 L49.7,151.2 M63.9,139.4 L55.7,135.7 M79.5,112.4 L72.2,107.1 M89.3,100.3 L82.6,94.3 M100.3,89.3 L94.3,82.6 M112.4,79.5 L107.1,72.2 M139.4,63.9 L135.7,55.7 M154.0,58.3 L151.2,49.7 M169.0,54.3 L167.1,45.5 M184.4,51.8 L183.5,42.9" stroke="#f3f3ee" stroke-opacity="0.85" stroke-width="2.5"/>
+<text x="257.0" y="110.6" font-family="Liberation Sans Narrow" font-weight="bold" font-size="26" fill="#f3f3ee" text-anchor="middle">1</text>
+<text x="298.7" y="152.4" font-family="Liberation Sans Narrow" font-weight="bold" font-size="26" fill="#f3f3ee" text-anchor="middle">2</text>
+<text x="314.0" y="212.2" font-family="Liberation Sans Narrow" font-weight="bold" font-size="34" fill="#f3f3ee" text-anchor="middle">3</text>
+<text x="298.7" y="266.4" font-family="Liberation Sans Narrow" font-weight="bold" font-size="26" fill="#f3f3ee" text-anchor="middle">4</text>
+<text x="257.0" y="308.1" font-family="Liberation Sans Narrow" font-weight="bold" font-size="26" fill="#f3f3ee" text-anchor="middle">5</text>
+<text x="200.0" y="326.2" font-family="Liberation Sans Narrow" font-weight="bold" font-size="34" fill="#f3f3ee" text-anchor="middle">6</text>
+<text x="143.0" y="308.1" font-family="Liberation Sans Narrow" font-weight="bold" font-size="26" fill="#f3f3ee" text-anchor="middle">7</text>
+<text x="101.3" y="266.4" font-family="Liberation Sans Narrow" font-weight="bold" font-size="26" fill="#f3f3ee" text-anchor="middle">8</text>
+<text x="86.0" y="212.2" font-family="Liberation Sans Narrow" font-weight="bold" font-size="34" fill="#f3f3ee" text-anchor="middle">9</text>
+<text x="101.3" y="152.4" font-family="Liberation Sans Narrow" font-weight="bold" font-size="26" fill="#f3f3ee" text-anchor="middle">10</text>
+<text x="143.0" y="110.6" font-family="Liberation Sans Narrow" font-weight="bold" font-size="26" fill="#f3f3ee" text-anchor="middle">11</text>
+<text x="200.0" y="98.2" font-family="Liberation Sans Narrow" font-weight="bold" font-size="34" fill="#f3f3ee" text-anchor="middle">12</text>
+<rect x="144.0" y="242.0" width="112" height="44" rx="8" fill="#030405" stroke="#3b4047" stroke-width="2"/>
+<rect x="148.0" y="246.0" width="104" height="18.5" rx="5" fill="#ffffff" fill-opacity="0.035"/>
+<text x="242.0" y="274.8" font-family="Liberation Mono" font-weight="bold" font-size="30" fill="#ffc96b" text-anchor="end" data-tm="texto:valor">18:42</text>
+<text x="200.0" y="154.0" font-family="Liberation Sans Narrow" font-weight="bold" font-size="20" letter-spacing="3" fill="#9aa3ad" text-anchor="middle" data-tm="texto:etiqueta">HORA</text>
+<g data-tm="girar:valor" data-cx="200.0" data-cy="200.0" data-min="0" data-max="86400" data-a0="0" data-a1="720"><path d="M193.0,216.0 L195.0,116.0 L200.0,104.0 L205.0,116.0 L207.0,216.0 Z" fill="#f3f3ee" filter="url(#brillo)"/></g>
+<g data-tm="girar:valor" data-cx="200.0" data-cy="200.0" data-min="0" data-max="86400" data-a0="0" data-a1="8640"><path d="M195.0,220.0 L196.5,72.0 L200.0,60.0 L203.5,72.0 L205.0,220.0 Z" fill="#f3f3ee" filter="url(#brillo)"/></g>
+<circle cx="200.0" cy="200.0" r="17" fill="url(#cromo)"/>
+<circle cx="200.0" cy="200.0" r="13" fill="url(#tapa)"/>
+<circle cx="200.0" cy="200.0" r="5" fill="#ff5a1f"/>
+<ellipse cx="200.0" cy="128.6" rx="136.0" ry="85.0" fill="url(#vidrio)"/>
+</svg>

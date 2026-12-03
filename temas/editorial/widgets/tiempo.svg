@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="340" viewBox="0 0 680 340">
+<defs>
+<filter id="sombra" filterUnits="userSpaceOnUse" x="0" y="0" width="680" height="340" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="1.6" result="b1"/>
+  <feOffset in="b1" dy="1.5" result="o1"/>
+  <feFlood flood-color="#0d0b08" flood-opacity="0.75"/><feComposite in2="o1" operator="in" result="s1"/>
+  <feGaussianBlur in="SourceAlpha" stdDeviation="9" result="b2"/>
+  <feOffset in="b2" dy="4" result="o2"/>
+  <feFlood flood-color="#0d0b08" flood-opacity="0.6"/><feComposite in2="o2" operator="in" result="s2"/>
+  <feGaussianBlur in="SourceAlpha" stdDeviation="22" result="b3"/>
+  <feFlood flood-color="#0d0b08" flood-opacity="0.42"/><feComposite in2="b3" operator="in" result="s3"/>
+  <feMerge><feMergeNode in="s3"/><feMergeNode in="s2"/><feMergeNode in="s1"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+
+</defs>
+
+<g filter="url(#sombra)">
+<text x="44" y="92" font-family="Noto Serif" font-size="42" font-variant="small-caps" letter-spacing="5" fill="#f1e9da" data-tm="texto:etiqueta">tiempo</text>
+<rect x="44" y="115" width="592" height="2" fill="#fbf7f0" fill-opacity="0.8"/>
+<rect x="44" y="113" width="56" height="6" fill="#e6c88e"/>
+<text x="636" y="92" font-family="Noto Serif" font-size="36" font-style="italic" fill="#f1e9da" text-anchor="end" data-tm="estado:activo,sindatos,fin">total <tspan font-style="normal" fill="#fbf7f0" data-tm="texto:total">57:58</tspan></text>
+<g data-tm="estado:pausa"><text x="636" y="92" font-family="Noto Serif" font-size="36" font-style="italic" fill="#e6c88e" text-anchor="end">en pausa</text><rect x="440" y="66" width="7" height="30" fill="#e6c88e"/><rect x="454" y="66" width="7" height="30" fill="#e6c88e"/></g>
+<text x="44" y="292" font-family="Noto Serif Display" font-size="170" fill="#fbf7f0" text-anchor="start" data-tm="texto:valor; estado:activo,sindatos,fin">1:23:45</text>
+<text x="44" y="292" font-family="Noto Serif Display" font-size="170" fill="#fbf7f0" text-anchor="start" data-tm="texto:valor; estado:pausa" fill-opacity="0.6">1:23:45</text>
+</g>
+</svg>
