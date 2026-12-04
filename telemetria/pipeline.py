@@ -192,7 +192,7 @@ def _fps_for(project: dict, clip: clipmod.Clip) -> Fraction:
     return Fraction(v) if "/" in v else Fraction(v).limit_denominator(1001)
 
 
-def process_project(slug: str, log=print) -> dict:
+def process_project(slug: str, log=print, verified_sync: bool = False) -> dict:
     pdir = os.path.join(config.DATOS, "proyectos", slug)
     if os.path.exists(os.path.join(pdir, "borrar")):
         delete_project(slug)
@@ -254,6 +254,7 @@ def process_project(slug: str, log=print) -> dict:
         save()
         done_frames = 0
         for entry, clip, info in work:
+            revisions = {"video": sync.source_revision(clip.path), "fit": sync.source_revision(info.fit)}
             act = garmin.load(info.fit)
             entry.update(actividad=info.id, deporte=act.sport)
             off_cfg = project.get("desfase_s", "auto")
@@ -262,8 +263,15 @@ def process_project(slug: str, log=print) -> dict:
             else:
                 state["progreso"]["paso"] = f"desfase de {clip.name}"
                 save()
-                offset = sync.estimate_offset(clip, act)
+                if verified_sync:
+                    from .sync_registry import resolve
+                    offset = resolve(config.DATOS, clip, act, info.fit, revisions)
+                else:
+                    offset = sync.estimate_offset(clip, act)
             entry["desfase"] = offset
+            if verified_sync and not offset.get("accepted"):
+                entry.update(estado="sin_alineacion", error=offset.get("reason") or "Sin alineación verificada")
+                continue
             fps = _fps_for(project, clip)
             times = sync.frame_times(clip, offset["offset_s"], float(fps))
             samples = sync.sample(act, times, float(fps), tz=config.ZONA_HORARIA)
@@ -321,7 +329,8 @@ def process_project(slug: str, log=print) -> dict:
                 "actividad": {"id": info.id, "deporte": act.sport, "inicio_utc": info.start_utc, "fin_utc": info.end_utc,
                               "fit": info.fit},
                 "sincronia": {"desfase_s": offset["offset_s"], "metodo": offset.get("method"),
-                              "aceptado": offset.get("accepted"), "detalle": offset},
+                              "aceptado": offset.get("accepted"), "detalle": offset,
+                              "version": sync.SYNC_VERSION, "fuentes": revisions},
                 "salida": {"fps": f"{fps.numerator}/{fps.denominator}", "cuadros": len(times), "primer_cuadro": 0,
                            "lienzo": theme.config.get("lienzo"), "escala": float(theme.config.get("escala", 1.0))},
                 "tema": {"id": theme.id, "nombre": theme.name, "version": theme.config.get("version")},

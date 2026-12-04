@@ -31,6 +31,19 @@ class SyncTests(unittest.TestCase):
         self.assertAlmostEqual(s.values["elapsed"][2], 1810, 0)  # el tiempo real no
         self.assertEqual(s.values["distance"][2], s.values["distance"][2])  # acumulado congelado, no nan
 
+    def test_short_pause_does_not_interpolate_between_intervals(self):
+        self.act.t = self.t0 + np.array([0., 1., 6., 7.])
+        self.act.active = [(self.t0, self.t0 + 2), (self.t0 + 5, self.t0 + 7)]
+        self.act.series = {"hr": np.array([90., 91., 150., 151.]), "distance": np.array([0., 1., 2., 3.]),
+                           "speed": np.array([2., 2., np.nan, np.nan])}
+        sample = sync.sample(self.act, self.t0 + np.array([1., 3., 5.5, 6.]), 30)
+        self.assertTrue(np.isnan(sample.values["hr"][2]))
+        self.assertEqual(sample.values["hr"][3], 150)
+        self.assertEqual(sample.state[3], sync.ACTIVE)
+        self.assertEqual(sample.values["distance"][1], 1)
+        self.assertEqual(sample.values["elapsed"][1], 3)
+        self.assertEqual(sample.values["timer"][1], 2)
+
     def test_offset_moves_the_data_not_the_frames(self):
         clip = type("C", (), {})()
         clip.start = dt.datetime.fromtimestamp(self.t0 + 100, dt.timezone.utc)
@@ -174,7 +187,9 @@ class ProjectTests(unittest.TestCase):
                            check=True)
             old = (config.DATOS, config.SALIDA, config.RAIZ_VIDEOS, garmin.list_activities, garmin.load)
             config.DATOS, config.SALIDA, config.RAIZ_VIDEOS = os.path.join(tmp, "datos"), os.path.join(tmp, "salida"), tmp
-            info = garmin.ActivityInfo(id="muestra", sport="cycling", start_utc=act.info.start_utc, end_utc=act.info.end_utc, fit="x")
+            fit = os.path.join(tmp, "source.fit")
+            open(fit, "wb").close()
+            info = garmin.ActivityInfo(id="muestra", sport="cycling", start_utc=act.info.start_utc, end_utc=act.info.end_utc, fit=fit)
             garmin.list_activities = lambda folder=None: [info]
             garmin.load = lambda path: act
             try:

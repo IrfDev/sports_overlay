@@ -10,6 +10,7 @@
 from __future__ import annotations
 
 import datetime as dt
+import os
 import subprocess
 from dataclasses import dataclass, field
 from zoneinfo import ZoneInfo
@@ -20,7 +21,13 @@ from .clips import Clip
 from .garmin import Activity, ActivityInfo
 
 BEFORE, ACTIVE, PAUSED, NODATA, AFTER = 0, 1, 2, 3, 4
+SYNC_VERSION = 2
 STATE_NAMES = {BEFORE: "antes", ACTIVE: "activo", PAUSED: "pausa", NODATA: "sindatos", AFTER: "despues"}
+
+
+def source_revision(path):
+    stat = os.stat(path)
+    return [stat.st_size, stat.st_mtime_ns]
 
 
 # --- Qué actividad corresponde a cada clip -------------------------------------------------------------------
@@ -85,7 +92,8 @@ def _runs(mask: np.ndarray, step: float, min_len: float, min_before: float) -> l
     return out
 
 
-def estimate_offset(clip: Clip, act: Activity, fps: int = 5, window: float = 60.0) -> dict:
+def estimate_offset(clip: Clip, act: Activity, fps: int = 5, window: float = 60.0,
+                    *, use_proxy: bool = True) -> dict:
     """Desfase = reloj de Garmin − reloj de la cámara, en segundos, alineando los **inicios de las paradas**: el
     video se queda quieto (la imagen casi no cambia ≥ 3 s) y Garmin marca velocidad < 2.5 km/h o pausa.
 
@@ -94,10 +102,14 @@ def estimate_offset(clip: Clip, act: Activity, fps: int = 5, window: float = 60.
     coincidía. Se acepta con ≥ 3 paradas que coinciden (MAD ≤ 4 s, sin las que se alejan > 15 s de la mediana);
     si no, 0 s: la Osmo toma la hora del teléfono (DJI Mimo)."""
     result = {"offset_s": 0.0, "accepted": False, "method": "paradas", "events": [], "reason": ""}
-    if "speed" not in act.series:
+    if not act.has("speed"):
         result["reason"] = "la actividad no tiene velocidad: se usa el reloj de la cámara"
         return result
-    motion = motion_energy(clip.proxy or clip.path, fps=fps)
+    if clip.duration < 60:
+        result["reason"] = "clip de menos de 1 min: se usa el reloj de la cámara"
+        return result
+    source = clip.proxy if use_proxy and clip.proxy else clip.path
+    motion = motion_energy(source, fps=fps)
     if len(motion) < fps * 60:
         result["reason"] = "clip de menos de 1 min: se usa el reloj de la cámara"
         return result
@@ -156,14 +168,37 @@ class Samples:
 def _interp_series(t_rec: np.ndarray, v_rec: np.ndarray, times: np.ndarray, max_gap: float) -> np.ndarray:
     ok = np.isfinite(v_rec)
     tr, vr = t_rec[ok], v_rec[ok]
-    if len(tr) < 2:
+    if len(tr) == 0:
         return np.full(len(times), np.nan)
+    if len(tr) == 1:
+        return np.where(times == tr[0], vr[0], np.nan)
     out = np.interp(times, tr, vr, left=np.nan, right=np.nan)
     idx = np.clip(np.searchsorted(tr, times), 1, len(tr) - 1)
     gap = tr[idx] - tr[idx - 1]
     near = np.minimum(np.abs(times - tr[idx - 1]), np.abs(times - tr[idx]))
     out[(gap > max_gap) & (near > 1.5)] = np.nan
     return out
+
+
+def _sample_intervals(act: Activity, arr: np.ndarray, times: np.ndarray, gap: float,
+                      smoothing: float = 0, carry: bool = False) -> np.ndarray:
+    values = np.full(len(times), np.nan)
+    for start, end in act.active:
+        a, b = np.searchsorted(act.t, [start, end])
+        if b < len(act.t) and act.t[b] == end:
+            b += 1
+        valid = (times >= start) & (times <= end)
+        if not valid.any():
+            continue
+        record_t, records = act.t[a:b], arr[a:b]
+        if smoothing:
+            records = _smooth_records(record_t, records, smoothing)
+        query = times[valid]
+        if carry and np.isfinite(records).any():
+            last = record_t[np.isfinite(records)][-1]
+            query = np.where(query - last <= gap, np.minimum(query, last), query)
+        values[valid] = _interp_series(record_t, records, query, gap)
+    return values
 
 
 def _smooth_records(t: np.ndarray, v: np.ndarray, secs: float) -> np.ndarray:
@@ -220,19 +255,13 @@ def sample(act: Activity, times: np.ndarray, fps: float, max_gap: float = 12.0,
     # instante en el que se evalúan los acumulados: el propio cuadro si está activo; si no, el fin del último tramo
     eval_t = np.where(active, times, np.where(np.isfinite(last_active_end), last_active_end, act.start))
     for key, arr in act.series.items():
-        if key in smooth_s:
-            arr = _smooth_records(act.t, arr, smooth_s[key])
         if key in ("distance", "altitude", "lat", "lon"):
-            values[key] = _interp_series(act.t, arr, eval_t, max_gap=max_gap * 3)
+            values[key] = _sample_intervals(act, arr, eval_t, max_gap * 3, carry=True)
         else:
-            v = _interp_series(act.t, arr, times, max_gap=max_gap)
-            v[~active] = np.nan
-            values[key] = v
+            values[key] = _sample_intervals(act, arr, times, max_gap, smooth_s.get(key, 0))
     g = _grade(act)
     if g is not None:
-        v = _interp_series(act.t, g, times, max_gap=max_gap)
-        v[~active] = np.nan
-        values["grade"] = v
+        values["grade"] = _sample_intervals(act, g, times, max_gap)
     # nada antes de empezar; después de terminar, solo los acumulados congelados
     for key in values:
         if key not in ("distance", "altitude", "lat", "lon"):
@@ -256,12 +285,10 @@ def sample(act: Activity, times: np.ndarray, fps: float, max_gap: float = 12.0,
     total_d = act.totals.get("total_distance") or (np.nanmax(act.series["distance"]) if act.has("distance") else None)
     if total_d and "distance" in values:
         values["progress"] = values["distance"] / total_d
-    # pocas muestras activas con dato = sin datos
-    for key in ("hr", "speed"):
-        if key in values:
-            miss = active & ~np.isfinite(values[key])
-            if key == "speed":
-                state[miss & (state == ACTIVE)] = NODATA
+    instant = [v for k, v in values.items()
+               if k in ("hr", "speed", "cadence", "power", "temperature")]
+    if instant:
+        state[active & ~np.logical_or.reduce([np.isfinite(v) for v in instant])] = NODATA
     stats = activity_stats(act)
     return Samples(times=times, state=state, values=values, activity=act, tz=tz, stats=stats)
 
