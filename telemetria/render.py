@@ -17,6 +17,7 @@ import xml.etree.ElementTree as ET
 
 import numpy as np
 
+from . import mapa
 from . import themes as th
 from .metrics import FOOT_SPORTS, INSTRUMENTS, ZONE_NAMES
 from .sync import ACTIVE, AFTER, BEFORE, NODATA, PAUSED, Samples
@@ -109,6 +110,8 @@ class Widget:
         self._geom_cache: dict = {}
         self._prefix_cache: dict = {}
         self._static_done: set = set()
+        self._mapa_seg = None                 # (cámara, recorrido, seguimiento) de los widgets con `mapa:`
+        self._mapa_vista: tuple = (None, None)
 
     # --- límites de escala -----------------------------------------------------------------------------------
     def _limits(self, el) -> tuple[float, float]:
@@ -123,7 +126,7 @@ class Widget:
             "altitud": (st.get("altitude_min") or 0, st.get("altitude_max") or 100),
             "distancia": (0, (st.get("distance_total") or 1000) / 1000),
             "tiempo": (0, st.get("timer_total") or 3600),
-            "ruta": (0, 1), "hora": (0, 86400), "temperatura": (0, 40),
+            "ruta": (0, 1), "mapa": (0, 1), "mapa3d": (0, 1), "hora": (0, 86400), "temperatura": (0, 40),
         }.get(self.iid, (0, 1))
         lo, hi = _f(el, "data-min", auto[0]), _f(el, "data-max", auto[1])
         return lo, hi
@@ -255,6 +258,75 @@ class Widget:
                 last = b
         return last
 
+    # --- mapa que sigue (mapa:…) -------------------------------------------------------------------------------
+    def _mapa(self):
+        if self._mapa_seg is None:
+            try:
+                cam = mapa.Camara.desde(self.root.get("data-mapa"), self.width, self.height)
+                rec = mapa.Recorrido(self.s.activity)
+                self._mapa_seg = (cam, rec, mapa.Seguimiento(rec, self.s.activity, self.s.times, cam))
+            except ValueError:
+                self._mapa_seg = False
+        return self._mapa_seg or None
+
+    def _vista_mapa(self, i: int):
+        m = self._mapa()
+        if m is None or not math.isfinite(m[2].s[i]):
+            return None
+        if self._mapa_vista[0] != i:
+            self._mapa_vista = (i, mapa.Vista(m[0], m[2], i))
+        return self._mapa_vista[1]
+
+    def _capa_mapa(self, el, arg: str, orig: dict, v) -> bool:
+        """Pinta una capa del mapa en el elemento; False si no hay nada que ver en este cuadro."""
+        _cam, rec, _seg = self._mapa_seg
+        if arg in ("completa", "hecha", "pendiente"):
+            if arg == "completa":
+                E, N, A = rec.E, rec.N, rec.alt
+            else:
+                largo = _f(el, "data-largo")
+                hecha, pend = mapa.partir(rec, v.s, largo if arg == "hecha" else None,
+                                          largo if arg == "pendiente" else None)
+                E, N, A = hecha if arg == "hecha" else pend
+            d = v.trazo(E, N, A, _f(el, "data-ancho"))
+            if not d:
+                return False
+            el.set("d", d)
+            return True
+        if arg == "rejilla":
+            d = v.rejilla((0.0, 0.0))
+            if not d:
+                return False
+            el.set("d", d)
+            return True
+        if arg in ("punto", "inicio", "meta"):
+            if arg == "punto":
+                pos, rot = (v.cx, v.cy), math.degrees(v.rumbo - v.beta)
+            else:
+                j = 0 if arg == "inicio" else -1
+                pos, rot = v.punto(rec.E[j], rec.N[j], rec.alt[j]), None
+                if pos is None:
+                    return False
+            if el.tag.endswith("circle") or el.tag.endswith("ellipse"):
+                el.set("cx", f"{pos[0]:.1f}")
+                el.set("cy", f"{pos[1]:.1f}")
+            else:
+                tr = f"translate({pos[0]:.1f} {pos[1]:.1f})" + (f" rotate({rot:.1f})" if rot is not None else "")
+                el.set("transform", f"{orig['transform']} {tr}".strip())
+            return True
+        if arg == "norte":
+            ang = -math.degrees(v.beta)
+            cx, cy = _f(el, "data-cx", 0.0), _f(el, "data-cy", 0.0)
+            r = _f(el, "data-r")
+            if r is None:   # gira todo el elemento alrededor del centro (una aguja, un bisel)
+                el.set("transform", f"{orig['transform']} rotate({ang:.1f} {cx:g} {cy:g})".strip())
+            else:           # orbita a la distancia r sin girar (una «N» que siempre se lee derecha)
+                a = math.radians(ang)
+                el.set("transform", f"{orig['transform']} translate({cx + r * math.sin(a):.1f} "
+                                    f"{cy - r * math.cos(a):.1f})".strip())
+            return True
+        return False
+
     # --- un cuadro ------------------------------------------------------------------------------------------------
     def frame(self, i: int) -> bytes | None:
         """El SVG del cuadro i, o None si el cuadro va vacío."""
@@ -337,6 +409,10 @@ class Widget:
                     color = self.zones[min(zone_i, len(self.zones) - 1)] if zone_i is not None else None
                     if color:
                         _style_set(el, arg or "fill", color)
+                elif action == "mapa":
+                    vista = self._vista_mapa(i)
+                    if vista is None or not self._capa_mapa(el, arg, orig, vista):
+                        visible = False
                 elif action in ("ruta", "perfil"):
                     geo = self._geometry(el, action)
                     if geo is None:

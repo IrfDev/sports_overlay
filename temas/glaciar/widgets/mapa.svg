@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" data-mapa="vista:sigue; metros:280; caja:26 26 548 548; giro:1.2">
+<defs><clipPath id="marco"><circle cx="300" cy="300" r="274" /></clipPath><filter id="brillo" filterUnits="userSpaceOnUse" x="0" y="0" width="600" height="600" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="6" result="g"/><feComponentTransfer in="g" result="h"><feFuncA type="linear" slope="0.7"/></feComponentTransfer><feMerge><feMergeNode in="h"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g transform="translate(0 4)"><circle cx="300" cy="300" r="274" fill="#021018" fill-opacity="0.55"/></g>
+<circle cx="300" cy="300" r="274" fill="#021018" fill-opacity="0.58"/>
+<g clip-path="url(#marco)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="" data-tm="mapa:rejilla" stroke="#7fe7ff" stroke-opacity="0.12" stroke-width="2"/>
+<path d="" data-tm="mapa:completa" stroke="#021018" stroke-opacity="0.55" stroke-width="15"/>
+<path d="" data-tm="mapa:pendiente" stroke="#eefbff" stroke-opacity="0.7" stroke-width="7"/>
+<path d="" data-tm="mapa:hecha" stroke="#7fe7ff" stroke-width="9" filter="url(#brillo)"/>
+<g data-tm="mapa:meta"><circle cx="0" cy="0" r="11" fill="#021018" fill-opacity="0.75" stroke="#eefbff" stroke-width="3.5"/><circle cx="0" cy="0" r="4" fill="#eefbff"/></g>
+</g>
+<circle cx="300" cy="300" r="274" fill="none" stroke="#7fe7ff" stroke-opacity="0.85" stroke-width="3"/>
+<g data-tm="mapa:punto"><circle cx="0" cy="0" r="34" fill="#3fd2ff" fill-opacity="0.24"/><g data-tm="estado:activo,sindatos,fin"><g><path d="M0,-24 L17,17 L0,8 L-17,17 Z" transform="translate(0 4)" fill="#021018" fill-opacity="0.6"/><path d="M0,-24 L17,17 L0,8 L-17,17 Z" fill="#eefbff" stroke="#3fd2ff" stroke-width="4.5" stroke-linejoin="round"/></g></g><g data-tm="estado:pausa"><circle cx="0" cy="0" r="20" fill="#021018" fill-opacity="0.7" stroke="#3fd2ff" stroke-width="4"/><path d="M-6,-9 V9 M6,-9 V9" stroke="#eefbff" stroke-width="5" stroke-linecap="round"/></g></g>
+<g data-tm="mapa:norte" data-cx="300" data-cy="300" data-r="274"><circle cx="0" cy="0" r="21" fill="#021018" fill-opacity="0.85" stroke="#7fe7ff" stroke-opacity="0.85" stroke-width="2.5"/><text x="0" y="8.5" font-family="Ubuntu Sans" font-weight="700" font-size="24" text-anchor="middle" fill="#eefbff">N</text></g>
+</svg>

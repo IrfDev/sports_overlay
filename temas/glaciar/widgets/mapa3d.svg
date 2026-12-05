@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" data-mapa="vista:3d; metros:110; campo:70; inclinacion:30; ancla:0.74; lejos:1600; relieve:2; paso:50; caja:10 10 980 580; giro:1.4">
+<defs><linearGradient id="niebla" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000"/><stop offset="0.12" stop-color="#000"/><stop offset="0.5" stop-color="#fff"/><stop offset="1" stop-color="#fff"/></linearGradient><mask id="lejos" maskUnits="userSpaceOnUse" x="0" y="0" width="1000" height="600"><rect x="0" y="0" width="1000" height="600" fill="url(#niebla)"/></mask><linearGradient id="suelo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#021018" stop-opacity="0"/><stop offset="0.55" stop-color="#021018" stop-opacity="0.46"/><stop offset="1" stop-color="#021018" stop-opacity="0.68"/></linearGradient><clipPath id="marco3d"><rect x="10" y="10" width="980" height="580" rx="40"/></clipPath><filter id="brillo3d" filterUnits="userSpaceOnUse" x="0" y="0" width="1000" height="600" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="5" result="g"/><feComponentTransfer in="g" result="h"><feFuncA type="linear" slope="0.7"/></feComponentTransfer><feMerge><feMergeNode in="h"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g mask="url(#lejos)">
+<rect x="10" y="10" width="980" height="580" rx="40" fill="url(#suelo)"/>
+<g clip-path="url(#marco3d)" stroke-linecap="round" stroke-linejoin="round">
+<path d="" data-tm="mapa:rejilla" fill="none" stroke="#7fe7ff" stroke-opacity="0.16" stroke-width="2"/>
+<path d="" data-tm="mapa:pendiente" data-largo="1200" data-ancho="7" fill="#021018" fill-opacity="0.55"/>
+<path d="" data-tm="mapa:pendiente" data-largo="1200" data-ancho="3.6" fill="#eefbff" fill-opacity="0.7"/>
+<path d="" data-tm="mapa:hecha" data-largo="400" data-ancho="7.5" fill="#021018" fill-opacity="0.55"/>
+<path d="" data-tm="mapa:hecha" data-largo="400" data-ancho="4.2" fill="#7fe7ff" filter="url(#brillo3d)"/>
+</g>
+<rect x="10" y="10" width="980" height="580" rx="40" fill="none" stroke="#7fe7ff" stroke-opacity="0.68" stroke-width="2"/>
+</g>
+<g data-tm="mapa:punto"><ellipse cx="0" cy="0" rx="46" ry="21" fill="#3fd2ff" fill-opacity="0.28"/><g data-tm="estado:activo,sindatos,fin"><g transform="scale(1.35 0.62)"><path d="M0,-24 L17,17 L0,8 L-17,17 Z" transform="translate(0 3)" fill="#021018" fill-opacity="0.6"/><path d="M0,-24 L17,17 L0,8 L-17,17 Z" fill="#eefbff" stroke="#3fd2ff" stroke-width="4.5" stroke-linejoin="round"/></g></g><g data-tm="estado:pausa"><circle cx="0" cy="0" r="20" fill="#021018" fill-opacity="0.7" stroke="#3fd2ff" stroke-width="4"/><path d="M-6,-9 V9 M6,-9 V9" stroke="#eefbff" stroke-width="5" stroke-linecap="round"/></g></g>
+</svg>

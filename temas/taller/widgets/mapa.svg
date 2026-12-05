@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" data-mapa="vista:sigue; metros:280; caja:26 26 548 548; giro:1.2">
+<defs><clipPath id="marco"><rect x="26" y="26" width="548" height="548" rx="28" /></clipPath></defs>
+<g transform="translate(0 4)"><rect x="26" y="26" width="548" height="548" rx="28" fill="#03111a" fill-opacity="0.55"/></g>
+<rect x="26" y="26" width="548" height="548" rx="28" fill="#03111a" fill-opacity="0.7"/>
+<g clip-path="url(#marco)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="" data-tm="mapa:rejilla" stroke="#c8f1f0" stroke-opacity="0.1" stroke-width="2"/>
+<path d="" data-tm="mapa:completa" stroke="#03111a" stroke-opacity="0.55" stroke-width="15"/>
+<path d="" data-tm="mapa:pendiente" stroke="#c8f1f0" stroke-opacity="0.8" stroke-width="7"/>
+<path d="" data-tm="mapa:hecha" stroke="#e0652c" stroke-width="9"/>
+<g data-tm="mapa:meta"><circle cx="0" cy="0" r="11" fill="#03111a" fill-opacity="0.75" stroke="#c8f1f0" stroke-width="3.5"/><circle cx="0" cy="0" r="4" fill="#c8f1f0"/></g>
+</g>
+<rect x="26" y="26" width="548" height="548" rx="28" fill="none" stroke="#c8f1f0" stroke-opacity="0.55" stroke-width="3"/>
+<g data-tm="mapa:punto"><circle cx="0" cy="0" r="34" fill="#e0652c" fill-opacity="0.24"/><g data-tm="estado:activo,sindatos,fin"><g><path d="M0,-24 L17,17 L0,8 L-17,17 Z" transform="translate(0 4)" fill="#03111a" fill-opacity="0.6"/><path d="M0,-24 L17,17 L0,8 L-17,17 Z" fill="#e0652c" stroke="#ffffff" stroke-width="4.5" stroke-linejoin="round"/></g></g><g data-tm="estado:pausa"><circle cx="0" cy="0" r="20" fill="#03111a" fill-opacity="0.7" stroke="#ffffff" stroke-width="4"/><path d="M-6,-9 V9 M6,-9 V9" stroke="#c8f1f0" stroke-width="5" stroke-linecap="round"/></g></g>
+<g data-tm="mapa:norte" data-cx="300" data-cy="300" data-r="240"><circle cx="0" cy="0" r="21" fill="#03111a" fill-opacity="0.85" stroke="#c8f1f0" stroke-opacity="0.55" stroke-width="2.5"/><text x="0" y="8.5" font-family="Ubuntu Sans" font-weight="700" font-size="24" text-anchor="middle" fill="#c8f1f0">N</text></g>
+</svg>

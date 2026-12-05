@@ -1,0 +1,105 @@
+{
+  "nombre": "Pista",
+  "descripcion": "Tarjetas pizarra con esquinas suaves y una franja azul eléctrico a la izquierda; rótulos Montserrat espaciados, cifras Montserrat Bold a la derecha con la unidad junto y barras finas redondeadas. Mapas en tarjeta oscura: lo hecho en azul, lo que falta en blanco.",
+  "autor": "frai",
+  "version": 1,
+  "lienzo": {
+    "ancho": 3840,
+    "alto": 2160
+  },
+  "escala": 1.0,
+  "colores_zonas": [
+    "#b9c4d0",
+    "#5ec8ff",
+    "#3ee0a1",
+    "#ffd84d",
+    "#ff9b3d",
+    "#ff4d6d"
+  ],
+  "etiquetas": {
+    "velocidad": "VELOCIDAD",
+    "ritmo": "RITMO",
+    "fc": "PULSO",
+    "cadencia": "CADENCIA",
+    "potencia": "POTENCIA",
+    "pendiente": "PENDIENTE",
+    "altitud": "ALTITUD",
+    "distancia": "DISTANCIA",
+    "ruta": "RUTA",
+    "tiempo": "TIEMPO",
+    "hora": "HORA",
+    "temperatura": "TEMP",
+    "mapa": "MAPA",
+    "mapa3d": "MAPA 3D"
+  },
+  "unidades": {
+    "velocidad": "KM/H",
+    "ritmo": "/KM",
+    "fc": "LPM",
+    "cadencia": "RPM",
+    "potencia": "W",
+    "pendiente": "%",
+    "altitud": "M",
+    "distancia": "KM",
+    "temperatura": "°C"
+  },
+  "disposicion": {
+    "tiempo": {
+      "x": 0.7999,
+      "y": 0.0444
+    },
+    "distancia": {
+      "x": 0.7999,
+      "y": 0.1609
+    },
+    "fc": {
+      "x": 0.7999,
+      "y": 0.2915
+    },
+    "velocidad": {
+      "x": 0.7999,
+      "y": 0.4221
+    },
+    "ritmo": {
+      "x": 0.7999,
+      "y": 0.4221
+    },
+    "cadencia": {
+      "x": 0.7999,
+      "y": 0.5527
+    },
+    "potencia": {
+      "x": 0.7999,
+      "y": 0.6833
+    },
+    "hora": {
+      "x": 0.025,
+      "y": 0.0444
+    },
+    "temperatura": {
+      "x": 0.1535,
+      "y": 0.0444
+    },
+    "ruta": {
+      "x": 0.025,
+      "y": 0.1646
+    },
+    "altitud": {
+      "x": 0.025,
+      "y": 0.7935
+    },
+    "pendiente": {
+      "x": 0.025,
+      "y": 0.677
+    },
+    "mapa": {
+      "x": 0.6203,
+      "y": 0.0444
+    },
+    "mapa3d": {
+      "x": 0.025,
+      "y": 0.3611
+    }
+  },
+  "en_pausa": "ocultar"
+}

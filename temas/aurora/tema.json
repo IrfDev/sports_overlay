@@ -1,0 +1,105 @@
+{
+  "nombre": "Aurora",
+  "descripcion": "Vidrio oscuro con un filo en degradado turquesa → violeta; cifras Montserrat Light grandes en blanco, rótulos turquesa espaciados y barras en el mismo degradado. Mapa redondo: lo hecho turquesa, lo que falta violeta.",
+  "autor": "frai",
+  "version": 1,
+  "lienzo": {
+    "ancho": 3840,
+    "alto": 2160
+  },
+  "escala": 1.0,
+  "colores_zonas": [
+    "#c7d2fe",
+    "#7dd3fc",
+    "#36e2c4",
+    "#fde68a",
+    "#f9a8d4",
+    "#f472b6"
+  ],
+  "etiquetas": {
+    "velocidad": "VELOCIDAD",
+    "ritmo": "RITMO",
+    "fc": "PULSO",
+    "cadencia": "CADENCIA",
+    "potencia": "POTENCIA",
+    "pendiente": "PENDIENTE",
+    "altitud": "ALTITUD",
+    "distancia": "DISTANCIA",
+    "ruta": "RUTA",
+    "tiempo": "TIEMPO",
+    "hora": "HORA",
+    "temperatura": "TEMP",
+    "mapa": "MAPA",
+    "mapa3d": "MAPA 3D"
+  },
+  "unidades": {
+    "velocidad": "KM/H",
+    "ritmo": "/KM",
+    "fc": "LPM",
+    "cadencia": "RPM",
+    "potencia": "W",
+    "pendiente": "%",
+    "altitud": "M",
+    "distancia": "KM",
+    "temperatura": "°C"
+  },
+  "disposicion": {
+    "tiempo": {
+      "x": 0.8026,
+      "y": 0.0444
+    },
+    "distancia": {
+      "x": 0.8026,
+      "y": 0.1639
+    },
+    "fc": {
+      "x": 0.8026,
+      "y": 0.2982
+    },
+    "velocidad": {
+      "x": 0.8026,
+      "y": 0.4325
+    },
+    "ritmo": {
+      "x": 0.8026,
+      "y": 0.4325
+    },
+    "cadencia": {
+      "x": 0.8026,
+      "y": 0.5668
+    },
+    "potencia": {
+      "x": 0.8026,
+      "y": 0.7011
+    },
+    "hora": {
+      "x": 0.025,
+      "y": 0.0444
+    },
+    "temperatura": {
+      "x": 0.1497,
+      "y": 0.0444
+    },
+    "ruta": {
+      "x": 0.025,
+      "y": 0.1676
+    },
+    "altitud": {
+      "x": 0.025,
+      "y": 0.7935
+    },
+    "pendiente": {
+      "x": 0.025,
+      "y": 0.6741
+    },
+    "mapa": {
+      "x": 0.6203,
+      "y": 0.0444
+    },
+    "mapa3d": {
+      "x": 0.025,
+      "y": 0.3611
+    }
+  },
+  "en_pausa": "ocultar"
+}

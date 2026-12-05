@@ -141,13 +141,22 @@ def new_project(name: str, clip_paths: list[str], theme: str = "cinema", instrum
 
 
 def signature(project: dict, theme: th.Theme) -> str:
+    """Cambia si cambia el proyecto, el motor o lo que el tema usa para los instrumentos *de este proyecto*: el
+    contenido de tema.json (sin etiquetas, unidades ni posiciones de los instrumentos que no lleva) y la fecha de
+    sus SVG. Agregar un instrumento a un tema (los mapas, 2026-12-04) no vuelve a generar los proyectos que no lo usan."""
+    used = set(project.get("instrumentos") or metrics.DEFAULT_SET)
     h = hashlib.sha256(json.dumps({k: v for k, v in project.items() if k not in ("creado",)}, sort_keys=True,
                                   default=str).encode())
-    for p in sorted([os.path.join(theme.path, "tema.json"), *theme.widgets.values()]):
-        try:
-            h.update(f"{p}:{os.stat(p).st_mtime_ns}".encode())
-        except OSError:
-            pass
+    cfg = {k: ({i: x for i, x in v.items() if i in used} if k in ("etiquetas", "unidades", "disposicion")
+               and isinstance(v, dict) else v) for k, v in theme.config.items()}
+    h.update(json.dumps(cfg, sort_keys=True, default=str).encode())
+    for iid in sorted(used):
+        p = theme.widgets.get(iid)
+        if p:
+            try:
+                h.update(f"{p}:{os.stat(p).st_mtime_ns}".encode())
+            except OSError:
+                pass
     h.update(f"motor:{VERSION}".encode())
     return h.hexdigest()[:16]
 

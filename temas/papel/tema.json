@@ -1,0 +1,105 @@
+{
+  "nombre": "Papel",
+  "descripcion": "Fichas color papel con filete fino, como una guía de campo: rótulos en versalitas cursivas, cifras Noto Serif Display en tinta verde oscuro y acento óxido. El mapa es claro, de papel: lo hecho en óxido, lo que falta en verde bosque.",
+  "autor": "frai",
+  "version": 1,
+  "lienzo": {
+    "ancho": 3840,
+    "alto": 2160
+  },
+  "escala": 1.0,
+  "colores_zonas": [
+    "#8b968f",
+    "#4f86a8",
+    "#2e6b4f",
+    "#c9a227",
+    "#d0742c",
+    "#b4432c"
+  ],
+  "etiquetas": {
+    "velocidad": "Velocidad",
+    "ritmo": "Ritmo",
+    "fc": "Pulso",
+    "cadencia": "Cadencia",
+    "potencia": "Potencia",
+    "pendiente": "Pendiente",
+    "altitud": "Altitud",
+    "distancia": "Distancia",
+    "ruta": "Ruta",
+    "tiempo": "Tiempo",
+    "hora": "Hora",
+    "temperatura": "Temp",
+    "mapa": "Mapa",
+    "mapa3d": "Mapa 3d"
+  },
+  "unidades": {
+    "velocidad": "km/h",
+    "ritmo": "/km",
+    "fc": "lpm",
+    "cadencia": "rpm",
+    "potencia": "W",
+    "pendiente": "%",
+    "altitud": "m",
+    "distancia": "km",
+    "temperatura": "°C"
+  },
+  "disposicion": {
+    "tiempo": {
+      "x": 0.8209,
+      "y": 0.0444
+    },
+    "distancia": {
+      "x": 0.8209,
+      "y": 0.1613
+    },
+    "fc": {
+      "x": 0.8209,
+      "y": 0.2919
+    },
+    "velocidad": {
+      "x": 0.8209,
+      "y": 0.4225
+    },
+    "ritmo": {
+      "x": 0.8209,
+      "y": 0.4225
+    },
+    "cadencia": {
+      "x": 0.8209,
+      "y": 0.5531
+    },
+    "potencia": {
+      "x": 0.8209,
+      "y": 0.6837
+    },
+    "hora": {
+      "x": 0.025,
+      "y": 0.0444
+    },
+    "temperatura": {
+      "x": 0.1351,
+      "y": 0.0444
+    },
+    "ruta": {
+      "x": 0.025,
+      "y": 0.165
+    },
+    "altitud": {
+      "x": 0.025,
+      "y": 0.7935
+    },
+    "pendiente": {
+      "x": 0.025,
+      "y": 0.6767
+    },
+    "mapa": {
+      "x": 0.6203,
+      "y": 0.0444
+    },
+    "mapa3d": {
+      "x": 0.5422,
+      "y": 0.6778
+    }
+  },
+  "en_pausa": "ocultar"
+}

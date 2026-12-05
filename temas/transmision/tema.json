@@ -1,0 +1,105 @@
+{
+  "nombre": "Transmisión",
+  "descripcion": "Gráficos de transmisión deportiva: cajas negras inclinadas con una pestaña roja de rótulo, cifras Ubuntu Sans condensada cursiva 800 en blanco y unidades en rojo. Mapa cuadrado con borde rojo: lo hecho en rojo, lo que falta en blanco.",
+  "autor": "frai",
+  "version": 1,
+  "lienzo": {
+    "ancho": 3840,
+    "alto": 2160
+  },
+  "escala": 1.0,
+  "colores_zonas": [
+    "#c8ccd2",
+    "#4fb3ff",
+    "#38d98a",
+    "#ffd23f",
+    "#ff8a1f",
+    "#ff2a1f"
+  ],
+  "etiquetas": {
+    "velocidad": "VELOCIDAD",
+    "ritmo": "RITMO",
+    "fc": "PULSO",
+    "cadencia": "CADENCIA",
+    "potencia": "POTENCIA",
+    "pendiente": "PENDIENTE",
+    "altitud": "ALTITUD",
+    "distancia": "DISTANCIA",
+    "ruta": "RUTA",
+    "tiempo": "TIEMPO",
+    "hora": "HORA",
+    "temperatura": "TEMP",
+    "mapa": "MAPA",
+    "mapa3d": "MAPA 3D"
+  },
+  "unidades": {
+    "velocidad": "KM/H",
+    "ritmo": "/KM",
+    "fc": "LPM",
+    "cadencia": "RPM",
+    "potencia": "W",
+    "pendiente": "%",
+    "altitud": "M",
+    "distancia": "KM",
+    "temperatura": "°C"
+  },
+  "disposicion": {
+    "tiempo": {
+      "x": 0.8176,
+      "y": 0.0444
+    },
+    "distancia": {
+      "x": 0.8176,
+      "y": 0.1593
+    },
+    "fc": {
+      "x": 0.8176,
+      "y": 0.2892
+    },
+    "velocidad": {
+      "x": 0.8176,
+      "y": 0.4191
+    },
+    "ritmo": {
+      "x": 0.8176,
+      "y": 0.4191
+    },
+    "cadencia": {
+      "x": 0.8176,
+      "y": 0.549
+    },
+    "potencia": {
+      "x": 0.8176,
+      "y": 0.6789
+    },
+    "hora": {
+      "x": 0.025,
+      "y": 0.0444
+    },
+    "temperatura": {
+      "x": 0.1372,
+      "y": 0.0444
+    },
+    "ruta": {
+      "x": 0.025,
+      "y": 0.163
+    },
+    "altitud": {
+      "x": 0.025,
+      "y": 0.7685
+    },
+    "pendiente": {
+      "x": 0.025,
+      "y": 0.6537
+    },
+    "mapa": {
+      "x": 0.6203,
+      "y": 0.0444
+    },
+    "mapa3d": {
+      "x": 0.5422,
+      "y": 0.6778
+    }
+  },
+  "en_pausa": "ocultar"
+}

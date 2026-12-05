@@ -1,7 +1,7 @@
 """Los instrumentos: qué valor muestran, cómo se escribe y si es instantáneo o acumulado.
 
 Instantáneo (FC, velocidad, ritmo, cadencia, potencia, pendiente): sin dato o en pausa, se oculta salvo que el
-widget tenga su propia vista de pausa. Acumulado (distancia, tiempo, altitud y perfil, ruta): se congela.
+widget tenga su propia vista de pausa. Acumulado (distancia, tiempo, altitud y perfil, ruta y mapas): se congela.
 """
 from __future__ import annotations
 
@@ -76,6 +76,10 @@ INSTRUMENTS: dict[str, Instrument] = {i.id: i for i in [
                "Altitud y perfil de la actividad"),
     Instrument("distancia", "DISTANCIA", "km", "distance", "acumulado", _num("{:.2f}"), 0.001, "distance", ""),
     Instrument("ruta", "RUTA", "", "progress", "acumulado", _num("{:.0%}"), 1.0, "lat", "Mapa GPS con el avance"),
+    Instrument("mapa", "MAPA", "", "progress", "acumulado", _num("{:.0%}"), 1.0, "lat",
+               "Mapa que sigue la posición: la ruta alrededor, girada hacia donde vas"),
+    Instrument("mapa3d", "MAPA 3D", "", "progress", "acumulado", _num("{:.0%}"), 1.0, "lat",
+               "Mapa en perspectiva detrás de ti, con la ruta por delante"),
     Instrument("tiempo", "TIEMPO", "", "timer", "acumulado", _hms, 1.0, None, "Cronómetro activo (sin pausas)"),
     Instrument("hora", "HORA", "", "clock", "acumulado", _clock, 1.0, None, "Hora local del momento"),
     Instrument("temperatura", "TEMPERATURA", "°C", "temperature", "instantaneo", _num("{:.0f}"), 1.0, "temperature",

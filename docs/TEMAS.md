@@ -37,7 +37,9 @@ En cuanto el tema valida, aparece en la sección Videos del tablero Fitness y en
 | `pendiente` | % en una ventana de 40 m | instantáneo | altitud y distancia |
 | `altitud` | m, con perfil | acumulado | altitud |
 | `distancia` | km | acumulado | distancia |
-| `ruta` | mapa GPS con el avance | acumulado | posición |
+| `ruta` | mapa GPS con el avance (toda la ruta, norte arriba) | acumulado | posición |
+| `mapa` | mapa que sigue: la ruta alrededor del punto, girada para que el rumbo vaya arriba | acumulado | posición |
+| `mapa3d` | mapa inclinado: la cámara detrás y arriba del punto, con la ruta por delante en perspectiva | acumulado | posición |
 | `tiempo` | cronómetro activo, sin pausas | acumulado | — |
 | `hora` | hora local | acumulado | — |
 | `temperatura` | °C del reloj | instantáneo | temperatura |
@@ -113,9 +115,39 @@ Cualquier elemento puede llevar `data-tm="acción:argumento"`. Varias acciones s
 | `ruta:hecha` | `<path>` | la ruta hasta el momento actual | igual |
 | `ruta:punto` | `<circle>` (o un grupo: se traslada) | la posición actual | igual |
 | `perfil:completo` / `perfil:hecho` / `perfil:punto` | `<path>` / `<circle>` | el perfil de altitud contra distancia; `data-relleno="1"` lo cierra hacia abajo para rellenar | igual que ruta |
+| `mapa:completa` / `mapa:hecha` / `mapa:pendiente` | `<path>` | la ruta vista por la cámara del mapa (ver abajo): toda, lo hecho hasta el punto o lo que falta desde el punto. Solo se escribe lo que cae cerca de la caja | `data-largo` (metros: solo los últimos o siguientes), `data-ancho` (metros: una cinta rellena en lugar de una línea; en 3D se angosta a lo lejos) |
+| `mapa:rejilla` | `<path>` | líneas fijas al terreno cada `paso` metros (norte-sur y este-oeste): se mueven y giran con el avance | — |
+| `mapa:punto` | grupo | se traslada al punto y gira con el rumbo (dibújalo apuntando hacia arriba) | — |
+| `mapa:norte` | grupo | el norte: gira alrededor de `data-cx`,`data-cy`; con `data-r`, en cambio, orbita a esa distancia sin girar (una «N» que siempre se lee) | `data-cx`, `data-cy`, `data-r` |
+| `mapa:inicio` / `mapa:meta` | grupo | se traslada al inicio o a la meta de la ruta; se oculta si queda fuera de la caja o detrás de la cámara | — |
 | `estado:activo` / `pausa` / `sindatos` / `fin` | cualquiera | el elemento solo se ve en ese estado (se pueden poner varios: `estado:pausa,fin`) | — |
 
 `data-min` y `data-max` aceptan un número o `auto`. Con `auto` los límites salen de la actividad: la FC va del mínimo redondeado al máximo del reloj, y la velocidad de 0 al máximo redondeado a 10 km/h. En `ritmo`, `data-min="480" data-max="180"` (8:00 a 3:00 min/km) llena la barra cuando se va más rápido.
+
+### Mapas que siguen: `data-mapa` (2026-12-04)
+
+`mapa` y `mapa3d` llevan la cámara en la raíz del SVG: `data-mapa="vista:3d; metros:110; inclinacion:30"`.
+Todas las capas `mapa:*` del widget usan esa cámara. `tema validar` revisa claves y rangos.
+
+| Clave | Qué es | Predeterminado |
+|---|---|---|
+| `vista` | `sigue` (cenital, rumbo arriba), `norte` (cenital, norte arriba; la flecha gira) o `3d` (inclinada detrás del punto) | `sigue` |
+| `caja` | `x y ancho alto` del mapa dentro del SVG | todo el SVG |
+| `metros` | medio ancho de la caja en metros (en 3D, a la distancia del punto) | 300 (2D) · 200 (3D) |
+| `ancla` | fracción del alto de la caja donde queda el punto | 0.5 (2D) · 0.7 (3D) |
+| `inclinacion` | 3D: grados de la mirada bajo el horizonte (menos = más horizonte) | 40 |
+| `campo` | 3D: campo de visión horizontal, en grados | 60 |
+| `lejos` | 3D: metros hacia delante que se dibujan | 2500 |
+| `relieve` | 3D: exageración de la altitud de la ruta | 1.5 |
+| `paso` | metros entre líneas de `mapa:rejilla` | automático (≈ metros / 2.5, redondo) |
+| `giro` | segundos de suavizado del rumbo (que la cámara no tiemble con el GPS) | 1.2 |
+
+- La ruta que se dibuja es la de los registros remuestreada cada 2 m y suavizada 5 m (el GPS a 1 Hz zigzaguea 1–2 m y de cerca se nota). La posición de cada cuadro va sobre esa ruta, así que la flecha nunca se sale de la línea.
+- El rumbo sale de un punto ~0.12 × `metros` adelante y otro atrás sobre la ruta: la cámara empieza a girar antes de la vuelta. En una ida y vuelta por la misma calle gira 180° en unos 3 s.
+- En pausa el mapa se congela (acumulado); antes de empezar, vacío; al terminar, quieto en la meta.
+- Sin mapa base: no hay calles ni teselas (nada sale de fry ni del repositorio); el fondo, la rejilla y el marco son del tema.
+- Cada cuadro mueve la cámara, así que casi todos los PNG son distintos (≈ 35–60 ms por cuadro con librsvg).
+- Los SVG de los temas salen de `herramientas/temas/gen_mapas.py` (un estilo por tema); en 3D conviene una máscara que desvanezca la parte de arriba (la distancia) y la ruta como cinta (`data-ancho`), con `data-largo` en `pendiente` para que las vueltas futuras por la misma calle no se enciman.
 
 ### Estados de cada cuadro
 

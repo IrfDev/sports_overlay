@@ -16,7 +16,9 @@
     "#e2403a"
   ],
   "etiquetas": {
-    "fc": "PULSO"
+    "fc": "PULSO",
+    "mapa": "MAPA",
+    "mapa3d": "MAPA 3D"
   },
   "unidades": {
     "velocidad": "KM/H",
@@ -77,6 +79,14 @@
     "pendiente": {
       "x": 0.5891,
       "y": 0.5759
+    },
+    "mapa": {
+      "x": 0.4219,
+      "y": 0.0444
+    },
+    "mapa3d": {
+      "x": 0.025,
+      "y": 0.3611
     }
   },
   "en_pausa": "ocultar"

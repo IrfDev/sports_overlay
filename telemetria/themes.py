@@ -12,11 +12,12 @@ import shutil
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass, field
 
+from . import mapa
 from .metrics import INSTRUMENTS
 
 ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "temas")
 SVG_NS = "http://www.w3.org/2000/svg"
-ACTIONS = {"texto", "girar", "arco", "barra", "ruta", "perfil", "zona", "estado", "opacidad"}
+ACTIONS = {"texto", "girar", "arco", "barra", "ruta", "perfil", "zona", "estado", "opacidad", "mapa"}
 TEXT_FIELDS = {"valor", "entero", "decimal", "unidad", "etiqueta", "zona", "max", "min", "total", "escala_min", "escala_max"}
 STATES = {"activo", "pausa", "sindatos", "fin"}
 SCALE_MARK = re.compile(r"^escala_(\d{1,3})$")   # texto:escala_25 → el valor al 25 % de la escala del medidor
@@ -143,6 +144,7 @@ def validate(theme: Theme) -> list[str]:
             svg_size(root)
         except ValueError as e:
             problems.append(f"{iid}.svg: {e}")
+        problems += [f"{iid}.svg: {p}" for p in mapa.problemas(root.get("data-mapa"))]
         n = 0
         for el in root.iter():
             # los PNG salen del dibujo vectorial: nada de imágenes incrustadas ni archivos de fuera
@@ -169,6 +171,10 @@ def validate(theme: Theme) -> list[str]:
                     problems.append(f"{iid}.svg: {action} en id={el.get('id')} necesita data-cx y data-cy")
                 elif action == "arco" and el.get("data-r") is None:
                     problems.append(f"{iid}.svg: arco en id={el.get('id')} necesita data-r")
+                elif action == "mapa" and arg not in mapa.CAPAS:
+                    problems.append(f"{iid}.svg: mapa:{arg} no existe (usa {', '.join(sorted(mapa.CAPAS))})")
+                elif action == "mapa" and arg == "norte" and (el.get("data-cx") is None or el.get("data-cy") is None):
+                    problems.append(f"{iid}.svg: mapa:norte en id={el.get('id')} necesita data-cx y data-cy")
                 elif action in ("ruta", "perfil") and arg not in ("completa", "completo", "hecha", "hecho", "punto"):
                     problems.append(f"{iid}.svg: {action}:{arg} no existe (completa/hecha/punto)")
         if n == 0:

@@ -1,0 +1,105 @@
+{
+  "nombre": "Hilo",
+  "descripcion": "Mínimo, sin paneles: un rótulo menta muy espaciado sobre un filete de un hilo, cifras Montserrat ExtraLight grandes en blanco con sombra corta y marcada, y medidores de un hilo. Mapa redondo de aro fino.",
+  "autor": "frai",
+  "version": 1,
+  "lienzo": {
+    "ancho": 3840,
+    "alto": 2160
+  },
+  "escala": 1.0,
+  "colores_zonas": [
+    "#dfe6ea",
+    "#8fd8ff",
+    "#7ef5d0",
+    "#ffe27a",
+    "#ffae6b",
+    "#ff6b8b"
+  ],
+  "etiquetas": {
+    "velocidad": "VELOCIDAD",
+    "ritmo": "RITMO",
+    "fc": "PULSO",
+    "cadencia": "CADENCIA",
+    "potencia": "POTENCIA",
+    "pendiente": "PENDIENTE",
+    "altitud": "ALTITUD",
+    "distancia": "DISTANCIA",
+    "ruta": "RUTA",
+    "tiempo": "TIEMPO",
+    "hora": "HORA",
+    "temperatura": "TEMP",
+    "mapa": "MAPA",
+    "mapa3d": "MAPA 3D"
+  },
+  "unidades": {
+    "velocidad": "KM/H",
+    "ritmo": "/KM",
+    "fc": "LPM",
+    "cadencia": "RPM",
+    "potencia": "W",
+    "pendiente": "%",
+    "altitud": "M",
+    "distancia": "KM",
+    "temperatura": "°C"
+  },
+  "disposicion": {
+    "tiempo": {
+      "x": 0.7992,
+      "y": 0.0444
+    },
+    "distancia": {
+      "x": 0.7992,
+      "y": 0.1695
+    },
+    "fc": {
+      "x": 0.7992,
+      "y": 0.3108
+    },
+    "velocidad": {
+      "x": 0.7992,
+      "y": 0.452
+    },
+    "ritmo": {
+      "x": 0.7992,
+      "y": 0.452
+    },
+    "cadencia": {
+      "x": 0.7992,
+      "y": 0.5933
+    },
+    "potencia": {
+      "x": 0.7992,
+      "y": 0.7345
+    },
+    "hora": {
+      "x": 0.025,
+      "y": 0.0444
+    },
+    "temperatura": {
+      "x": 0.1597,
+      "y": 0.0444
+    },
+    "ruta": {
+      "x": 0.025,
+      "y": 0.1732
+    },
+    "altitud": {
+      "x": 0.025,
+      "y": 0.7935
+    },
+    "pendiente": {
+      "x": 0.025,
+      "y": 0.6684
+    },
+    "mapa": {
+      "x": 0.6203,
+      "y": 0.0444
+    },
+    "mapa3d": {
+      "x": 0.025,
+      "y": 0.3611
+    }
+  },
+  "en_pausa": "ocultar"
+}

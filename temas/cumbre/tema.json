@@ -27,7 +27,9 @@
     "ruta": "RUTA",
     "tiempo": "TIEMPO",
     "hora": "HORA",
-    "temperatura": "TEMPERATURA"
+    "temperatura": "TEMPERATURA",
+    "mapa": "MAPA",
+    "mapa3d": "MAPA 3D"
   },
   "unidades": {
     "velocidad": "KM/H",
@@ -88,6 +90,14 @@
     "ritmo": {
       "x": 0.7865,
       "y": 0.5194
+    },
+    "mapa": {
+      "x": 0.2234,
+      "y": 0.0444
+    },
+    "mapa3d": {
+      "x": 0.025,
+      "y": 0.3611
     }
   },
   "en_pausa": "ocultar"

@@ -85,7 +85,8 @@ cd ~/telemetria
 | `telemetria/clips.py` | ffprobe, nombre DJI, LRF, capítulos |
 | `telemetria/garmin.py` | `index.csv` y FIT (fitdecode): registros, pausas, zonas de FC del reloj |
 | `telemetria/sync.py` | coincidencia, desfase por paradas, muestras y estados por cuadro |
-| `telemetria/metrics.py` | los 12 instrumentos y su formato |
+| `telemetria/metrics.py` | los 14 instrumentos y su formato |
+| `telemetria/mapa.py` | mapas que siguen (`mapa`, `mapa3d`): ruta en metros, rumbo suavizado y cámaras 2D/3D |
 | `telemetria/themes.py` | carga, validación y creación de temas |
 | `telemetria/render.py` | `data-tm` → SVG por cuadro → PNG; librsvg y cairo por ctypes, sin sudo; enlaces duros para cuadros repetidos |
 | `telemetria/pipeline.py` | catálogo, proyectos, manifiesto y vista previa (ffmpeg sobre el LRF) |
